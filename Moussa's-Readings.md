@@ -64,6 +64,16 @@ The approach is illustrated on a Java model for which two viz are given: a tree-
 _**Note:**_ This is **not animation**, but **visualisation**!
 
 
+## Troya, Javier and Rivera, Jose E. and Vallecillo, Antonio. Simulating Domain Specific Visual Models by Observation (SCS 2010)
+
+**THIS PAPER SHOULD BE DISCARDED**
+
+This paper talks about DS**V**M: the **visual** representation of model transformations (in this case, MT expressed in graph-based trafo languages): 
+1. A graph-based transformation is written visually: the LHS, RHS and NAC are expressed using a _visualisation mapping_ from the MM classes to visual components, with basic rendering of class' attributes.
+2. an execution engine computes a transformation from a model M, producing model M', then the visualisation mapping provides a visual model. 
+
+
+
 # Snowballing
 
 1. Combemale, Benoir and Cregut, Xavier and Giacometti, Jean-Pierre and Michel, P. and Pantel, Marc. Introducing Simulation and Model Animation in The MDE Topcased toolkit. (ERTS 2008)
