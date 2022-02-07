@@ -22,10 +22,12 @@ purposes:
 
 ### Paper Analysis
 
-The paper proposes to lift up execution steps by using monitoring at the code level, and animating the modelled state machine when states are traversed, using a bi-directional socket communication in Eclipse. The animation is also performed on a web-based animation tool  
+The paper proposes to lift up execution steps by using monitoring at the code level, and animating the modelled state machine when states are traversed, using a bi-directional socket communication in Eclipse. The animation is also performed on a web-based animation tool showing the same information.
+
+This paper has a follow-up on a MoDELS Conference paper (SimGen)
 
 
-
+## Pasternak, Michal and Kahani, Nafiseh and Bagherzadeh, Mojtaba and Dingel, Juergen and Cordy, James R. Simgen. A Tool For Generating Simulations And Visualizations of Embedded Systems On The Unity Game Engine (MoDELS 2018)
 
 
 
