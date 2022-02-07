@@ -30,8 +30,38 @@ This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github
 ## Pasternak, Michal and Kahani, Nafiseh and Bagherzadeh, Mojtaba and Dingel, Juergen and Cordy, James R. Simgen. A Tool For Generating Simulations And Visualizations of Embedded Systems On The Unity Game Engine (MoDELS 2018)
 
 
+## Bull, R. Ian and Jean-Marie Favre, Jean-Marie. Visualization in the Context of Model Driven Engineering (MDDAUI 2005)
 
+**THIS PAPER SHOULD BE DISCARDED**
 
+The paper pinpoints weaknesses in existing visualisation tools, and proposes to build new ones using MDE techniques.
+
+Weaknesses:
+1. A viz tool should be able to use different sources of info (source code, config management data, documentation, user reqs) ;
+2. It should provide various representations (tables, trees, graphs, etc);
+3. It should adapt to the audience (devs, testers, managers, business architects, etc.)
+4. It should preferably not be standalone monolithic applications, but rather integrate the development environement
+
+The main intent of the viz is **comprehension**.
+
+As Favre's usual and provocative statements, there is a sentence that is really wrong:
+
+> When building visualization tools, the “visualization metamodel” should also be explicitly defined. If tool is formally defined, then software visualization simply becomes a matter of describing the transformation from one model to another.
+
+The Viz MM should at least
+- be connected to the DSL being animated;
+- provide "core" (aka. simple, or native) components (which the paper does, actually);
+- provide the semantics of these components (i.e., if the Viz MM is considered as a DSL, its **semantics**, through _model transformation_).
+
+The paper does three things:
+
+1. It builds metamodel(s) for common visual components (namely, Tree and GRaph Views);
+2. It builds a "linker" between the DSL to be animated, here a fragment of Java, and the visual components;
+3. It provides visualisation capabilities by relying on a (Java-based) Vis Toolkit.
+
+The approach is illustrated on a Java model for which two viz are given: a tree-based viz to show the class hierarchy; and a graph-based to show method invocations. The viz Toolkit is interactive (clicking transports to the definition).
+
+_**Note:**_ This is **not animation**, but **visualisation**!
 
 
 # Snowballing
