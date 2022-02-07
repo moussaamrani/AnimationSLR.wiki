@@ -4,8 +4,7 @@
 
 # READINGS
 
-## Das, Nondini and Ganesan, Suchita and Jweda, Leo and Bagherzadeh, Mojtaba and Hili, Nicolas and Dingel, Juergen. Supporting The MDD of Real-Time
-Embedded Systems With Run-Time Monitoring and Animation via Highly Customizable Code Generation (
+## Das, Nondini and Ganesan, Suchita and Jweda, Leo and Bagherzadeh, Mojtaba and Hili, Nicolas and Dingel, Juergen. Supporting The MDD of Real-Time Embedded Systems With Run-Time Monitoring and Animation via Highly Customizable Code Generation (
 
 ### Interesting remarks
 
