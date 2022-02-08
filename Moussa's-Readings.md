@@ -2,6 +2,8 @@
 
 1. Many contributions provide animation at the **code level**: these should be excluded by an _**exclusion criterium**_!
 
+2. An interesting RQ is _identifying which animation are captured by frameworks/tools_.
+
 # READINGS
 
 ## Das, Nondini and Ganesan, Suchita and Jweda, Leo and Bagherzadeh, Mojtaba and Hili, Nicolas and Dingel, Juergen. Supporting The MDD of Real-Time Embedded Systems With Run-Time Monitoring and Animation via Highly Customizable Code Generation (
@@ -27,7 +29,11 @@ The paper proposes to lift up execution steps by using monitoring at the code le
 This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github.com/moussaamrani/AnimationSLR/wiki/Moussa's-Readings#pasternak-michal-and-kahani-nafiseh-and-bagherzadeh-mojtaba-and-dingel-juergen-and-cordy-james-r-simgen-a-tool-for-generating-simulations-and-visualizations-of-embedded-systems-on-the-unity-game-engine-models-2018))
 
 
-## Pasternak, Michal and Kahani, Nafiseh and Bagherzadeh, Mojtaba and Dingel, Juergen and Cordy, James R. Simgen. A Tool For Generating Simulations And Visualizations of Embedded Systems On The Unity Game Engine (MoDELS 2018)
+## Pasternak, Michal and Kahani, Nafiseh and Bagherzadeh, Mojtaba and Dingel, Juergen and Cordy, James R. Simgen. A Tool For Generating Simulations And Visualizations of Embedded Systems On The Unity Game Engine (MoDELS-C 2018)
+
+SimGen metarepresents Unity so-called "prefabs" into an external DSL available to the animation designer, captured as _MetaObject_s, then provides a set of _Action_s that define the behaviour, allowing to send and receive data from the simulator. 
+
+The DSL is interesting on itw own, as it relies on principles similar to AniGraphL. However, everything is hidden behind the curtain and heavily rely on Unity capabilities.
 
 
 ## Bull, R. Ian and Jean-Marie Favre, Jean-Marie. Visualization in the Context of Model Driven Engineering (MDDAUI 2005)
@@ -72,7 +78,25 @@ This paper talks about DS**V**M: the **visual** representation of model transfor
 1. A graph-based transformation is written visually: the LHS, RHS and NAC are expressed using a _visualisation mapping_ from the MM classes to visual components, with basic rendering of class' attributes.
 2. an execution engine computes a transformation from a model M, producing model M', then the visualisation mapping provides a visual model. 
 
+## Yohannis, Alfa and Rodriguez, Horacio Hoyos and Polack, Fiona and Kolovos, Dimitris. Towards Visualising Change-based Models (MoDELS-C 2019)
 
+The tool is designed to visualise the _changes_ operated on a model (typically, during edition/construction of a model, as the many steps that end up into a full, functional model). As such, the tool has some limitations:
+- The _animation_ associated to the tool is designed to replay the evolution/changes steps: creating an element of a certain type, linking elements through a reference, etc.;
+- Currently, the tool operates only on one particular DSL, namely BPMN.
+
+## Guin, Philip and Syriani, Eugene. Model-based Animation of Micro-Trafﬁc Simulation (TMS-DEVS 2013)
+
+** THIS PAPER SHOULD BE DISCUSSED**
+
+This paper presents an _animation renderer_ for DEVS models, where the rendering is operated by AToMPM's graphical layer.
+
+Typically, a DSML is executed from start to end using a DEVS engine that logs each relevant transition. The log entries are then parsed and processed by AToMPM's animator engine to recreate the animation corresponding to the DEVS execution.
+
+## Ehrig, Karsten and Winkelmann, Jessica. Model Transformation From VisualOCL to OCL Using Graph Transformation (ENTCS 2006)
+
+**THIS PAPER IS DISCARDED**
+
+This paper describes a transformation from VisualOCL, a DSVL for the OMG OCL constraint language, into the "regular" OCL in its classical, textual form. The visual aspect is limited to _representing_ OCL sentences visually: no animation at all.
 
 # Snowballing
 
@@ -85,4 +109,7 @@ This paper talks about DS**V**M: the **visual** representation of model transfor
 4. Al-Mamun, Md Abdullah and Berger, Christian and Hansson, Jorgen. MDE-Based Sensor Management and Verification For A Self-Driving Miniature Vehicle (DSM 2013)
 3D environments are useful to visualise sensor layout on self-driving vehicles.
 
-Craighead, J. and Murphy, R. and Burke, J. and Goldiez, B. 5. [A Survey of Commercial and Open Source Unmanned Vehicle Simulators](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.1143&rep=rep1&type=pdf) (ICRA 2007)
+5. Craighead, J. and Murphy, R. and Burke, J. and Goldiez, B. 5. [A Survey of Commercial and Open Source Unmanned Vehicle Simulators](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.1143&rep=rep1&type=pdf) (ICRA 2007)
+
+6. Rohrer, Matthew W. Seeing Is Believing. The Importance of Visualisation in Manufacturing Simulation (WinterSim 2000)
+Interesting description of **intents**
