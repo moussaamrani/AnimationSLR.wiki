@@ -85,4 +85,4 @@ This paper talks about DS**V**M: the **visual** representation of model transfor
 4. Al-Mamun, Md Abdullah and Berger, Christian and Hansson, Jorgen. MDE-Based Sensor Management and Verification For A Self-Driving Miniature Vehicle (DSM 2013)
 3D environments are useful to visualise sensor layout on self-driving vehicles.
 
-Craighead, J. and Murphy, R. and Burke, J. and Goldiez, B. 5. (A Survey of Commercial and Open Source Unmanned Vehicle Simulators)[https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.1143&rep=rep1&type=pdf] (ICRA 2007)
+Craighead, J. and Murphy, R. and Burke, J. and Goldiez, B. 5. [A Survey of Commercial and Open Source Unmanned Vehicle Simulators](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.1143&rep=rep1&type=pdf) (ICRA 2007)
