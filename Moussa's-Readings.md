@@ -98,6 +98,31 @@ Typically, a DSML is executed from start to end using a DEVS engine that logs ea
 
 This paper describes a transformation from VisualOCL, a DSVL for the OMG OCL constraint language, into the "regular" OCL in its classical, textual form. The visual aspect is limited to _representing_ OCL sentences visually: no animation at all.
 
+## van Amstel, M.F. and Serebrenik, A. and van den Brand, M.G. J. Visualizing Traceability in Model Transformation Compositions (2011)
+## van Amstel, M.F. and Serebrenik, A. and van den Brand, M.G. J. Traceability Visualisation in Model Transformation with TraceVis (ICMT 2012)
+
+**Those papers represent the same contributions, the second is an extended, conference version of the first, workshop/report paper.**
+
+**DISCARDED**
+
+As the title suggests, TraceVis allows to **visualise** how model elements involved in a _chain_ of model transformations are related to each others, providing a transformation trace for relevant model elements.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Snowballing
 
 1. Combemale, Benoir and Cregut, Xavier and Giacometti, Jean-Pierre and Michel, P. and Pantel, Marc. Introducing Simulation and Model Animation in The MDE Topcased toolkit. (ERTS 2008)
