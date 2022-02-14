@@ -6,36 +6,6 @@
 
 # READINGS
 
-## Das, Nondini and Ganesan, Suchita and Jweda, Leo and Bagherzadeh, Mojtaba and Hili, Nicolas and Dingel, Juergen. Supporting The MDD of Real-Time Embedded Systems With Run-Time Monitoring and Animation via Highly Customizable Code Generation (
-
-### Interesting remarks
-
-The authors distinguish two complementary levels where animation may bring advantages:
-
-- _At development time_, debugging and simulation, where animation provides "_relevant_", and possibly "_aggregated_" information from the execution;
-
-- _After development time, for communication purposes_, several intents are given: (i) _educate_ students for understanding fundamental aspects of a given formalism; (ii) _train_ users and maintainers of the system; (iii) _convince_ external authorities or clients.
-
-They also indicate that different levels of precision for animation may interest different audiences and 
-purposes:
-- _Model-level animation_, for technical audience wanting to understand inner working of the execution;
-- _system's behaviour_ with complex operating conditions, needing data aggregation and visual display;
-- _appeal / "wow"_, with 3D capabilities.
-
-### Paper Analysis
-
-The paper proposes to lift up execution steps by using monitoring at the code level, and animating the modelled state machine when states are traversed, using a bi-directional socket communication in Eclipse. The animation is also performed on a web-based animation tool showing the same information.
-
-This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github.com/moussaamrani/AnimationSLR/wiki/Moussa's-Readings#pasternak-michal-and-kahani-nafiseh-and-bagherzadeh-mojtaba-and-dingel-juergen-and-cordy-james-r-simgen-a-tool-for-generating-simulations-and-visualizations-of-embedded-systems-on-the-unity-game-engine-models-2018))
-
-
-## Pasternak, Michal and Kahani, Nafiseh and Bagherzadeh, Mojtaba and Dingel, Juergen and Cordy, James R. Simgen. A Tool For Generating Simulations And Visualizations of Embedded Systems On The Unity Game Engine (MoDELS-C 2018)
-
-SimGen metarepresents Unity so-called "prefabs" into an external DSL available to the animation designer, captured as _MetaObject_ s, then provides a set of _Action_s that define the behaviour, allowing to send and receive data from the simulator. 
-
-The DSL is interesting on itw own, as it relies on principles similar to AniGraphL. However, everything is hidden behind the curtain and heavily rely on Unity capabilities.
-
-
 ## Bull, R. Ian and Jean-Marie Favre, Jean-Marie. Visualization in the Context of Model Driven Engineering (MDDAUI 2005)
 
 **THIS PAPER SHOULD BE DISCARDED**
@@ -70,6 +40,67 @@ The approach is illustrated on a Java model for which two viz are given: a tree-
 _**Note:**_ This is **not animation**, but **visualisation**!
 
 
+## Das, Nondini and Ganesan, Suchita and Jweda, Leo and Bagherzadeh, Mojtaba and Hili, Nicolas and Dingel, Juergen. Supporting The MDD of Real-Time Embedded Systems With Run-Time Monitoring and Animation via Highly Customizable Code Generation (
+
+### Interesting remarks
+
+The authors distinguish two complementary levels where animation may bring advantages:
+
+- _At development time_, debugging and simulation, where animation provides "_relevant_", and possibly "_aggregated_" information from the execution;
+
+- _After development time, for communication purposes_, several intents are given: (i) _educate_ students for understanding fundamental aspects of a given formalism; (ii) _train_ users and maintainers of the system; (iii) _convince_ external authorities or clients.
+
+They also indicate that different levels of precision for animation may interest different audiences and 
+purposes:
+- _Model-level animation_, for technical audience wanting to understand inner working of the execution;
+- _system's behaviour_ with complex operating conditions, needing data aggregation and visual display;
+- _appeal / "wow"_, with 3D capabilities.
+
+### Paper Analysis
+
+The paper proposes to lift up execution steps by using monitoring at the code level, and animating the modelled state machine when states are traversed, using a bi-directional socket communication in Eclipse. The animation is also performed on a web-based animation tool showing the same information.
+
+This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github.com/moussaamrani/AnimationSLR/wiki/Moussa's-Readings#pasternak-michal-and-kahani-nafiseh-and-bagherzadeh-mojtaba-and-dingel-juergen-and-cordy-james-r-simgen-a-tool-for-generating-simulations-and-visualizations-of-embedded-systems-on-the-unity-game-engine-models-2018))
+
+## Ehrig, Karsten and Winkelmann, Jessica. Model Transformation From VisualOCL to OCL Using Graph Transformation (ENTCS 2006)
+
+**THIS PAPER IS DISCARDED**
+
+This paper describes a transformation from VisualOCL, a DSVL for the OMG OCL constraint language, into the "regular" OCL in its classical, textual form. The visual aspect is limited to _representing_ OCL sentences visually: no animation at all.
+
+
+## Guin, Philip and Syriani, Eugene. Model-based Animation of Micro-Trafﬁc Simulation (TMS-DEVS 2013)
+
+** THIS PAPER SHOULD BE DISCUSSED**
+
+This paper presents an _animation renderer_ for DEVS models, where the rendering is operated by AToMPM's graphical layer.
+
+Typically, a DSML is executed from start to end using a DEVS engine that logs each relevant transition. The log entries are then parsed and processed by AToMPM's animator engine to recreate the animation corresponding to the DEVS execution.
+
+## Morgan, Rebecca and Grossmann, Georg and Schrefl, Michael and Stumptner, Markus and Payne, Timothy. VizDSL: A Visual DSL for Interactive Information Visualization (CAiSE 2018)
+
+**DISCARDED**
+
+As the title suggests, this paper explores _visualisation_ for interactive systems: it solely focuses on data representation.
+
+
+
+
+## Pasternak, Michal and Kahani, Nafiseh and Bagherzadeh, Mojtaba and Dingel, Juergen and Cordy, James R. Simgen. A Tool For Generating Simulations And Visualizations of Embedded Systems On The Unity Game Engine (MoDELS-C 2018)
+
+SimGen metarepresents Unity so-called "prefabs" into an external DSL available to the animation designer, captured as _MetaObject_ s, then provides a set of _Action_s that define the behaviour, allowing to send and receive data from the simulator. 
+
+The DSL is interesting on itw own, as it relies on principles similar to AniGraphL. However, everything is hidden behind the curtain and heavily rely on Unity capabilities.
+
+## Shen, L. and Chen, X. and Liu, R. and Wang, H. and Ji, G. DSL Techniques For Visual Computing. A Comprehensive Survey (ACME 2021)
+
+**DISCARDED**
+
+As the title suggests, this paper explores _visualisation_ in different types of DSLs.
+
+
+
+
 ## Troya, Javier and Rivera, Jose E. and Vallecillo, Antonio. Simulating Domain Specific Visual Models by Observation (SCS 2010)
 
 **THIS PAPER SHOULD BE DISCARDED**
@@ -84,19 +115,7 @@ The tool is designed to visualise the _changes_ operated on a model (typically, 
 - The _animation_ associated to the tool is designed to replay the evolution/changes steps: creating an element of a certain type, linking elements through a reference, etc.;
 - Currently, the tool operates only on one particular DSL, namely BPMN.
 
-## Guin, Philip and Syriani, Eugene. Model-based Animation of Micro-Trafﬁc Simulation (TMS-DEVS 2013)
 
-** THIS PAPER SHOULD BE DISCUSSED**
-
-This paper presents an _animation renderer_ for DEVS models, where the rendering is operated by AToMPM's graphical layer.
-
-Typically, a DSML is executed from start to end using a DEVS engine that logs each relevant transition. The log entries are then parsed and processed by AToMPM's animator engine to recreate the animation corresponding to the DEVS execution.
-
-## Ehrig, Karsten and Winkelmann, Jessica. Model Transformation From VisualOCL to OCL Using Graph Transformation (ENTCS 2006)
-
-**THIS PAPER IS DISCARDED**
-
-This paper describes a transformation from VisualOCL, a DSVL for the OMG OCL constraint language, into the "regular" OCL in its classical, textual form. The visual aspect is limited to _representing_ OCL sentences visually: no animation at all.
 
 ## van Amstel, M.F. and Serebrenik, A. and van den Brand, M.G. J. Visualizing Traceability in Model Transformation Compositions (2011)
 ## van Amstel, M.F. and Serebrenik, A. and van den Brand, M.G. J. Traceability Visualisation in Model Transformation with TraceVis (ICMT 2012)
@@ -108,18 +127,7 @@ This paper describes a transformation from VisualOCL, a DSVL for the OMG OCL con
 As the title suggests, TraceVis allows to **visualise** how model elements involved in a _chain_ of model transformations are related to each others, providing a transformation trace for relevant model elements.
 
 
-## Shen, L. and Chen, X. and Liu, R. and Wang, H. and Ji, G. DSL Techniques For Visual Computing. A Comprehensive Survey (ACME 2021)
 
-**DISCARDED**
-
-As the title suggests, this paper explores _visualisation_ in different types of DSLs.
-
-
-## Morgan, Rebecca and Grossmann, Georg and Schrefl, Michael and Stumptner, Markus and Payne, Timothy. VizDSL: A Visual DSL for Interactive Information Visualization (CAiSE 2018)
-
-**DISCARDED**
-
-As the title suggests, this paper explores _visualisation_ for interactive systems: it solely focuses on data representation.
 
 
 
