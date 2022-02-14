@@ -31,7 +31,7 @@ This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github
 
 ## Pasternak, Michal and Kahani, Nafiseh and Bagherzadeh, Mojtaba and Dingel, Juergen and Cordy, James R. Simgen. A Tool For Generating Simulations And Visualizations of Embedded Systems On The Unity Game Engine (MoDELS-C 2018)
 
-SimGen metarepresents Unity so-called "prefabs" into an external DSL available to the animation designer, captured as _MetaObject_s, then provides a set of _Action_s that define the behaviour, allowing to send and receive data from the simulator. 
+SimGen metarepresents Unity so-called "prefabs" into an external DSL available to the animation designer, captured as _MetaObject_ s, then provides a set of _Action_s that define the behaviour, allowing to send and receive data from the simulator. 
 
 The DSL is interesting on itw own, as it relies on principles similar to AniGraphL. However, everything is hidden behind the curtain and heavily rely on Unity capabilities.
 
@@ -108,6 +108,18 @@ This paper describes a transformation from VisualOCL, a DSVL for the OMG OCL con
 As the title suggests, TraceVis allows to **visualise** how model elements involved in a _chain_ of model transformations are related to each others, providing a transformation trace for relevant model elements.
 
 
+## Shen, L. and Chen, X. and Liu, R. and Wang, H. and Ji, G. DSL Techniques For Visual Computing. A Comprehensive Survey (ACME 2021)
+
+**DISCARDED**
+
+As the title suggests, this paper explores _visualisation_ in different types of DSLs.
+
+
+## Morgan, Rebecca and Grossmann, Georg and Schrefl, Michael and Stumptner, Markus and Payne, Timothy. VizDSL: A Visual DSL for Interactive Information Visualization (CAiSE 2018)
+
+**DISCARDED**
+
+As the title suggests, this paper explores _visualisation_ for interactive systems: it solely focuses on data representation.
 
 
 
