@@ -162,6 +162,10 @@ safety critical embedded systems.
 * The authors introduce an animation DSL and show how it captures the concept animation of beginning, a Middle, and an End. 
 * This DSL provide  primitives, and a helper combinators  for creating dynamic animation quickly.
 
+------------------------------------------------------------------------------------
+## Paper: Reactive Animation: Realistic Modeling of Complex Dynamic Systems
+
+
 
 
 
