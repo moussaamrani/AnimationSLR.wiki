@@ -165,6 +165,15 @@ safety critical embedded systems.
 ------------------------------------------------------------------------------------
 ## Paper: Reactive Animation: Realistic Modeling of Complex Dynamic Systems
 
+------------------------------------------------------------------------------------
+## Paper: Using visualisation to elicit domain information as part of the Model Driven Architecture approach
+## Snowballing
+1. Letelier and Ramos, I. Validation of Conceptual Models by Animation in an Scenario-based Approach. in ACM Conference on ObjectOriented Programming, Systems,Languages, and Applications: Workshop on scenario-based round-trip engineering., 2000. Minneapolis, Minnesota, USA.
+2. J. Magee, N. Pryce, D.Giannakopoulou and Kramer, J. Graphical Animation of Behavior Models. in Proceedings of the 22nd International Conference on
+Software Engineering, 2000
+
+
+
 
 
 
