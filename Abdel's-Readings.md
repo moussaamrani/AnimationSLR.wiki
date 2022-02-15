@@ -130,3 +130,17 @@ continuous way and by triggering discrete, user-defined, events.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 ## Paper: Introducing Simulation and Model Animation in the MDE Topcased Toolkit
 
+* The Topcased toolkit aims at providing a framework integrating existing tools for easily defining new DSML  for
+safety critical embedded systems. 
+
+* The authors purpose, simulation and model animation allows the user to validate his requirements and the designer to verify that his model satisfies these requirements. It is therefore of uttermost importance to ease the integration of simulators and model animators in the toolkit "Topcased".
+
+* For the validation and verification of the produced systems, the user must then be able to browse these traces in order to validate the dynamic behaviour and understand the property check failures using a model animator.
+
+* Model animator Animating a model consists in interpreting each event to make the model evolve accordingly. The effect of one event on the model is defined in the execution engine that follows the semantics of the model.
+
+* Simulation engine: The simulation engine is in charge of updating the dynamic properties of the animated model according to one event occurrence.
+
+
+
+
