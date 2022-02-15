@@ -293,7 +293,7 @@ visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 ## Snowballing
 The Gemoc studio was applied together with the Kermeta language to define the Petri-net DSL and debug its execution using an
 animation technique. 
-1. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
+1. Deantoni J (2016) Modeling the behavioral semantics of heterogeneous languages and their coordination. In 2016 ArchitectureCentric Virtual Integration (ACVI), pages 12–18
 2. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
 
 
