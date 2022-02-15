@@ -145,5 +145,13 @@ safety critical embedded systems.
 ## Paper: A Community Learns Design: Towards a Pattern Language for Novice Visual Programmers
 
 
+-------------------------------------
+## User Driven Evolution of User Interface Models— the FLEPR Approach
+### Interesting remarks
+* An Animation category captures properties defining the dynamic behavior of UI components in order to reflect the current state of the process. Thus, properties of the Animation influence properties of the Representation during runtime such as Position, Size, or Border Color.
+
+
+
+
 
 
