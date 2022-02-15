@@ -127,3 +127,6 @@ continuous way and by triggering discrete, user-defined, events.
 -------------------
 ## Paper: Using Model  ransformation for Generating Visualizations from Repository Contents An Application to Software Cartography
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+## Paper: Introducing Simulation and Model Animation in the MDE Topcased Toolkit
+
