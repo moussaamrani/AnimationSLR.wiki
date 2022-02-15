@@ -1,6 +1,6 @@
 # READINGS
 
-## An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation
+## Paper: An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation
 ### Interesting remarks
 * **Motivation of the DSL approach**: The authors mentioned that graphics programmers have to spend much of their effort on programming of interactive 3D and multimedia animations
 * The approach is based on a general notion of behaviors: The animation being viewed is an image-valued behavior  varying in time.
@@ -8,12 +8,12 @@
 * Paper published in  IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
 
 
-## An OCL-Based Framework for Model Transformations
+## Paper: An OCL-Based Framework for Model Transformations
 ###  The authors talk about the animation of Transformation: 
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
 
-## Model-driven Development of Complex Software: A Research Roadmap
+## Paper: Model-driven Development of Complex Software: A Research Roadmap
 ### Interesting remarks
 * In this paper, authors were interested in Model testing with providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled.
 * Also aims to provide modelers with feedback durant model testing on the adequacy of their models. 
@@ -22,4 +22,6 @@
 * Novices and experienced developers will both benefit from the visualization of modeled behavior provided by model animators. 
 * Model animation can give quick visual feedback to novice modelers and can thus help them identify improper use of modeling constructs. 
 * Experienced modelers can use model animation to understand designs created by other developers better and faster.
+
+## Paper: Model-driven development of interactive multimedia applications with MML
 
