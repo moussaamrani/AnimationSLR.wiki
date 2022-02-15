@@ -47,6 +47,13 @@ Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on 
 ## Paper: A Model Driven Approach to the Development of Gamified Interactive Clinical Practice Guidelines
 * The authors present a model-driven approach to the design and development of a gamified system for e-learning. 
 
+## Paper: Integration of Visual Contracts and Model Transformation for Enhanced MDE Development
+### Interesting remarks
+* Most model transformation tools, however, do not provide capabilities to verify model transformations
+* The formal graphical nature of PaMaMo leads a to more concise and understandable representation of the preconditions, postconditions, and invariants than using only OCL
+* To resolve this, the authors propose  the integration of **Visual Contracts** with a graphical pattern and operator-based model transformation architecture to provide a complete solution to specifying bidirectional transformations and their requirements.
+
+
 
 
 
