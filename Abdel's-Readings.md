@@ -83,7 +83,7 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 * The authors extend the DiaMeta toolkit facilitate the implementation of editors for complex animated models and languages with preferably minimal effort.
 * They introduce the modeling language AML (Animation Modeling Language) for specification of dynamic behavior including animations.
 * The specification of event-based model changes through graph transformation rules, and they can be used for starting, stopping or modifying animations.
-### Snowballing: GenGEd -> Représents les animations par des transformations de graphes
+### Snowballing: GenGEd -> Represents les animations par des transformations de graphes
 * Ermel, C.: Simulation and Animation of Visual Languages Based on Typed Algebraic Graph Transformation. Ph.D. thesis, Technical University Berlin (2006)
 
 
