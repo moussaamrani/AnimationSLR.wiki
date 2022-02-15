@@ -230,7 +230,7 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 ## Snowballing
 1. domain model animation: **Meeduse and ProB animator**:  Leuschel, M., Butler, M.: ProB: an automated analysis toolset for the B method.
 STTT 10(2), 185–203 (2008).
-
+* ProB provides a visual representation of the model execution (or model animation) allows automatic animation of B models.
 ------------------------------------------------------------------------------------
 ## Paper: Behavioral interfaces for executable DSLs
 
