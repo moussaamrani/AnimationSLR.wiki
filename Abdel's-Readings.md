@@ -278,6 +278,14 @@ visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 * The component Animator asks ProB to animate B operations and gets the reached state by means of B variable valuations. Then, the Animator translates back these valuations to the initial EMF model resulting in automatic synchronization of the model.
 * Apply the Meeduse’s Animator synchronization capabilities to produce the resulting EMF output model from a given input model.
 
+------------------------------------------------------------------------------------
+## Paper: Traceability Visualization in Model Transformations with TraceVis
+------------------------------------------------------------------------------------
+## Paper: Motrusca: interactive model transformation use case repository
+------------------------------------------------------------------------------------
+## Paper: Model-Driven Game Development: A Literature Review
+
+
 
 
 
