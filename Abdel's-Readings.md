@@ -57,6 +57,15 @@ Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on 
 Werner Retschitzegger, Johannes Schönböck, and Wieland Schwinger. 201
 
 
+## Paper: A Visualization Framework for the Modeling and Formal Analysis of High Assurance Systems
+### Interesting remarks
+* The authors propose "**Theseus** prototype" that accepts as input a UML model and the trace file for a counterexample generated from a
+model checker for an error detected in the UML model, and produces a state diagram animation and sequence diagram depicting the counterexample.
+**Theseus** Visualization Framework Theseus extracts four types of dynamic behavior to animate: (1) A state
+is visited; (2) A transition is taken; (3) A message is sent; and (4) A message is received.
+* Locating the source of the error identified by the violation trace to revise the original UML diagrams.
+* The user has the option of either stepping (single or multi-step) through the animation or running through the complete counterexample, where color changes are used to depict state and transition traversals.
+* ACM MoDELS'06
 
 
 
