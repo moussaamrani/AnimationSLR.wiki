@@ -238,7 +238,10 @@ STTT 10(2), 185–203 (2008).
 (2005)
 * Ladenberger, L., Bendisposto, J., Leuschel, M.: Visualising Event-B models with B-Motion studio. In: Alpuente, M., Cook, B., Joubert, C. (eds.) FMICS 2009. LNCS, vol. 5825, pp. 202–204. Springer, Heidelberg (2009)
 *  GROOVE as MetaCASE tool: An interpreting simulator is available which is visual, discrete, and hand-driven or automatic. The exploration of
-the state space is animated by color changes.
+the state space is animated by color changes. -  a simulator is visual, animated simulations is supported, the simulation discrete animated
+results,  animate a model transformation with a visual form:  movements, color changes, size changes, change of visibilities???
+
+
 ------------------------------------------------------------------------------------
 ## Paper: Behavioral interfaces for executable DSLs
 
