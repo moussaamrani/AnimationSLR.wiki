@@ -256,6 +256,9 @@ STTT 10(2), 185–203 (2008).
 dependency of subsystem actions, in contrast with the low-level semantics concepts commonly used in debugging, such as call stack, variables, and line-by-line execution. 
 *  In this work, the authors apply one of the Rodin tools to Event-B specifications of the DSL. Namely, we employ BMotion Studio for visualizing animation (i.e. execution of specifications) of various DSL programs. 
 
+## Snowballing: Teaching purpose/Learning mode
+Leuschel, M., Samia, M., Bendisposto, J.: Easy graphical animation and formula
+visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 
 
 
