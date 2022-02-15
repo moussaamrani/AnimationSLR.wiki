@@ -25,6 +25,7 @@
 
 ## Paper: Model-driven development of interactive multimedia applications with MML
 ### Interesting remarks
+* The authors presente  Multimedia Modeling Language (MML), a modeling language for interactive multimedia applications, and an associated MDD approach.
 * Authors mean by Animation "any kind of change over the time, like changing its position on the screen or changing its shape"
 * Media Component which an be Audio, Video, 2D Animation2, 3D Animation, Graphics, Image, or Text
 
