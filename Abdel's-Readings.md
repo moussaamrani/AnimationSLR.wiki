@@ -52,6 +52,8 @@ Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on 
 * Most model transformation tools, however, do not provide capabilities to verify model transformations
 * The formal graphical nature of PaMaMo leads a to more concise and understandable representation of the preconditions, postconditions, and invariants than using only OCL
 * To resolve this, the authors propose  the integration of **Visual Contracts** with a graphical pattern and operator-based model transformation architecture to provide a complete solution to specifying bidirectional transformations and their requirements.
+* Conferences MODELS ACM2018
+
 
 
 
