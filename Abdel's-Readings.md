@@ -222,6 +222,14 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 * The authors have presented a M2M transformation’s execution state based on colored Petri-nets. 
 * In addition, a TROPIC prototype (TRansformations on Petri-nets In Color) for debugging purposes and visualization of a transformation’s state.
 
+------------------------------------------------------------------------------------
+## Paper: Incremental Development of a Safety Critical System Combining formal Methods and DSMLs − Application to a Railway System
+* The authors make DSL provable and also executable through the animation of their expected behaviour.
+* Operational semantics of these models are described using high-level Petri-nets, especially coloured Petri-nets (CPnets).
+* The framework is engineered using EMF and Sirius.
+
+
+
 
 
 
