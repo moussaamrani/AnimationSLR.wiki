@@ -7,7 +7,7 @@
 * The authors presents a DSL for modeled multimedia animation (3D, 2D, and sound) The proposed DSL captures the essence of an animation with transformation mechanisms specific to 3D geometry or 2D images (translation, scaling, rotation, and composition, and inversion);
 * Paper published in  IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------
 ## Paper: An OCL-Based Framework for Model Transformations
 ###  The authors talk about the animation of Transformation: 
 * Mappings within the current rule application can be highlighted by OCL queries.
@@ -67,6 +67,8 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 * Diagram animations help a developer to better understand the cause for a property violation.
 * The user has the option of either stepping (single or multi-step) through the animation or running through the complete counterexample, where color changes are used to depict state and transition traversals.
 * ACM MoDELS'06
+
+## Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors
 
 
 
