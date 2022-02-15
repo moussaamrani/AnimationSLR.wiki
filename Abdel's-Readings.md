@@ -220,6 +220,8 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 ------------------------------------------------------------------------------------
 ## Paper: Towards a runtime model based on colored Petri-nets for the execution of model transformations
 * The authors have presented a M2M transformation’s execution state based on colored Petri-nets. 
+* In addition, a TROPIC prototype (TRansformations on Petri-nets In Color) for debugging purposes and visualization of a transformation’s state.
+
 
 
 
