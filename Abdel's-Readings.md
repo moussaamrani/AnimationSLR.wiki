@@ -24,4 +24,7 @@
 * Experienced modelers can use model animation to understand designs created by other developers better and faster.
 
 ## Paper: Model-driven development of interactive multimedia applications with MML
+### Interesting remarks
+* Authors mean by Animation "any kind of change over the time, like changing its position on the screen or changing its shape"
+
 
