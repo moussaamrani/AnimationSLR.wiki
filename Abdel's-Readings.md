@@ -78,7 +78,7 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 * The user has the option of either stepping (single or multi-step) through the animation or running through the complete counterexample, where color changes are used to depict state and transition traversals.
 * ACM MoDELS'06
 
-## Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors
+## Paper: Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors
 ### Interesting remarks
 * The authors extend the DiaMeta toolkit facilitate the implementation of editors for complex animated models and languages with preferably minimal effort.
 * They introduce the modeling language AML (Animation Modeling Language) for specification of dynamic behavior including animations.
