@@ -213,6 +213,10 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 2. Yu, Q., Terzopoulos, D.: A decision network framework for the behavioral animation of virtual humans. In: Proceedings of the 2007 ACM SIGGRAPH/Eurographics Symposium on Computer Animation, pp. 119–128. Eurographics Association (2007).
 3. Devillers, F., Donikian, S.: A scenario language to orchestrate virtual world evolution. In: SCA 2003: Proceedings of the 2003 ACM SIGGRAPH/Eurographics Symposium on Computer Animation, Aire-la-Ville, Switzerland, Switzerland, pp. 265–275. Eurographics Association (2003)
 
+------------------------------------------------------------------------------------
+## Paper: Requirements-Driven Visualizations for Big Data Analytics: a Model-Driven approach
+
+
  
 
 
