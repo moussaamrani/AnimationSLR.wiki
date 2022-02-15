@@ -148,6 +148,7 @@ safety critical embedded systems.
 -------------------------------------
 ## User Driven Evolution of User Interface Models— the FLEPR Approach
 ### Interesting remarks
+* Movisa’s metamodel for define UI components of interactive systems in industrial automation that require complex graphical representations (e.g. visualization of a plant process).
 * An Animation category captures properties defining the dynamic behavior of UI components in order to reflect the current state of the process. Thus, properties of the Animation influence properties of the Representation during runtime such as Position, Size, or Border Color.
 
 
