@@ -237,6 +237,8 @@ STTT 10(2), 185–203 (2008).
 * **ViBBA** was a tool for building an animator for ASMs: Gargantini, A., Riccobene, E.: ViBBA: a toolbox for automatic model driven animation. In: Proceedings of SIMVIS 2005, pp. 101–114. SCS Publishing House
 (2005)
 * Ladenberger, L., Bendisposto, J., Leuschel, M.: Visualising Event-B models with B-Motion studio. In: Alpuente, M., Cook, B., Joubert, C. (eds.) FMICS 2009. LNCS, vol. 5825, pp. 202–204. Springer, Heidelberg (2009)
+*  GROOVE as MetaCASE tool: An interpreting simulator is available which is visual, discrete, and hand-driven or automatic. The exploration of
+the state space is animated by color changes.
 ------------------------------------------------------------------------------------
 ## Paper: Behavioral interfaces for executable DSLs
 
