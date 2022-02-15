@@ -17,3 +17,9 @@
 ### Interesting remarks
 * In this paper, authors were interested in Model testing with providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled.
 * Also aims to provide modelers with feedback durant model testing on the adequacy of their models. 
+### Animation for Model testing
+* The ability to animate models can help one better understand modeled behavior. 
+* Novices and experienced developers will both benefit from the visualization of modeled behavior provided by model animators. 
+* Model animation can give quick visual feedback to novice modelers and can thus help them identify improper use of modeling constructs. 
+* Experienced modelers can use model animation to understand designs created by other developers better and faster.
+
