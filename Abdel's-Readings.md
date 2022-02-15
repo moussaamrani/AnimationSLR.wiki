@@ -99,7 +99,12 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 * After the simulation has terminated. In this step the trace log is filtered and transformed into an animation model. Animator takes as input an animation DSM (a domain-specific model) and transforms it into a series of HTTP requests to the AToMPM server. AToMPM Server handles any request received to manipulate a model and propagates the change to the views of all registered clients.
 * The paper reports initial work for animating micro-traffic simulation with our framework.
 
+-------------------
 
+Paper: Behavioral Reactivity and Real Time Programming in XML: Functional Programming meets SMIL Animation
+### Main Idea:
+* The authors discuss how to extend the power of declarative modeling for the context of SMIL Animation, SVG, and XML-based languages which may dynamically react to continuously varying inputs, both in a
+continuous way and by triggering discrete, user-defined, events.
 
 
 
