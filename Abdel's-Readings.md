@@ -227,6 +227,10 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 * The authors make DSL provable and also executable through the animation of their expected behaviour.
 * Operational semantics of these models are described using high-level Petri-nets, especially coloured Petri-nets (CPnets).
 * The framework is engineered using EMF and Sirius.
+## Snowballing
+1. domain model animation: **Meeduse and ProB animator**:  Leuschel, M., Butler, M.: ProB: an automated analysis toolset for the B method.
+STTT 10(2), 185–203 (2008).
+
 
 
 
