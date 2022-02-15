@@ -6,11 +6,21 @@
 
 # READINGS
 
+## Al-Mamun, Md Abdullah and Berger, Christian and Hansson, Jorgen. MDE-Based Sensor Management and Verification For A Self-Driving Miniature Vehicle (DSM 2013)
+
+**DISCARDED:** No animation in this paper
+
+
 ## Bottoni, Paolo and Koch, Manuel and Parisi-Presicce, F. and Taentzer, G. Consistency Checking And Visualisation of OCL Constraints (UML 2000)
 
 **DISCARDED**
 
 Visualisation of OCL expressions
+
+## Bousse, Erwan and Mayerhofer, Tanja and Wimmer, Manuel. Domain-Level Debugging for Compiled DSLs
+with the GEMOC Studio (MDEbug 2017)
+
+RELEVANT, but need to check the associated litterature!
 
 ## Bull, R. Ian and Jean-Marie Favre, Jean-Marie. Visualization in the Context of Model Driven Engineering (MDDAUI 2005)
 
@@ -74,8 +84,7 @@ This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github
 
 ## De Troyer, Olga and Paret, Elien. Challenges in Designing Domain-Specific Modeling Language for Educational Games ()
 
-**DISCARDED**
-OFF TOPIC
+**DISCARDED:** OFF TOPIC
 
 ## Ehrig, Karsten and Winkelmann, Jessica. Model Transformation From VisualOCL to OCL Using Graph Transformation (ENTCS 2006)
 
@@ -86,14 +95,15 @@ This paper describes a transformation from VisualOCL, a DSVL for the OMG OCL con
 
 ## Guin, Philip and Syriani, Eugene. Model-based Animation of Micro-Trafﬁc Simulation (TMS-DEVS 2013)
 
-** THIS PAPER SHOULD BE DISCUSSED**
+**THIS PAPER SHOULD BE DISCUSSED**
 
 This paper presents an _animation renderer_ for DEVS models, where the rendering is operated by AToMPM's graphical layer.
 
 Typically, a DSML is executed from start to end using a DEVS engine that logs each relevant transition. The log entries are then parsed and processed by AToMPM's animator engine to recreate the animation corresponding to the DEVS execution.
 
-## Meszaros, Tamas and Levendovszky, Tihamer. Tooling the Dynamic Behavior Models of Graphical DSLs (HCII 2009)
+## Levendovszky, Tihamer and Meszaros, Tamas. Tooling the Dynamic Behavior Models of Graphical DSLs (HCII 2009)
 
+Interesting paper, although all the details regarding the animation are hidden.
 
 
 
@@ -137,15 +147,21 @@ SimGen metarepresents Unity so-called "prefabs" into an external DSL available t
 
 The DSL is interesting on itw own, as it relies on principles similar to AniGraphL. However, everything is hidden behind the curtain and heavily rely on Unity capabilities.
 
-## Rohrer, Matthew W. Seeing Is Believing: The Importance of Visualisation in Manufacturing Simulation (WinterSim 2000)
-
-No animation of a particular system _per se_, but an interesting discussion of the _intents_ of animation in the context of manufacturing. 
-
 ## Pietriga, Emmanuel and Vion-Dury, Jean-Yves and Quint, Vincent. VXT: A Visual Approach to XML Transformations (DocEng 2001)
 
 MM: XSLT
 TRAFO: Circus, a XSLT dedicated language for transformations that includes composition and filtering.
 
+
+## Rohrer, Matthew W. Seeing Is Believing: The Importance of Visualisation in Manufacturing Simulation (WinterSim 2000)
+
+No animation of a particular system _per se_, but an interesting discussion of the _intents_ of animation in the context of manufacturing. 
+
+
+## Selway, Matt and Grossman, Georg and Stumptner, Markus and Owen, Kerryn R. and Dexter, Richard M. Integration of Visual Contracts and Model Transformation for Enhanced MDE Development (MoDELS 2018)
+
+**DISCARDED:** OFF TOPIC
+Visualisation of Model TRansformation **contracts**
 
 
 ## Shen, L. and Chen, X. and Liu, R. and Wang, H. and Ji, G. DSL Techniques For Visual Computing. A Comprehensive Survey (ACME 2021)
