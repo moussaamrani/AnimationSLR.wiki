@@ -26,5 +26,6 @@
 ## Paper: Model-driven development of interactive multimedia applications with MML
 ### Interesting remarks
 * Authors mean by Animation "any kind of change over the time, like changing its position on the screen or changing its shape"
+* Media Component which an be Audio, Video, 2D Animation2, 3D Animation, Graphics, Image, or Text
 
 
