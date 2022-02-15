@@ -27,6 +27,11 @@
 ### Interesting remarks
 * The authors presente  Multimedia Modeling Language (MML), a modeling language for interactive multimedia applications, and an associated MDD approach.
 * Authors mean by Animation "any kind of change over the time, like changing its position on the screen or changing its shape"
-* Media Component which an be Audio, Video, 2D Animation2, 3D Animation, Graphics, Image, or Text
+* Media Component which an be Audio, Video, 2D Animation2, 3D Animation, Graphics, Image, or Text.
+
+## Paper: Languages of Games and Play: A Systematic Mapping Study
+* As the title suggests, this paper is a long survey (pages 102, ACM'21) that discusses the techniques and the approaches to automated Game Design (AGD).
+
+
 
 
