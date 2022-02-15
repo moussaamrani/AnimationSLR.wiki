@@ -141,6 +141,9 @@ safety critical embedded systems.
 
 * Simulation engine: The simulation engine is in charge of updating the dynamic properties of the animated model according to one event occurrence.
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+## Paper: A Community Learns Design: Towards a Pattern Language for Novice Visual Programmers
+
 
 
 
