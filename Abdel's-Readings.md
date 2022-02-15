@@ -15,4 +15,4 @@
 
 ## Model-driven Development of Complex Software: A Research Roadmap
 ### Interesting remarks
-* In this paper, authors were interested in Model testing with providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled
+* In this paper, authors were interested in Model testing with providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled.
