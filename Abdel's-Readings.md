@@ -14,6 +14,10 @@
 * This makes it easier for the modeler to check if the rule application is correct.
 
 
+## Paper: Behavioral Reactivity and Real Time Programming in XML Functional Programming meets SMIL Animation
+
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Paper: Model-driven Development of Complex Software: A Research Roadmap
