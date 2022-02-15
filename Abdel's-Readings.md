@@ -252,6 +252,8 @@ STTT 10(2), 185–203 (2008).
 ## Paper (42):  Visualization of Formal Specifications for Understanding and Debugging an Industrial DSL
 * There exist various approaches for visualizing a formal specification and its execution (animation).
 *  In this work, the authors provide the domain-specific visualization of DSL formal specifications to support understanding and debugging of DSL programs via animation of their specifications.
+* The visualization animates the DSL diagrams by projecting on them the high-level semantics concepts, such as a subsystem buffer and an execution
+dependency of subsystem actions, in contrast with the low-level semantics concepts commonly used in debugging, such as call stack, variables, and line-by-line execution. 
 *  In this work, the authors apply one of the Rodin tools to Event-B specifications of the DSL. Namely, we employ BMotion Studio for visualizing animation (i.e. execution of specifications) of various DSL programs. 
 
 
