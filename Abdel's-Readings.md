@@ -172,6 +172,12 @@ safety critical embedded systems.
 2. J. Magee, N. Pryce, D.Giannakopoulou and Kramer, J. Graphical Animation of Behavior Models. in Proceedings of the 22nd International Conference on
 Software Engineering, 2000
 
+------------------------------------------------------------------------------------
+## Paper: Model-Driven Iterative Development of 3D Web-Applications Using SSIML, X3D and JavaScript
+* MDD approaches for 3D-development applications have been proposed for animation purposes (e.g. 3D scene to animate the robot). 
+
+
+
 
 
 
