@@ -13,6 +13,9 @@
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
 
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Paper: Model-driven Development of Complex Software: A Research Roadmap
 ### Interesting remarks
 * In this paper, authors were interested in Model testing with providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled.
@@ -22,6 +25,9 @@
 * Novices and experienced developers will both benefit from the visualization of modeled behavior provided by model animators. 
 * Model animation can give quick visual feedback to novice modelers and can thus help them identify improper use of modeling constructs. 
 * Experienced modelers can use model animation to understand designs created by other developers better and faster.
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Paper: Model-driven development of interactive multimedia applications with MML
 ### Interesting remarks
@@ -44,6 +50,8 @@ grammar is available under the MIT license):
 Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on System Sciences, HICSSS 2015, Kauai, HI, USA, January
 5–8, 2015. IEEE, 2015, pp. 643–651
 
+---------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Paper: A Model Driven Approach to the Development of Gamified Interactive Clinical Practice Guidelines
 * The authors present a model-driven approach to the design and development of a gamified system for e-learning. 
 
@@ -55,6 +63,8 @@ Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on 
 * Conferences MODELS ACM2018
 * PaMaMo adapted from: Esther Guerra, Juan de Lara, Manuel Wimmer, Gerti Kappel, Angelika Kusel,
 Werner Retschitzegger, Johannes Schönböck, and Wieland Schwinger. 201
+
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 
 ## Paper: A Visualization Framework for the Modeling and Formal Analysis of High Assurance Systems
