@@ -228,9 +228,16 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 * Operational semantics of these models are described using high-level Petri-nets, especially coloured Petri-nets (CPnets).
 * The framework is engineered using EMF and Sirius.
 ## Snowballing
+* As perspective, author plan to integrate the animation of behavior in **AsmetaVis**, but we would like to make the process of
+building animators as automatic as possible.
 1. domain model animation: **Meeduse and ProB animator**:  Leuschel, M., Butler, M.: ProB: an automated analysis toolset for the B method.
-STTT 10(2), 185–203 (2008).
+STTT 10(2), 185–203 (2008). 
 * ProB provides a visual representation of the model execution (or model animation) allows automatic animation of B models.
+* **B-Motion Studio** allows to create visualizations for B/Event-B models and invoking the animator ProB: Leuschel, M., Bendisposto, J., Dobrikov, I., Krings, S., Plagge, D.: From Animation to Data Validation: The ProB Constraint Solver 10 Years On, pp. 427–446. Wiley, Hoboken (2014)
+* **ViBBA** was a tool for building an animator for ASMs: Gargantini, A., Riccobene, E.: ViBBA: a toolbox for automatic model driven animation. In: Proceedings of SIMVIS 2005, pp. 101–114. SCS Publishing House
+(2005)
+* Ladenberger, L., Bendisposto, J., Leuschel, M.: Visualising Event-B models with B-Motion studio. In: Alpuente, M., Cook, B., Joubert, C. (eds.) FMICS
+2009. LNCS, vol. 5825, pp. 202–204. Springer, Heidelberg (2009)
 ------------------------------------------------------------------------------------
 ## Paper: Behavioral interfaces for executable DSLs
 
@@ -243,6 +250,9 @@ STTT 10(2), 185–203 (2008).
 ------------------------------------------------------------------------------------
 ## Paper: Model Integration Approach from SysML to MATLAB/Simulink
 ------------------------------------------------------------------------------------
+## Paper (42):  Visualization of Formal Specifications for Understanding and Debugging an Industrial DSL
+* There exist various approaches for visualizing a formal specification and its execution (animation).
+*  In this work, the authors apply one of the Rodin tools to Event-B specifications of the DSL. Namely, we employ BMotion Studio for visualizing animation (i.e. execution of specifications) of various DSL programs. 
 
 
 
