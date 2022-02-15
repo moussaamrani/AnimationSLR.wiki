@@ -265,6 +265,26 @@ dependency of subsystem actions, in contrast with the low-level semantics concep
 Leuschel, M., Samia, M., Bendisposto, J.: Easy graphical animation and formula
 visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 
+------------------------------------------------------------------------------------
+## Paper: A Solution to the TTC’15 Model Execution Case Using the GEMOC Studio
+* Sirius Animator is used to develop a graphical animator, the GEMOC execution engine is used to execute the conforming models according to the operational semantics (xDSMLs).
+* A model animator parameterized by the graphical representation defined with Sirius Animator to animate executable models.
+* withAnimationAndTrace: execution within the GEMOC modeling workbench, with support of the animation and of the trace management
+
+------------------------------------------------------------------------------------
+## Paper: Applying formal reasoning to model transformation: The Meeduse solution
+* Meeduse, combined with ProB, provides three strategies: random animation, interactive animation and model-checking.
+* Animator: in Meeduse, animation of B specifications is done using the ProB tool.
+* The component Animator asks ProB to animate B operations and gets the reached state by means of B variable valuations. Then, the Animator translates back these valuations to the initial EMF model resulting in automatic synchronization of the model.
+* Apply the Meeduse’s Animator synchronization capabilities to produce the resulting EMF output model from a given input model.
+
+
+
+
+
+ 
+
+
 
 
 
