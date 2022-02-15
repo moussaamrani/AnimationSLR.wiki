@@ -111,6 +111,9 @@ continuous way and by triggering discrete, user-defined, events.
 ## Paper: Generative Technologies for Model Animation in the TopCased Platform
 ### Main Ideas:
 * The authors propose a Model animators in the TOPCASED project only allowed to change graphical properties (like color, font, etc.) of graphical elements (e.g;  animate UML state charts, current states were shown in red and fireable transition were displayed in green.
-* Model animation allows to design interactively the behavioral verification scenario that fits the current state of the models
+* Model animation allows to design interactively the behavioral verification scenario that fits the current state of the models.
+
+-----------------
+## Paper: Design pattern oriented development of model transformations
 
 
