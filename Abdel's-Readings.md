@@ -45,7 +45,7 @@ Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on 
 5–8, 2015. IEEE, 2015, pp. 643–651
 
 ## Paper: A Model Driven Approach to the Development of Gamified Interactive Clinical Practice Guidelines
-
+* The authors present a model-driven approach to the design and development of a gamified system for e-learnin. 
 
 
 
