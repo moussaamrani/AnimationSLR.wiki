@@ -120,4 +120,8 @@ continuous way and by triggering discrete, user-defined, events.
 -------------------
 ## Paper: Reactive Animation: Realistic Modeling of Complex Dynamic Systems
 
+-------------------
+## Paper: Stepwise Design of BPEL Web Services Compositions: An Event B Refinement Based Approach
+
+
 
