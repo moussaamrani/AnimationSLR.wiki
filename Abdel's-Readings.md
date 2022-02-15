@@ -200,7 +200,8 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 * Case study from the MATLAB Simulink domain.
 
 ------------------------------------------------------------------------------------
-## Paper: MDA Game Design for Video Game Development by Genre
+## Paper: MDA Game Design for Video Game Development by Genre:
+* The authors present a metamodel to design and  generate a 2D game  that allows the specification for a high level abstraction independently of platform. 
 
 
  
