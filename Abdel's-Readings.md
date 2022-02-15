@@ -88,6 +88,11 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 
 
 
+--------------------------------------------------------------------------------------------------------------------------
+## Paper: Model-based Animation of Micro-Traffic Simulation – WIP
+
+
+
 
 
 
