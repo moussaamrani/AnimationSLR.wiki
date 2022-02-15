@@ -6,6 +6,12 @@
 
 # READINGS
 
+## Bottoni, Paolo and Koch, Manuel and Parisi-Presicce, F. and Taentzer, G. Consistency Checking And Visualisation of OCL Constraints (UML 2000)
+
+**DISCARDED**
+
+Visualisation of OCL expressions
+
 ## Bull, R. Ian and Jean-Marie Favre, Jean-Marie. Visualization in the Context of Model Driven Engineering (MDDAUI 2005)
 
 **THIS PAPER SHOULD BE DISCARDED**
@@ -62,6 +68,15 @@ The paper proposes to lift up execution steps by using monitoring at the code le
 
 This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github.com/moussaamrani/AnimationSLR/wiki/Moussa's-Readings#pasternak-michal-and-kahani-nafiseh-and-bagherzadeh-mojtaba-and-dingel-juergen-and-cordy-james-r-simgen-a-tool-for-generating-simulations-and-visualizations-of-embedded-systems-on-the-unity-game-engine-models-2018))
 
+## Deniz, Ozan and Adak, Mehmet and Oguztuzun, Halit. Animation of Behavioral Specifications through Code Generation for a Payment System (BCI 2009)
+
+**DISCARDED**
+
+## De Troyer, Olga and Paret, Elien. Challenges in Designing Domain-Specific Modeling Language for Educational Games ()
+
+**DISCARDED**
+OFF TOPIC
+
 ## Ehrig, Karsten and Winkelmann, Jessica. Model Transformation From VisualOCL to OCL Using Graph Transformation (ENTCS 2006)
 
 **THIS PAPER IS DISCARDED**
@@ -77,6 +92,36 @@ This paper presents an _animation renderer_ for DEVS models, where the rendering
 
 Typically, a DSML is executed from start to end using a DEVS engine that logs each relevant transition. The log entries are then parsed and processed by AToMPM's animator engine to recreate the animation corresponding to the DEVS execution.
 
+## Meszaros, Tamas and Levendovszky, Tihamer. Tooling the Dynamic Behavior Models of Graphical DSLs (HCII 2009)
+
+
+
+
+
+## Meszaros, Tamas and Feher, Peter and Lengyel, Laszlo. Visual Debugging Support for Graph Rewriting-Based Model Transformations (EuroCon 2013)
+
+MM: VMTS (Visual Modelling And Transformation Systems)
+TR: VMTS
+TASK: Debugging 
+
+The tool allows several types of interactions during the execution:
+1. Stepwise execution, just as normal debugging;
+2. Visualising matches
+3. Modifying the host model
+4. Modifying the transformation
+
+## Meszaros, Tamas and Levendovszky, Tihamer and Mezei, Gergely. Code Generation with the Model Transformation of Visual Behavior Models (MPM2009)
+
+Interesting quote for defininf **animation**:
+
+> By animation, we mean both the visualization of automated model manipulation and the manipulation of the presentation without modifying the underlying model itself.
+
+The paper presents VAF (VMTS Animation Framework), where animations are specified using a state machine that reacts to various types of events, and triggers actions that implement the animation visual aspects.
+
+
+
+
+
 ## Morgan, Rebecca and Grossmann, Georg and Schrefl, Michael and Stumptner, Markus and Payne, Timothy. VizDSL: A Visual DSL for Interactive Information Visualization (CAiSE 2018)
 
 **DISCARDED**
@@ -91,6 +136,17 @@ As the title suggests, this paper explores _visualisation_ for interactive syste
 SimGen metarepresents Unity so-called "prefabs" into an external DSL available to the animation designer, captured as _MetaObject_ s, then provides a set of _Action_s that define the behaviour, allowing to send and receive data from the simulator. 
 
 The DSL is interesting on itw own, as it relies on principles similar to AniGraphL. However, everything is hidden behind the curtain and heavily rely on Unity capabilities.
+
+## Rohrer, Matthew W. Seeing Is Believing: The Importance of Visualisation in Manufacturing Simulation (WinterSim 2000)
+
+No animation of a particular system _per se_, but an interesting discussion of the _intents_ of animation in the context of manufacturing. 
+
+## Pietriga, Emmanuel and Vion-Dury, Jean-Yves and Quint, Vincent. VXT: A Visual Approach to XML Transformations (DocEng 2001)
+
+MM: XSLT
+TRAFO: Circus, a XSLT dedicated language for transformations that includes composition and filtering.
+
+
 
 ## Shen, L. and Chen, X. and Liu, R. and Wang, H. and Ji, G. DSL Techniques For Visual Computing. A Comprehensive Survey (ACME 2021)
 
@@ -156,5 +212,4 @@ As the title suggests, TraceVis allows to **visualise** how model elements invol
 
 5. Craighead, J. and Murphy, R. and Burke, J. and Goldiez, B. 5. [A Survey of Commercial and Open Source Unmanned Vehicle Simulators](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.1143&rep=rep1&type=pdf) (ICRA 2007)
 
-6. Rohrer, Matthew W. Seeing Is Believing. The Importance of Visualisation in Manufacturing Simulation (WinterSim 2000)
-Interesting description of **intents**
+6. T. Mészáros, G. Mezei, H. Charaf. Engineering the Dynamic Behavior of Metamodeled Languages. Simulation, Special Issue on Multi-Paradigm Modeling, 2009
