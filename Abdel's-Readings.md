@@ -44,6 +44,9 @@ grammar is available under the MIT license):
 Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on System Sciences, HICSSS 2015, Kauai, HI, USA, January
 5–8, 2015. IEEE, 2015, pp. 643–651
 
+## Paper: A Model Driven Approach to the Development of Gamified Interactive Clinical Practice Guidelines
+
+
 
 
 
