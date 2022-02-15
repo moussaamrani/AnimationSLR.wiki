@@ -288,7 +288,14 @@ visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 ------------------------------------------------------------------------------------
 ## Paper: Formal model-driven executable DSLs : Application to Petri-nets
 * Meeduse tool and showed how to bridge the gap between MDE and a proof-based formal approach. 
-* MeeNET a proved Petrinet designer and animator powered by Meeduse and built on top of PNML (Petri-Net Markup Language) .
+* Meeduse tool provides and interactive animation, which is useful for domain experts
+* MeeNET a proved Petrinet designer and animator powered by Meeduse and built on top of PNML (Petri-Net Markup Language).
+## Snowballing
+The Gemoc studio was applied together with the Kermeta language to define the Petri-net DSL and debug its execution using an
+animation technique. 
+1. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
+2. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
+
 
 
 
