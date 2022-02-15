@@ -195,6 +195,10 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 ------------------------------------------------------------------------------------
 ## Paper: Visual Debugging Support for Graph Rewritingbased Model Transformations
 * The authors have introduced the visual traceability and the debugging of transformations that support the continuous animation of the modifications performed on the models.
+* The solution facilitates the step-by-step execution of model transformations, the visualization of the overall state of the transformation and also supports individual matches. 
+* Furthermore, it provides the possibility to influence the behavior of the transformation at runtime.
+* Case study from the MATLAB Simulink domain
+
  
 
 
