@@ -231,6 +231,21 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 1. domain model animation: **Meeduse and ProB animator**:  Leuschel, M., Butler, M.: ProB: an automated analysis toolset for the B method.
 STTT 10(2), 185–203 (2008).
 
+------------------------------------------------------------------------------------
+## Paper: Behavioral interfaces for executable DSLs
+
+------------------------------------------------------------------------------------
+## Paper: Design, Implementation and Animation of Spreadsheets in the Lrc System
+
+------------------------------------------------------------------------------------
+## Paper:Shape-Diverse DSLs: Languages without Borders (Vision Paper)
+
+------------------------------------------------------------------------------------
+## Paper: Model Integration Approach from SysML to MATLAB/Simulink
+------------------------------------------------------------------------------------
+
+
+
 
 
 
