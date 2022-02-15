@@ -39,8 +39,8 @@
 Utility and Cloud Computing, Dresden, Germany, December 9–12, 2013. IEEE, 2013, pp. 494–499. isbn: 978-0-7695-5152-4
 * Model-driven architecture for designing and generating building blocks of serious games (An Xtext
 grammar is available under the MIT license):
-* P. Herzig et al. “GaML: A Modeling Language for Gamifcation”. In: Proceedings of the IEEE/ACM 6th International Conference on Utility and Cloud Computing, Dresden, Germany, December 9–12, 2013. IEEE, 2013, pp. 494–499. isbn: 978-0-7695-5152-4.
-* A. Matallaoui et al. “Model-Driven Serious Game Development Integration of the Gamifcation Modeling Language GaML with
+1. P. Herzig et al. “GaML: A Modeling Language for Gamifcation”. In: Proceedings of the IEEE/ACM 6th International Conference on Utility and Cloud Computing, Dresden, Germany, December 9–12, 2013. IEEE, 2013, pp. 494–499. isbn: 978-0-7695-5152-4.
+2. A. Matallaoui et al. “Model-Driven Serious Game Development Integration of the Gamifcation Modeling Language GaML with
 Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on System Sciences, HICSSS 2015, Kauai, HI, USA, January
 5–8, 2015. IEEE, 2015, pp. 643–651
 
