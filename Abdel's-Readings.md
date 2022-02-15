@@ -101,12 +101,16 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 
 -------------------
 
-Paper: Behavioral Reactivity and Real Time Programming in XML: Functional Programming meets SMIL Animation
+## Paper: Behavioral Reactivity and Real Time Programming in XML: Functional Programming meets SMIL Animation
 ### Main Idea:
 * The authors discuss how to extend the power of declarative modeling for the context of SMIL Animation, SVG, and XML-based languages which may dynamically react to continuously varying inputs, both in a
 continuous way and by triggering discrete, user-defined, events.
 
+-------------------
 
-
+## Paper: Generative Technologies for Model Animation in the TopCased Platform
+### Main Ideas:
+* The authors propose a Model animators in the TOPCASED project only allowed to change graphical properties (like color, font, etc.) of graphical elements (e.g;  animate UML state charts, current states were shown in red and fireable transition were displayed in green.
+* Model animation allows to design interactively the behavioral verification scenario that fits the current state of the models
 
 
