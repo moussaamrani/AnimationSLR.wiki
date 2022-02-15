@@ -174,7 +174,7 @@ Software Engineering, 2000
 
 ------------------------------------------------------------------------------------
 ## Paper: Model-Driven Iterative Development of 3D Web-Applications Using SSIML, X3D and JavaScript
-* MDD approaches for 3D-development applications have been proposed for animation purposes (e.g. 3D scene to animate the robot). 
+* MDD approache for 3D-development applications have been proposed for animation purposes (e.g. 3D scene to animate the robot). 
 
 
 
