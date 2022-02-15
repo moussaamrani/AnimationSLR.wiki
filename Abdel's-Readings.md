@@ -217,6 +217,11 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 ## Paper: Requirements-Driven Visualizations for Big Data Analytics: a Model-Driven approach
 
 
+------------------------------------------------------------------------------------
+## Paper: Towards a runtime model based on colored Petri-nets for the execution of model transformations
+
+
+
  
 
 
