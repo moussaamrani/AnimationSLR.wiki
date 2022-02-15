@@ -34,6 +34,16 @@
 ## Snowballing
 * RAIL Reactive AI Language (RAIL) is a metamodel-based DSL for modeling behaviors in adventure games
 * S. Gaudl. "Building Robust Real-Time Game AI: Simplifying & Automating Integral Process Steps in Multi-Platform Design". PhD thesis. University of Bath, May 2016.
+* Gamification Language  (GAML) ->: Increase the engagement and motivation of its users
+* P. Herzig et al. “GaML: A Modeling Language for Gamifcation”. In: Proceedings of the IEEE/ACM 6th International Conference on
+Utility and Cloud Computing, Dresden, Germany, December 9–12, 2013. IEEE, 2013, pp. 494–499. isbn: 978-0-7695-5152-4
+* Model-driven architecture for designing and generating building blocks of serious games (An Xtext
+grammar is available under the MIT license):
+* P. Herzig et al. “GaML: A Modeling Language for Gamifcation”. In: Proceedings of the IEEE/ACM 6th International Conference on Utility and Cloud Computing, Dresden, Germany, December 9–12, 2013. IEEE, 2013, pp. 494–499. isbn: 978-0-7695-5152-4.
+* A. Matallaoui et al. “Model-Driven Serious Game Development Integration of the Gamifcation Modeling Language GaML with
+Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on System Sciences, HICSSS 2015, Kauai, HI, USA, January
+5–8, 2015. IEEE, 2015, pp. 643–651
+
 
 
 
