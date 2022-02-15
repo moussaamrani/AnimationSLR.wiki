@@ -117,3 +117,7 @@ continuous way and by triggering discrete, user-defined, events.
 ## Paper: Design pattern oriented development of model transformations
 
 
+-------------------
+## Paper: Reactive Animation: Realistic Modeling of Complex Dynamic Systems
+
+
