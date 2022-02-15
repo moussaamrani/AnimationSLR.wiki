@@ -8,10 +8,8 @@
 * Paper published in  IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
 
 
-
-
 ## An OCL-Based Framework for Model Transformations
-## The authors talk about the animation of Transformation: 
+###  The authors talk about the animation of Transformation: 
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
 
