@@ -204,6 +204,11 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 * The authors present a metamodel to design and  generate a 2D game  that allows the specification for a high level abstraction independently of platform. 
 
 
+------------------------------------------------------------------------------------
+## Paper: Programming Animation Using Behavioral Programming
+
+
+
  
 
 
