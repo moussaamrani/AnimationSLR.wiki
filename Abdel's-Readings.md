@@ -156,6 +156,11 @@ safety critical embedded systems.
 ## Paper: Model-Driven Engineering for End-Users in the Loop in Smart Ambient Systems
 ### Interesting remarks
 
+------------------------------------------------------------------------------------
+## Paper: Every Animation Should Have a Beginning, a Middle, and an End A Case Study of using a Functor-based Animation Language
+### Interesting remarks
+* The authors introduce an animation DSL and show how it captures the concept animation of beginning, a Middle, and an End. 
+* This DSL provide  primitives, and a helper combinators  for creating dynamic animation quickly.
 
 
 
