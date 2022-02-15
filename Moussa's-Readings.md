@@ -17,8 +17,7 @@
 
 Visualisation of OCL expressions
 
-## Bousse, Erwan and Mayerhofer, Tanja and Wimmer, Manuel. Domain-Level Debugging for Compiled DSLs
-with the GEMOC Studio (MDEbug 2017)
+## Bousse, Erwan and Mayerhofer, Tanja and Wimmer, Manuel. Domain-Level Debugging for Compiled DSLs with the GEMOC Studio (MDEbug 2017)
 
 RELEVANT, but need to check the associated litterature!
 
