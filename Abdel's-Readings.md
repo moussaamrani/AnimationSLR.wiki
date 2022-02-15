@@ -287,6 +287,8 @@ visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 
 ------------------------------------------------------------------------------------
 ## Paper: Formal model-driven executable DSLs : Application to Petri-nets
+* Meeduse tool and showed how to bridge the gap between MDE and a proof-based formal approach. 
+* MeeNET a proved Petrinet designer and animator powered by Meeduse and built on top of PNML (Petri-Net Markup Language) .
 
 
 
