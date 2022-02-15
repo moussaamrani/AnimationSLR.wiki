@@ -1,7 +1,7 @@
-# An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation
+# READINGS
 
+## An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation
 
-Comments
 
 # Paper's Title (as it should be named in the repo)
 
