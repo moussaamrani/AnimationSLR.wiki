@@ -177,6 +177,22 @@ Software Engineering, 2000
 * MDD approache for 3D-development applications have been proposed for animation purposes (e.g. 3D scene to animate the robot). 
 
 
+------------------------------------------------------------------------------------
+## Paper: The Relevance of Model-Driven Engineering Thirty Years from Now
+
+### Model understanding can be achieved through animation and visualization
+1. Combemale, B., et al.: Introducing simulation and model animation in the mdetopcased
+toolkit. In: 4th European Congress Embedded Real Time Software, ERTS (2008)
+2. Goldsby, H.J., Cheng, B.H.C., Konrad, S., Kamdoum, S.: A visualization framework for
+the modeling and formal analysis of high assurance systems. In: Wang, J., Whittle, J.,
+Harel, D., Reggio, G. (eds.) MoDELS 2006. LNCS, vol. 4199, pp. 707–721. Springer,
+Heidelberg (2006)
+3.  Radfelder, O., Gogolla, M.: On better understanding UML diagrams through interactive
+three-dimensional visualization and animation. In: AVI. ACM (2000)
+4. Sol, E., Harel, D., Cohen, I.R.: Reactive animation: Realistic modeling of complex dynamic systems. Computer 38(1), 38–47 (2005)
+ 
+
+
 
 
 
