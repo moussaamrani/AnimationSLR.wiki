@@ -10,6 +10,12 @@
 
 **DISCARDED:** No animation in this paper
 
+## Acretoaie, Vlad and Storrle, Harald and Struber, Daniel. VMTL. A Language For End-User Model Transformation (SoSyM 2016)
+
+**DISCARDED:** Description of VMTL syntax and (partial) semantics, with end-user evaluation. No animation at all
+
+
+
 
 ## Bottoni, Paolo and Koch, Manuel and Parisi-Presicce, F. and Taentzer, G. Consistency Checking And Visualisation of OCL Constraints (UML 2000)
 
@@ -90,6 +96,39 @@ This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github
 **THIS PAPER IS DISCARDED**
 
 This paper describes a transformation from VisualOCL, a DSVL for the OMG OCL constraint language, into the "regular" OCL in its classical, textual form. The visual aspect is limited to _representing_ OCL sentences visually: no animation at all.
+
+## Ermel, Claudia and Ehrig, Hartmut. Behavior-Preserving Simulation-to-Animation Model and Rule Transformations (GT-VC 2007)
+
+### Interesting typography/definition:
+
+- Animation View: scenarios _visualisations_ close to the application domain (in constrast to the abstract, graph-based model);
+
+- Animation: visualisation of animation steps in the animation view
+
+- Simulation (rules, in this context): changes of the underlying abstract graph model. Simulation is _extended_ to a domain-specific view called _animation view_.
+
+Simulation-to-Animation (S2A, [Ermel, Hölscher, Kuske, Ziemann. Animated Simulation of Integrated UML Behavioral Models based on Graph Transformation, VL/HCC’05]) transformations are defined with:
+
+- a set of (graph) transformation rules (S2A rules);
+- another formal construction, allowing to apply S2A rules to simulation rules, in order to obtain animation rules.
+
+
+S2A transformations need to preserve the model's behaviour in the animation view: it ensures _backward traceability_: properties inferred at the view level may be traced back to the original (abstract, graph-based) model. This requires two elements:
+
+- semantic correctness of the S2A transformation;
+- semantic correctness of an existing _A2S transformation_
+
+**Important note:** There is a **bijection* between A2S steps and S2A steps: one sim step produces one anim step (from the S2A); and one anim step relates to one sim step (in the A2S).
+
+General Graphical Editor (GenGEd)[http://tfs.cs.tu-berlin.de/genged] (not maintained anymore, related to Ermel's Ph.D.) includes an animation editor to define animations visually.
+
+The approach relies on three principles:
+
+1. A Visual Model is defined in an algebraic Graph Transformation System (with DPO), where the alphabet consists of visual elements. The behaviour is defined with GTS _simulation rules_. 
+
+2. The S2A transformation is manually specified in two parts: (i) a mapping from model elements of the Visual Model; and a (set of) transformation rule to translate the simulation rules.
+
+3. The paper contributes two elements: (i) a proof that the S2A transformation is behaviour-preserving; and (ii) the automatic generation of a A2S transformation that is behaviour-preserving.
 
 
 ## Guin, Philip and Syriani, Eugene. Model-based Animation of Micro-Trafﬁc Simulation (TMS-DEVS 2013)
@@ -199,6 +238,9 @@ As the title suggests, TraceVis allows to **visualise** how model elements invol
 
 
 
+## Vazquez-Ingelmo, A. and Garcia-Penalvo, F.J. and Theron, R. and Conde, M.A. Representing Data Goals and Tasks Through Meta-Modeling to Tailor Information Dashboards (AS 2020)
+
+**DISCARDED:** Visualisation of dashboards for education
 
 
 
@@ -222,8 +264,8 @@ As the title suggests, TraceVis allows to **visualise** how model elements invol
 
 3. Becker, Steffen and Koziolek, Heika and Reussner, Ralf. The Palladio Component Model For Model-Driven Performance Prediction (JSS 2009)
 
-4. Al-Mamun, Md Abdullah and Berger, Christian and Hansson, Jorgen. MDE-Based Sensor Management and Verification For A Self-Driving Miniature Vehicle (DSM 2013)
-3D environments are useful to visualise sensor layout on self-driving vehicles.
+4.  Ermel, C., K. Hölscher, S. Kuske and P. Ziemann, Animated Simulation of Integrated UML Behavioral
+Models based on Graph Transformation (VL/HCC 2005)
 
 5. Craighead, J. and Murphy, R. and Burke, J. and Goldiez, B. 5. [A Survey of Commercial and Open Source Unmanned Vehicle Simulators](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.1143&rep=rep1&type=pdf) (ICRA 2007)
 
