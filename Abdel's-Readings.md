@@ -173,6 +173,9 @@ DISCARDED: ??
 
 ------------------------------------------------------------------------------------
 ## Paper: Reactive Animation: Realistic Modeling of Complex Dynamic Systems
+DISCARDED: ??
+
+
 
 ------------------------------------------------------------------------------------
 ## Paper: Using visualisation to elicit domain information as part of the Model Driven Architecture approach
@@ -224,6 +227,8 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 
 ------------------------------------------------------------------------------------
 ## Paper: Requirements-Driven Visualizations for Big Data Analytics: a Model-Driven approach
+DISCARDED: No animation in this paper
+
 
 
 ------------------------------------------------------------------------------------
