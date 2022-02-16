@@ -115,17 +115,24 @@ continuous way and by triggering discrete, user-defined, events.
 
 -----------------
 ## Paper: Design pattern oriented development of model transformations
+DISCARDED: No animation in this paper
 
 
 -------------------
 ## Paper: Reactive Animation: Realistic Modeling of Complex Dynamic Systems
+DISCARDED: No animation in this paper
+
 
 -------------------
 ## Paper: Stepwise Design of BPEL Web Services Compositions: An Event B Refinement Based Approach
+DISCARDED: No animation in this paper
+
 
 
 -------------------
 ## Paper: Using Model  ransformation for Generating Visualizations from Repository Contents An Application to Software Cartography
+DISCARDED: No animation in this paper
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 ## Paper: Introducing Simulation and Model Animation in the MDE Topcased Toolkit
@@ -143,6 +150,8 @@ safety critical embedded systems.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 ## Paper: A Community Learns Design: Towards a Pattern Language for Novice Visual Programmers
+
+DISCARDED: ?? 
 
 
 -------------------------------------
