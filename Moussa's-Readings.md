@@ -144,6 +144,17 @@ Typically, a DSML is executed from start to end using a DEVS engine that logs ea
 Interesting paper, although all the details regarding the animation are hidden.
 
 
+## Idani, Ikram. Meeduse: A Tool to Build and Run Proved DSLs (iFM 2020)
+
+MM: EMF
+TRAFO: Event-B, with an overlay of Coloured PN (translated into B)
+V-MM is not properly explained; the trafo is animated through a component that seem to already exist.
+
+**CHECK RELATED PUBLICATIONS**
+
+
+
+
 
 
 ## Meszaros, Tamas and Feher, Peter and Lengyel, Laszlo. Visual Debugging Support for Graph Rewriting-Based Model Transformations (EuroCon 2013)
