@@ -296,6 +296,13 @@ animation technique.
 1. Deantoni J (2016) Modeling the behavioral semantics of heterogeneous languages and their coordination. In 2016 ArchitectureCentric Virtual Integration (ACVI), pages 12–18
 2. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
 
+------------------------------------------------------------------------------------
+## Paper: Validating UML and OCL Models in USE by Automatic Snapshot Generation. Software and Systems Modeling
+* The authors propose an approach for animating and testing UML class diagrams in order detects errors in the early development stages of UML model development. 
+* The authors define the notion of a snapshot for testing UML designs. A snapshot is an object diagram that represents system
+states at any time with objects, attribute values and links. Snapshots can be declaratively defined using a language called ASSL.
+* Other work propose an approach focuses on animation: I. Oliver and S. Kent. Validation of object-oriented models using animation.
+In Proc. EuroMicro, Vol. 2, pages 2237–2243. IEEE, Los Alamitos, 1999
 
 
 
