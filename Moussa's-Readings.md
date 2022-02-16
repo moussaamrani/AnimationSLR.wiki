@@ -6,16 +6,19 @@
 
 # READINGS
 
-## Al-Mamun, Md Abdullah and Berger, Christian and Hansson, Jorgen. MDE-Based Sensor Management and Verification For A Self-Driving Miniature Vehicle (DSM 2013)
-
-**DISCARDED:** No animation in this paper
-
 ## Acretoaie, Vlad and Storrle, Harald and Struber, Daniel. VMTL. A Language For End-User Model Transformation (SoSyM 2016)
 
 **DISCARDED:** Description of VMTL syntax and (partial) semantics, with end-user evaluation. No animation at all
 
 
+## Al-Mamun, Md Abdullah and Berger, Christian and Hansson, Jorgen. MDE-Based Sensor Management and Verification For A Self-Driving Miniature Vehicle (DSM 2013)
 
+**DISCARDED:** No animation in this paper
+
+
+## Avazpour, Iman and Grundy, John  and Grunske, Lars. Specifying Model Transformations By Direct Manipulation Using Concrete Visual Notations And  Interactive Recommendations (JVLC 2015)
+
+**DISCARDED:** No animation in this paper, although visualisation is present
 
 ## Bottoni, Paolo and Koch, Manuel and Parisi-Presicce, F. and Taentzer, G. Consistency Checking And Visualisation of OCL Constraints (UML 2000)
 
@@ -219,7 +222,9 @@ Visualisation of Model TRansformation **contracts**
 
 As the title suggests, this paper explores _visualisation_ in different types of DSLs.
 
+## Trouilhet, S. et al. Model-Driven Engineering for End-Users in the Loop in SmartAmbient Systems (JUCS 2021)
 
+**DISCARDED:** NO ANIMATION AT ALL
 
 
 ## Troya, Javier and Rivera, Jose E. and Vallecillo, Antonio. Simulating Domain Specific Visual Models by Observation (SCS 2010)
