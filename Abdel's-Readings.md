@@ -302,7 +302,10 @@ animation technique.
 * The authors define the notion of a snapshot for testing UML designs. A snapshot is an object diagram that represents system
 states at any time with objects, attribute values and links. Snapshots can be declaratively defined using a language called ASSL.
 * Other work propose an approach focuses on animation: I. Oliver and S. Kent. Validation of object-oriented models using animation.
-In Proc. EuroMicro, Vol. 2, pages 2237–2243. IEEE, Los Alamitos, 1999
+In Proc. EuroMicro, Vol. 2, pages 2237–2243. IEEE, Los Alamitos, 1999.
+* Other References:
+1. C. Ermel. Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation. PhD thesis, Technische Universität Berlin, Fak. IV, Books on Demand, Norderstedt, 2006.
+2. Dinh-Trong, T.T., Ghosh, S., France, R.B., Hamilton, M., Wilkins, B.: UMLAnT: An eclipse plugin for animating and testing UML Designs. In: Storey, M.D., Burke, M.G., Cheng, L., van der Hoek, A. (eds.) ETX. pp. 120–124. ACM (2005)
 
 
 
