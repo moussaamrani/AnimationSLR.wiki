@@ -15,6 +15,11 @@
 
 **DISCARDED:** No animation in this paper
 
+## Asensio, J.A. and Criado, J. and Padilla, N. and Iribarne, L. Emulating Home Automation Installations Through Component-based Web Technology (FGCS 2017)
+
+Not clear what is actually animated: from what I understand, the "emulation" part simply shows **possible evolutions of the MM**. Therefore, this is strictly **NOT ANIMATION**.
+
+
 
 ## Avazpour, Iman and Grundy, John  and Grunske, Lars. Specifying Model Transformations By Direct Manipulation Using Concrete Visual Notations And  Interactive Recommendations (JVLC 2015)
 
@@ -63,6 +68,18 @@ The approach is illustrated on a Java model for which two viz are given: a tree-
 
 _**Note:**_ This is **not animation**, but **visualisation**!
 
+
+## Combemale, Benoit and Cregut, Xavier and Giacometti, Jean-Pierre and Michel, Pierre et al. Introducing Simulation and Model Animation in the MDE Topcased Toolkit (ERTS 2008)
+
+General animation from a three-part DSL definition:
+- the MM, based on UML and/or EMF, extended with so-called "dynamic" parts (e.g. current state in FSM);
+- Transformations implementing the DSL's semantics (not clear which MT language, probably Kermeta), capturing both DTSS (not demonstrated) and DEVS (demonstrated with UML SM);
+- An event model specifying DEVS internal and external events;
+- A trace model specifying an execution scenario.
+
+All these elements have been since largely extended in GeMoC with better tech, better formal framework, and extended to clock-based semantics.
+
+The TopCased project does not exist anymore, so it is difficult to assess its capability for animation.
 
 ## Das, Nondini and Ganesan, Suchita and Jweda, Leo and Bagherzadeh, Mojtaba and Hili, Nicolas and Dingel, Juergen. Supporting The MDD of Real-Time Embedded Systems With Run-Time Monitoring and Animation via Highly Customizable Code Generation (
 
@@ -146,12 +163,12 @@ Typically, a DSML is executed from start to end using a DEVS engine that logs ea
 
 Interesting paper, although all the details regarding the animation are hidden.
 
-
+## Idani, Akram and Ledru Yves et al. Incremental Development of a Safety Critical System Combining formal Methods and DSMLs (FMICS  2019)
 ## Idani, Ikram. Meeduse: A Tool to Build and Run Proved DSLs (iFM 2020)
 
 MM: EMF
 TRAFO: Event-B, with an overlay of Coloured PN (translated into B)
-V-MM is not properly explained; the trafo is animated through a component that seem to already exist.
+V-MM is not properly explained; the trafo is animated through Pro-B, a B animator.
 
 **CHECK RELATED PUBLICATIONS**
 
