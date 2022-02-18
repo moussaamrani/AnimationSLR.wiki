@@ -264,9 +264,9 @@ results,  animate a model transformation with a visual form:  movements, color c
 ## Fabien Coulon, Thomas Degueule, Tijs van der Storm, Benoit Combemale . Shape-Diverse DSLs: Languages without Borders (Vision Paper). ACM SIGPLAN. 2018
 
 ------------------------------------------------------------------------------------
-## Paper: Model Integration Approach from SysML to MATLAB/Simulink
+## Bassim CHABIBI, Adil ANWAR, Mahmoud NASSAR. Model Integration Approach from SysML to MATLAB/Simulink. JDIM. 2018.
 ------------------------------------------------------------------------------------
-## Paper (42):  Visualization of Formal Specifications for Understanding and Debugging an Industrial DSL
+## Radfelder, Oliver and al. Visualization of Formal Specifications for Understanding and Debugging an Industrial DSL. AVI. 2000.
 * There exist various approaches for visualizing a formal specification and its execution (animation).
 *  In this work, the authors provide the domain-specific visualization of DSL formal specifications to support understanding and debugging of DSL programs via animation of their specifications.
 * The visualization animates the DSL diagrams by projecting on them the high-level semantics concepts, such as a subsystem buffer and an execution
@@ -278,13 +278,13 @@ Leuschel, M., Samia, M., Bendisposto, J.: Easy graphical animation and formula
 visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 
 ------------------------------------------------------------------------------------
-## Paper: A Solution to the TTC’15 Model Execution Case Using the GEMOC Studio
+## Benoit Combemale, Olivier Barais, Cédric Brun and al. A Solution to the TTC’15 Model Execution Case Using the GEMOC Studio. Transformation Tool Contest. 2015.
 * Sirius Animator is used to develop a graphical animator, the GEMOC execution engine is used to execute the conforming models according to the operational semantics (xDSMLs).
 * A model animator parameterized by the graphical representation defined with Sirius Animator to animate executable models.
 * withAnimationAndTrace: execution within the GEMOC modeling workbench, with support of the animation and of the trace management
 
 ------------------------------------------------------------------------------------
-## Paper: Applying formal reasoning to model transformation: The Meeduse solution
+## Akram Idani, German Vega, Michael Leusche. Applying formal reasoning to model transformation: The Meeduse solution. TTC- 2019.
 * Meeduse, combined with ProB, provides three strategies: random animation, interactive animation and model-checking.
 * Animator: in Meeduse, animation of B specifications is done using the ProB tool.
 * The component Animator asks ProB to animate B operations and gets the reached state by means of B variable valuations. Then, the Animator translates back these valuations to the initial EMF model resulting in automatic synchronization of the model.
