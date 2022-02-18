@@ -291,9 +291,9 @@ visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 * Apply the Meeduse’s Animator synchronization capabilities to produce the resulting EMF output model from a given input model.
 
 ------------------------------------------------------------------------------------
-## Paper: Traceability Visualization in Model Transformations with TraceVis
+## van Amstel, Marcel and van den Brand, Mark and Serebrenik, Alexander. Traceability Visualization in Model Transformations with TraceVis. ICMT. 2012.
 ------------------------------------------------------------------------------------
-## Paper: Motrusca: interactive model transformation use case repository
+## Joost van Pinxten and Twan Basten. Motrusca: interactive model transformation use case repository, YDS, 2014.
 ------------------------------------------------------------------------------------
 ## Meng Zhu, Alf Inge Wang. Model-Driven Game Development: A Literature Review. CSUR, 2019
 
