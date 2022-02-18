@@ -8,13 +8,13 @@
 * Paper published in  IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-## Paper: An OCL-Based Framework for Model Transformations
+## Duc-Hanh Dang1, Martin Gogolla, An OCL-Based Framework for Model Transformations,VNU Journal of Science, 2015
 ###  The authors talk about the animation of Transformation: 
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
 
 
-## Paper: Behavioral Reactivity and Real Time Programming in XML Functional Programming meets SMIL Animation
+## King, Peter and Schmitz, Patrick and Thompson, Simon, Behavioral Reactivity and Real Time Programming in XML Functional Programming meets SMIL Animation, DocEng 2004
 
 
 
