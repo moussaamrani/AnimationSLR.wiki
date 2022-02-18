@@ -1,6 +1,6 @@
 # READINGS
 
-## Conal Elliott An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation, IEEE TRANSACTIONS ON SOFTWARE ENGINEERING 1999
+## Conal Elliott. An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation . IEEE TRANSACTIONS ON SOFTWARE ENGINEERING 1999
 ### Interesting remarks
 * **Motivation of the DSL approach**: The authors mentioned that graphics programmers have to spend much of their effort on programming of interactive 3D and multimedia animations
 * The approach is based on a general notion of behaviors: The animation being viewed is an image-valued behavior  varying in time.
@@ -8,7 +8,7 @@
 * Paper published in  IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-## Duc-Hanh Dang1, Martin Gogolla, An OCL-Based Framework for Model Transformations,VNU Journal of Science, 2015
+## Duc-Hanh Dang1, Martin Gogolla. An OCL-Based Framework for Model Transformations. VNU Journal of Science, 2015
 ###  The authors talk about the animation of Transformation: 
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
@@ -20,7 +20,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Robert France, Bernhard Rumpe, Model-driven Development of Complex Software: A Research Roadmap, Future of Software Engineering 2007 at ICSE
+## Robert France, Bernhard Rumpe. Model-driven Development of Complex Software: A Research Roadmap. Future of Software Engineering 2007 at ICSE
 ### Interesting remarks
 * In this paper, authors were interested in Model testing with providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled.
 * Also aims to provide modelers with feedback durant model testing on the adequacy of their models. 
@@ -33,13 +33,13 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Andreas Pleuss and Heinrich Hussmann, Model-driven development of interactive multimedia applications with MML, 2011
+## Andreas Pleuss and Heinrich Hussmann. Model-driven development of interactive multimedia applications with MML. 2011
 ### Interesting remarks
 * The authors presente  Multimedia Modeling Language (MML), a modeling language for interactive multimedia applications, and an associated MDD approach.
 * Authors mean by Animation "any kind of change over the time, like changing its position on the screen or changing its shape"
 * Media Component which an be Audio, Video, 2D Animation2, 3D Animation, Graphics, Image, or Text.
 
-## RIEMER VAN ROZEN, Languages of Games and Play: A Systematic Mapping Study, ACM Comput 2020.
+## RIEMER VAN ROZEN. Languages of Games and Play: A Systematic Mapping Study. ACM Comput 2020.
 * As the title suggests, this paper is a long survey (pages 102, ACM'21) that discusses the techniques and the approaches to automated Game Design (AGD).
 ## Snowballing
 * RAIL Reactive AI Language (RAIL) is a metamodel-based DSL for modeling behaviors in adventure games
@@ -56,10 +56,10 @@ Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Job N. Nyameino, Fazle Rabbi and al, A Model Driven Approach to the Development of Gamified Interactive Clinical Practice Guidelines, ENASE 2019
+## Job N. Nyameino, Fazle Rabbi and al. A Model Driven Approach to the Development of Gamified Interactive Clinical Practice Guidelines. ENASE 2019
 * The authors present a model-driven approach to the design and development of a gamified system for e-learning. 
 
-## Paper: Integration of Visual Contracts and Model Transformation for Enhanced MDE Development
+## Matt Selway, Georg Grossman, Markus Stumptner et al. Integration of Visual Contracts and Model Transformation for Enhanced MDE Development. MODELS '18.
 ### Interesting remarks
 * Most model transformation tools, however, do not provide capabilities to verify model transformations
 * The formal graphical nature of PaMaMo leads a to more concise and understandable representation of the preconditions, postconditions, and invariants than using only OCL
@@ -71,7 +71,7 @@ Werner Retschitzegger, Johannes Schönböck, and Wieland Schwinger. 201
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 
-## Heather Goldsby, Betty Cheng,Sascha Konrad, and Stephane Kamdoum, A Visualization Framework for the Modeling and Formal Analysis of High Assurance Systems, MoDELS 2006
+## Heather Goldsby, Betty Cheng,Sascha Konrad, and Stephane Kamdoum. A Visualization Framework for the Modeling and Formal Analysis of High Assurance Systems. MoDELS 2006
 ### Interesting remarks
 * The authors propose "**Theseus** prototype" that accepts as input a UML model and the trace file for a counterexample generated from a
 model checker for an error detected in the UML model, and produces a state diagram animation and sequence diagram depicting the counterexample.
@@ -82,7 +82,7 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 * The user has the option of either stepping (single or multi-step) through the animation or running through the complete counterexample, where color changes are used to depict state and transition traversals.
 * ACM MoDELS'06
 
-## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, and al, Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors, Computer Sience 2006.
+## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, and al, Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors. Computer Sience 2006.
 ### Interesting remarks
 * The authors extend the DiaMeta toolkit facilitate the implementation of editors for complex animated models and languages with preferably minimal effort.
 * They introduce the modeling language AML (Animation Modeling Language) for specification of dynamic behavior including animations.
@@ -93,7 +93,7 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 
 
 --------------------------------------------------------------------------------------------------------------------------
-## Philip Guin, Eugene Syriani, Model-based Animation of Micro-Traffic Simulation – WIP, DEVS, 2013.
+## Philip Guin, Eugene Syriani. Model-based Animation of Micro-Traffic Simulation – WIP, DEVS, 2013.
 ### Interesting remarks
 * The authors propose a generic framework for graphically animating the visualization of DEVS simulations to enable testing of the simulation model at the domainspecific level. 
 * After the simulation has terminated. In this step the trace log is filtered and transformed into an animation model. Animator takes as input an animation DSM (a domain-specific model) and transforms it into a series of HTTP requests to the AToMPM server. AToMPM Server handles any request received to manipulate a model and propagates the change to the views of all registered clients.
@@ -101,41 +101,41 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 
 -------------------
 
-## King, Peter and Schmitz, Patrick and Thompson, Simon,Behavioral Reactivity and Real Time Programming in XML: Functional Programming meets SMIL Animation, DocEng 2004
+## King, Peter and Schmitz, Patrick and Thompson, Simon. Behavioral Reactivity and Real Time Programming in XML: Functional Programming meets SMIL Animation. DocEng 2004
 ### Main Idea:
 * The authors discuss how to extend the power of declarative modeling for the context of SMIL Animation, SVG, and XML-based languages which may dynamically react to continuously varying inputs, both in a
 continuous way and by triggering discrete, user-defined, events.
 
 -------------------
 
-## Xavier Crégut, Benoît Combemale, Marc Pantel, Raphaël Faudoux , and Jonatas Pavei, Generative Technologies for Model Animation in the TopCased Platform, ECMFA 2010.
+## Xavier Crégut, Benoît Combemale, Marc Pantel, Raphaël Faudoux , and Jonatas Pavei. Generative Technologies for Model Animation in the TopCased Platform. ECMFA 2010.
 ### Main Ideas:
 * The authors propose a Model animators in the TOPCASED project only allowed to change graphical properties (like color, font, etc.) of graphical elements (e.g;  animate UML state charts, current states were shown in red and fireable transition were displayed in green.
 * Model animation allows to design interactively the behavioral verification scenario that fits the current state of the models.
 
 -----------------
-## Huseyin Ergin, Eugene Syriani, JeffGraya, Design pattern oriented development of model transformations, 2016
+## Huseyin Ergin, Eugene Syriani, JeffGraya. Design pattern oriented development of model transformations. 2016
 DISCARDED: No animation in this paper
 
 
 -------------------
-Efroni, Sol and Harel, David and Cohen, Irun R, Reactive Animation: Realistic Modeling of Complex Dynamic Systems, journal= Computer,2005.
+Efroni, Sol and Harel, David and Cohen, Irun R. Reactive Animation: Realistic Modeling of Complex Dynamic Systems. journal= Computer,2005.
 DISCARDED: No animation in this paper
 
 
 -------------------
-## Idir Aït-Sadoune, Yamine Aït-Ameur, Stepwise Design of BPEL Web Services Compositions: An Event B Refinement Based Approach, SERA 2010.
+## Idir Aït-Sadoune, Yamine Aït-Ameur. Stepwise Design of BPEL Web Services Compositions: An Event B Refinement Based Approach. SERA 2010.
 DISCARDED: No animation in this paper
 
 
 
 -------------------
-## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, Andr´e Wittenburg, Using Model  ransformation for Generating Visualizations from Repository Contents An Application to Software Cartography, Computer Sience 2006
+## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, Andr´e Wittenburg. Using Model  ransformation for Generating Visualizations from Repository Contents An Application to Software Cartography. Computer Sience 2006
 DISCARDED: No animation in this paper
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-## Benoit Combemale, Xavier Crégut, Jean-Pierre Giacometti,  Pierre Michel, and al, Introducing Simulation and Model Animation in the MDE Topcased Toolkit, ERTS,2008.
+## Benoit Combemale, Xavier Crégut, Jean-Pierre Giacometti,  Pierre Michel, and al. Introducing Simulation and Model Animation in the MDE Topcased Toolkit. ERTS,2008.
 
 * The Topcased toolkit aims at providing a framework integrating existing tools for easily defining new DSML  for
 safety critical embedded systems. 
@@ -149,13 +149,13 @@ safety critical embedded systems.
 * Simulation engine: The simulation engine is in charge of updating the dynamic properties of the animated model according to one event occurrence.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-## Tracy Lewis, Mary Beth Rosson, John Carroll, Cheryl Seals, A Community Learns Design: Towards a Pattern Language for Novice Visual Programmers,  HCC’2002.
+## Tracy Lewis, Mary Beth Rosson, John Carroll, Cheryl Seals. A Community Learns Design: Towards a Pattern Language for Novice Visual Programmers.  HCC. 2002.
 
 DISCARDED: ?? 
 
 
 -------------------------------------
-## Stefan Hennig, Jan Van den Bergh, Kris Luyten, and Annerose Braune,  User Driven Evolution of User Interface Models— the FLEPR Approach, IFIP Conference on Human-Computer Interaction, 2011.
+## Stefan Hennig, Jan Van den Bergh, Kris Luyten, and Annerose Braune.  User Driven Evolution of User Interface Models— the FLEPR Approach. IFIP Conference on Human-Computer Interaction. 2011.
 ### Interesting remarks
 * Movisa’s metamodel for define UI components of interactive systems in industrial automation that require complex graphical representations (e.g. visualization of a plant process).
 * An Animation category captures properties defining the dynamic behavior of UI components in order to reflect the current state of the process. Thus, properties of the Animation influence properties of the Representation during runtime such as Position, Size, or Border Color.
@@ -166,7 +166,7 @@ DISCARDED: ??
 ### Interesting remarks
 
 ------------------------------------------------------------------------------------
-## Kevin Matlage and Andy Gill , Every Animation Should Have a Beginning, a Middle, and an End A Case Study of using a Functor-based Animation Language, TFP 2010
+## Kevin Matlage and Andy Gill. Every Animation Should Have a Beginning, a Middle, and an End A Case Study of using a Functor-based Animation Language. TFP 2010
 ### Interesting remarks
 * The authors introduce an animation DSL and show how it captures the concept animation of beginning, a Middle, and an End. 
 * This DSL provide  primitives, and a helper combinators  for creating dynamic animation quickly.
@@ -175,22 +175,20 @@ DISCARDED: ??
 ## Paper: Reactive Animation: Realistic Modeling of Complex Dynamic Systems
 DISCARDED: ??
 
-
-
 ------------------------------------------------------------------------------------
 ## Paper: Using visualisation to elicit domain information as part of the Model Driven Architecture approach
 ## Snowballing
-1. Letelier and Ramos, I. Validation of Conceptual Models by Animation in an Scenario-based Approach. in ACM Conference on ObjectOriented Programming, Systems,Languages, and Applications: Workshop on scenario-based round-trip engineering., 2000. Minneapolis, Minnesota, USA.
+1. Letelier and Ramos, I. Validation of Conceptual Models by Animation in an Scenario-based Approach. in ACM Conference on ObjectOriented Programming, Systems, Languages, and Applications: Workshop on scenario-based round-trip engineering., 2000. Minneapolis, Minnesota, USA.
 2. J. Magee, N. Pryce, D.Giannakopoulou and Kramer, J. Graphical Animation of Behavior Models. in Proceedings of the 22nd International Conference on
 Software Engineering, 2000
 
 ------------------------------------------------------------------------------------
-## Paper: Model-Driven Iterative Development of 3D Web-Applications Using SSIML, X3D and JavaScript
+## Matthias Lenk, Arnd Vitzthum. Model-Driven Iterative Development of 3D Web-Applications Using SSIML, X3D and JavaScript, Web3D '12.
 * MDD approache for 3D-development applications have been proposed for animation purposes (e.g. 3D scene to animate the robot). 
 
 
 ------------------------------------------------------------------------------------
-## Paper: The Relevance of Model-Driven Engineering Thirty Years from Now
+## Gunter Mussbacher, Daniel Amyot, Ruth Breu, and al. The Relevance of Model-Driven Engineering Thirty Years from Now. MODELS. 2014
 
 ## Snowballing
 ### Model understanding can be achieved through animation and visualization
@@ -205,19 +203,19 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 4. Sol, E., Harel, D., Cohen, I.R.: Reactive animation: Realistic modeling of complex dynamic systems. Computer 38(1), 38–47 (2005)
 
 ------------------------------------------------------------------------------------
-## Paper: Visual Debugging Support for Graph Rewriting based Model Transformations
+## Tamás Mészáros, Péter Fehér, László Lengyel. Visual Debugging Support for Graph Rewriting based Model Transformations. EuroCon. 2013.
 * The authors have introduced the visual traceability and the debugging of transformations (i.e. the runtime behavior) that support the continuous animation of the modifications performed on the models.
 * The solution facilitates the step-by-step execution of model transformations, the visualization of the overall state of the transformation and also supports individual matches. 
 * Furthermore, it provides the possibility to influence the behavior of the transformation at runtime.
 * Case study from the MATLAB Simulink domain.
 
 ------------------------------------------------------------------------------------
-## Paper: MDA Game Design for Video Game Development by Genre:
-* The authors present a metamodel to design and  generate a 2D game  that allows the specification for a high level abstraction independently of platform. 
+## R. Vargas, Georgina Arellano, Hector D. Beltran, Leopoldo Zepeda-Sánchez, R. Quintero, L. Vega. MDA Game Design for Video Game Development by Genre:
+* The authors present a metamodel to design and  generate a 2D game  that allows the specification for a high level abstraction independently of platform. MoDELS 2013.
 
 
 ------------------------------------------------------------------------------------
-## Paper: Programming Animation Using Behavioral Programming
+## David Harel and Shani Nitzan. Programming Animation Using Behavioral Programming. International Publishing Switzerland. 2015.
 
 * The authors adapt behavioral programming to define discrete and continuous behavior, which are then run simultaneously, interacting with each other, and resulting in a smooth hybrid animation.
 ## Snowballing
@@ -226,7 +224,7 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 3. Devillers, F., Donikian, S.: A scenario language to orchestrate virtual world evolution. In: SCA 2003: Proceedings of the 2003 ACM SIGGRAPH/Eurographics Symposium on Computer Animation, Aire-la-Ville, Switzerland, Switzerland, pp. 265–275. Eurographics Association (2003)
 
 ------------------------------------------------------------------------------------
-## Paper: Requirements-Driven Visualizations for Big Data Analytics: a Model-Driven approach
+## Ana Lavalle, Alejandro Maté, Juan Trujillo. Requirements-Driven Visualizations for Big Data Analytics: a Model-Driven approach. ER 2019.
 DISCARDED: No animation in this paper
 
 
