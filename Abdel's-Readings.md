@@ -1,6 +1,6 @@
 # READINGS
 
-## Paper: An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation
+## Conal Elliott An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation, IEEE TRANSACTIONS ON SOFTWARE ENGINEERING 1999
 ### Interesting remarks
 * **Motivation of the DSL approach**: The authors mentioned that graphics programmers have to spend much of their effort on programming of interactive 3D and multimedia animations
 * The approach is based on a general notion of behaviors: The animation being viewed is an image-valued behavior  varying in time.
