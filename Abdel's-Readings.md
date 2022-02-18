@@ -230,12 +230,12 @@ DISCARDED: No animation in this paper
 
 
 ------------------------------------------------------------------------------------
-## Paper: Towards a runtime model based on colored Petri-nets for the execution of model transformations
+## Thomas Reiter, Manuel Wimmer and al. Towards a runtime model based on colored Petri-nets for the execution of model transformations. Workshop on Models and Aspects, 2007.
 * The authors have presented a M2M transformation’s execution state based on colored Petri-nets. 
 * In addition, a TROPIC prototype (TRansformations on Petri-nets In Color) for debugging purposes and visualization of a transformation’s state.
 
 ------------------------------------------------------------------------------------
-## Paper: Incremental Development of a Safety Critical System Combining formal Methods and DSMLs − Application to a Railway System
+## Akram Idani1, Yves Ledru and al. Incremental Development of a Safety Critical System Combining formal Methods and DSMLs − Application to a Railway System. FMICS, 2019.
 * The authors make DSL provable and also executable through the animation of their expected behaviour.
 * Operational semantics of these models are described using high-level Petri-nets, especially coloured Petri-nets (CPnets).
 * The framework is engineered using EMF and Sirius.
@@ -255,13 +255,13 @@ results,  animate a model transformation with a visual form:  movements, color c
 
 
 ------------------------------------------------------------------------------------
-## Paper: Behavioral interfaces for executable DSLs
+## Dorian Leroy, Erwan Bousse, Manuel Wimmer, et al. Behavioral interfaces for executable DSLs. SoSyM 2020.
 
 ------------------------------------------------------------------------------------
-## Paper: Design, Implementation and Animation of Spreadsheets in the Lrc System
+## Joao Saraiva. Design, Implementation and Animation of Spreadsheets in the Lrc System. Computer Science. 2004.
 
 ------------------------------------------------------------------------------------
-## Paper:Shape-Diverse DSLs: Languages without Borders (Vision Paper)
+## Fabien Coulon, Thomas Degueule, Tijs van der Storm, Benoit Combemale . Shape-Diverse DSLs: Languages without Borders (Vision Paper). ACM SIGPLAN. 2018
 
 ------------------------------------------------------------------------------------
 ## Paper: Model Integration Approach from SysML to MATLAB/Simulink
