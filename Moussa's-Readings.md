@@ -170,6 +170,8 @@ MM: EMF
 TRAFO: Event-B, with an overlay of Coloured PN (translated into B)
 V-MM is not properly explained; the trafo is animated through Pro-B, a B animator.
 
+Interesting [video](http://vasco.imag.fr/tools/meeduse/#videos) showcasing Meeduse.
+
 **CHECK RELATED PUBLICATIONS**
 
 
