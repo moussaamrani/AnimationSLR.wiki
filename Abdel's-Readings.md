@@ -155,7 +155,7 @@ DISCARDED: ??
 
 
 -------------------------------------
-## Paper: User Driven Evolution of User Interface Models— the FLEPR Approach
+## Stefan Hennig, Jan Van den Bergh, Kris Luyten, and Annerose Braune,  User Driven Evolution of User Interface Models— the FLEPR Approach, IFIP Conference on Human-Computer Interaction, 2011.
 ### Interesting remarks
 * Movisa’s metamodel for define UI components of interactive systems in industrial automation that require complex graphical representations (e.g. visualization of a plant process).
 * An Animation category captures properties defining the dynamic behavior of UI components in order to reflect the current state of the process. Thus, properties of the Animation influence properties of the Representation during runtime such as Position, Size, or Border Color.
@@ -166,7 +166,7 @@ DISCARDED: ??
 ### Interesting remarks
 
 ------------------------------------------------------------------------------------
-## Paper: Every Animation Should Have a Beginning, a Middle, and an End A Case Study of using a Functor-based Animation Language
+## Kevin Matlage and Andy Gill , Every Animation Should Have a Beginning, a Middle, and an End A Case Study of using a Functor-based Animation Language, TFP 2010
 ### Interesting remarks
 * The authors introduce an animation DSL and show how it captures the concept animation of beginning, a Middle, and an End. 
 * This DSL provide  primitives, and a helper combinators  for creating dynamic animation quickly.
