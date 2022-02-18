@@ -295,10 +295,10 @@ visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 ------------------------------------------------------------------------------------
 ## Paper: Motrusca: interactive model transformation use case repository
 ------------------------------------------------------------------------------------
-## Paper: Model-Driven Game Development: A Literature Review
+## Meng Zhu, Alf Inge Wang. Model-Driven Game Development: A Literature Review. CSUR, 2019
 
 ------------------------------------------------------------------------------------
-## Paper: Formal model-driven executable DSLs : Application to Petri-nets
+## Akram Idani. Formal model-driven executable DSLs : Application to Petri-nets. DETECT. 2020.
 * Meeduse tool and showed how to bridge the gap between MDE and a proof-based formal approach. 
 * Meeduse tool provides and interactive animation, which is useful for domain experts
 * MeeNET a proved Petrinet designer and animator powered by Meeduse and built on top of PNML (Petri-Net Markup Language).
@@ -309,7 +309,7 @@ animation technique.
 2. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
 
 ------------------------------------------------------------------------------------
-## Paper: Validating UML and OCL Models in USE by Automatic Snapshot Generation. Software and Systems Modeling
+## Martin Gogolla, J¨orn Bohling, Mark Richters. Validating UML and OCL Models in USE by Automatic Snapshot Generation. Software and Systems Modeling. SoSyM, 2005.
 * The authors propose an approach for animating and testing UML class diagrams in order detects errors in the early development stages of UML model development. 
 * The authors define the notion of a snapshot for testing UML designs. A snapshot is an object diagram that represents system
 states at any time with objects, attribute values and links. Snapshots can be declaratively defined using a language called ASSL.
