@@ -319,6 +319,10 @@ In Proc. EuroMicro, Vol. 2, pages 2237–2243. IEEE, Los Alamitos, 1999.
 1. C. Ermel. Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation. PhD thesis, Technische Universität Berlin, Fak. IV, Books on Demand, Norderstedt, 2006.
 2. Dinh-Trong, T.T., Ghosh, S., France, R.B., Hamilton, M., Wilkins, B.: UMLAnT: An eclipse plugin for animating and testing UML Designs. In: Storey, M.D., Burke, M.G., Cheng, L., van der Hoek, A. (eds.) ETX. pp. 120–124. ACM (2005)
 
+# Bassim Chabibi, Mahmoud Nassar. SimulML A DSML for Simulating SysML Models, Journal of Computing Science and Engineering, 2019
+THIS PAPER SHOULD BE DISCUSSED
+
+
 
 
 
