@@ -396,6 +396,7 @@ DISCARDED
 * Sequenes for the animation are derived by traversing the testgraph.
 * A tool support is presented to help users construct  testgraphs and automate their traversal.
 # Yentl Van Tendeloo, Hans Vangheluwe. THE MODELVERSE A TOOL FOR MULTI-PARADIGM MODELLING AND SIMULATION, winter simulation conference 2017
+DISCARDED
 
 
 
