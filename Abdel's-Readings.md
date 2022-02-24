@@ -365,7 +365,7 @@ DISCARDED
 * The tool: **(1)** automatically GSMs (generates parallel state machines) from goal operationalizations, **(2)** instantiates those machines to specific instances created by users at animation time, **(3)** executes them from concurrent events input by multiple users, **(3)** monitors property violations at animation time, and **(4)** visualizes concurrent simulations in terms of animated scenes.
 ## Istvan Rath, David Vago, Daniel Varro. Design-time Simulation of Domain-Specific Models by Incremental Pattern Matching. VLHCC 2008
 DISCARDED: No animation in this paper
-
+# Jean-Marie Gauthier, Fabrice Bouquet, Ahmed Hammad, and Fabien Peureux. A SysML Formal Framework to Combine Discrete and Continuous Simulation for Testing. ICFEM 2015
 
 
 
