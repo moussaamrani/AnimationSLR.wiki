@@ -337,7 +337,12 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 * The model can then be updated by importing the simulation/execution trace back into the modeling tool.
 # El Arbi Aboussoror, Ileana Ober, Iulian Ober. Seeing Errors Model Driven Simulation. MODELS 2012
 * I can't download this paper.
-
+# Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation
+* This thesis is to improve the validation process for visual behavioral models by providing a formal framework and tool support for simulation and animation based on graph transformation.
+* A simulation specification is mapped to an animation by so-called simulation-to-animation model-and-rule transformation (S2A transformation).
+* S2A mapping is specified formally.
+* S2A requires semantical correctness and completeness of the resulting model in the animation view.
+* Design and implementation of a prototypical tool by The extensions of GENGED. 
 
 
 
