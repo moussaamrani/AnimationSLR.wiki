@@ -387,6 +387,7 @@ DISCARDED
 # Leuschel, Michael and Bendisposto, Jens and Dobrikov, and al. From Animation to Data Validation The ProB Constraint Solver 10 Years On. Formal Methods Applied to Complex System2014
 # Michael Leuschel, Michael Butler. ProB an automated analysis toolset for the B method. STTT. 2008.
 # Sema Çam, Orcun Dayibas Orcun, Dayibas Bilge, Kaan GörürBilge and al. Supporting-simulation-experiments-with-megamodeling. 2018
+DISCARDED
 # SIMON VAN MIERLO, HANS VANGHELUWE. Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure. TOMACS 2020
 DISCARDED
 # Tim Miller, Paul Strooper. Model-Based Specification Animation Using Testgraphs. TECHNICAL REPORT. 2002
