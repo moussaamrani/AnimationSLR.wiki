@@ -329,6 +329,13 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 * User Interface developed on JavaFX for the Pac-Man DSL to receive stimuli sent to models.
 
 # Colin Atkinson, Ralph Gerbig, Noah Metzger. On the Execution of Deep Models. MODELS 2015
+### Interesting Remarks
+* This work _Deep modeling environment Melanee_ for model execution and simulation
+* Deep Model representing the executed game (left-hand side) and the Game Engine executing the deep model (right-hand side). 
+* The model is implemented in the deep modeling environment Melanee and the game engine is implemented in Java.
+* Both parts communicate via sockets
+* The model can then be updated by importing the simulation/execution trace back into the modeling tool.
+
 
 
 
