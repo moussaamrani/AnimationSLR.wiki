@@ -345,6 +345,7 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 * Design and implementation of a prototypical tool by The extensions of GENGED. 
 
 # Erwan Bousse, Tanja Mayerhofer, Benoit Combemale and al. Advanced and efficient execution trace management for executable domain-specific modeling languages. SoS'19
+## Interesting remarks
 * The authors propose a MM of model executions traces required by dynamic V&V. 
 * The author have mentioned that observing the in-place modifications of a model can be acheived by graphical animation.
 # Frédéric Devillers1 and Stéphane Donikian. A Scenario Language to orchestrate Virtual World Evolution. 2003.
@@ -366,6 +367,7 @@ DISCARDED
 ## Istvan Rath, David Vago, Daniel Varro. Design-time Simulation of Domain-Specific Models by Incremental Pattern Matching. VLHCC 2008
 DISCARDED: No animation in this paper
 # Jean-Marie Gauthier, Fabrice Bouquet, Ahmed Hammad, and Fabien Peureux. A SysML Formal Framework to Combine Discrete and Continuous Simulation for Testing. ICFEM 2015
+## Interesting remarks
 * This paper introduces a formal SysML-based framework to combine both discrete and continuous simulation to validate physical systems at the early stage of development.
 * The animation in this paper  is defined as a discrete evaluation of the model.
 * Simulation in this paper means real-time simulation of the model in a continuous-time process.
@@ -388,6 +390,7 @@ DISCARDED
 ## Interesting remarks
 * The animation PROB and model checking capabilities have helped many users understand and debug B specifications (e.g. no deadlock can appear) .
 # Michael Leuschel, Michael Butler. ProB an automated analysis toolset for the B method. STTT. 2008.
+## Interesting remarks
 * ProB’s animation facilities allow users to gain confidence in their specifications. 
 * The first graphical user interface of the ProB animator was developed using the Tcl/Tk library of SICStus Prolog.
 # Sema Çam, Orcun Dayibas Orcun, Dayibas Bilge, Kaan GörürBilge and al. Supporting-simulation-experiments-with-megamodeling. 2018
@@ -395,6 +398,7 @@ DISCARDED
 # SIMON VAN MIERLO, HANS VANGHELUWE. Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure. TOMACS 2020
 DISCARDED
 # Tim Miller, Paul Strooper. Model-Based Specification Animation Using Testgraphs. TECHNICAL REPORT. 2002
+## Interesting remarks
 * This paper presents a framework for systematically animating specification actions using test graphs  to chek properties and the behaviour of specification.
 * Test graphs is a  directed graphs that partially model the specification being animated (i.e. the possible states and transitions of a specification).
 * Sequenes for the animation are derived by traversing the testgraph.
