@@ -360,7 +360,7 @@ DISCARDED
 
 # Hung Tran Van, Axel van Lamsweerde, Philippe Massonet, Christophe Ponsard. Goal-Oriented Requirements Animation. RE’04
 * The paper present an how to animate a goal-oriented requirements models (i.e. checking software specifications). 
-* The authors call simulation the execution of a model and animation the visualization of a simulation in some graphical form. 
+* The authors call _simulation the execution of a model_ and _animation the visualization of a simulation_ in some graphical form. 
 * During animation of a requirements model, the user can use _the Animation Watchdog_ to monitor/debug incorrect goal.
 * The tool: **(1)** automatically generates parallel state machines from goal operationalizations, **(2)** instantiates those machines to specific instances created by users at animation time, **(3)** executes them from concurrent events input by multiple users, **(3)** monitors property violations at animation time, and **(4)** visualizes concurrent simulations in terms of animated scenes in the domain.
 
