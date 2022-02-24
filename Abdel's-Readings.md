@@ -363,6 +363,10 @@ DISCARDED
 * The authors call _simulation the execution of a model_ and _animation the visualization of a simulation_ in some graphical form. 
 * During animation of a requirements model, the user can use _the Animation Watchdog_ to monitor/debug incorrect goal.
 * The tool: **(1)** automatically GSMs (generates parallel state machines) from goal operationalizations, **(2)** instantiates those machines to specific instances created by users at animation time, **(3)** executes them from concurrent events input by multiple users, **(3)** monitors property violations at animation time, and **(4)** visualizes concurrent simulations in terms of animated scenes.
+## Istvan Rath, David Vago, Daniel Varro. Design-time Simulation of Domain-Specific Models by Incremental Pattern Matching. VLHCC 2008
+DISCARDED: No animation in this paper
+
+
 
 
 
