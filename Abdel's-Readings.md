@@ -379,8 +379,8 @@ animation development)
 * Each animation activity corresponds to a single clock variable in the timed automata model
 * Each animation activity consists of a _command_ to start the activity and one or more _conditions_ that it signals as the animation progresses. 
 * Animation activities are associated with model action labels using two relations:  **Actions** and **Controls**. 
-* The Actions relation maps _model action_ labels to _animation commands_.
-* The Controls relation maps _action labels_ to _animation conditions_.
+* _The Actions relation_ maps _model action_ labels to _animation commands_.
+* _The Controls relation_ maps _action labels_ to _animation conditions_.
 
 # Julien Deantoni, Modeling the Behavioral Semantics of Heterogeneous Languages and their Coordination. ACVI 2016
 # Leuschel, Michael and Bendisposto, Jens and Dobrikov, and al. From Animation to Data Validation The ProB Constraint Solver 10 Years On. Formal Methods Applied to Complex System2014
