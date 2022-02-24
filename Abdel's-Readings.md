@@ -350,6 +350,14 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 # Frédéric Devillers1 and Stéphane Donikian. A Scenario Language to orchestrate Virtual World Evolution. 2003.
 DISCARDED
 
+# Heinrich C. Mayr, Sudha Ram, Wolfgang Reisig, and Markus Stumptner. Next Generation Domain Specific Conceptual Modeling Principles and Methods. Dagstuhl Reports. 2019
+## Using High-level Petri Nets in Domain Specific Language Design/ Integrated Simulation of Domain-Specific Modeling Languages with Petri Net-Based Transformational Semantics
+### GENERAL REMARKS (I read only the abstract, i cannot download the paper!!) 
+* Gap: The problem with transformational approaches is that the inspection of the system during execution is not possible in the original representation. 
+* This contribution focuses on the provision of simulation and animation feedback for models.
+* The RMT proposed approach (Renew Meta-Modeling and Transformation) applies transformational semantics using Petri net formalisms as target languages in order to produce quick results for the development of modeling techniques.
+* States, state changes / transitions, events, processes and related terms (firing, activation, conflict resolution, synchronization etc.) can be covered with RMT in the development of DSLs..
+
 
 
 
