@@ -366,6 +366,10 @@ DISCARDED
 ## Istvan Rath, David Vago, Daniel Varro. Design-time Simulation of Domain-Specific Models by Incremental Pattern Matching. VLHCC 2008
 DISCARDED: No animation in this paper
 # Jean-Marie Gauthier, Fabrice Bouquet, Ahmed Hammad, and Fabien Peureux. A SysML Formal Framework to Combine Discrete and Continuous Simulation for Testing. ICFEM 2015
+* The animation in this paper  is defined as a discrete evaluation of the model.
+* Simulation in this paper means real-time simulation of the model in a continuous-time process.
+* The authors describe the test engine that enables to animate SysML models and apply Model-Based Testing (MBT)  strategies to provide early validation of functional and non-functional properties.
+* For animation purpose, state machines are defined. 
 
 
 
