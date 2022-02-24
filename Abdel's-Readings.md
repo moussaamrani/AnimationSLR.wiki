@@ -335,6 +335,8 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 * The model is implemented in the deep modeling environment Melanee and the game engine is implemented in Java.
 * Both parts communicate via sockets
 * The model can then be updated by importing the simulation/execution trace back into the modeling tool.
+# El Arbi Aboussoror, Ileana Ober, Iulian Ober. Seeing Errors Model Driven Simulation. MODELS 2012
+* I can't download this paper.
 
 
 
