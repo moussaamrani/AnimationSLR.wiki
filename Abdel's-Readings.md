@@ -325,6 +325,10 @@ THIS PAPER SHOULD BE DISCUSSED
 # Chaining Model Transformations for System Model Verification Application to Verify Capella Model with Simulink. MODELSWARD. 2020
 Description of approach that analyze dataflow diagrams of a modeling tool "Capella" and transform its to a Simulink model. No animation at all.
 
+# Dorian Leroy, Erwan Boussey, Manuel Wimmerz, Benoit Combemalex, Wieland Schwinger. Create and Play your Pac-Man Game with the GEMOC Studio. MODELS 2017.
+* The authors present a demo paper by playing a Pac-Man game in the language workbench of the GEMOC Studio.
+* User Interface developed on JavaFX for the Pac-Man DSL to receive stimuli sent to models.
+
 
 
 
