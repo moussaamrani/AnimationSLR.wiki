@@ -347,6 +347,8 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 # Erwan Bousse, Tanja Mayerhofer, Benoit Combemale and al. Advanced and efficient execution trace management for executable domain-specific modeling languages. SoS'19
 * The authors propose a MM of model executions traces required by dynamic V&V. 
 * The author have mentioned that observing the in-place modifications of a model can be acheived by graphical animation.
+# Frédéric Devillers1 and Stéphane Donikian. A Scenario Language to orchestrate Virtual World Evolution. 2003.
+DISCARDED
 
 
 
