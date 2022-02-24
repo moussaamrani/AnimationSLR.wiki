@@ -377,10 +377,10 @@ DISCARDED: No animation in this paper
 animation development)
 * An animation is broken down into a set of activities. 
 * Each animation activity corresponds to a single clock variable in the timed automata model
-* Each animation activity consists of a command to start the activity and one or more conditions that it signals as the animation progresses. 
-*Animation activities are associated with model action labels using two relations: - Actions and Controls. 
-* The Actions relation maps model action labels to animation commands
-* The Controls relation maps action labels to animation conditions
+* Each animation activity consists of a _command_ to start the activity and one or more _conditions_ that it signals as the animation progresses. 
+* Animation activities are associated with model action labels using two relations:  **Actions** and **Controls**. 
+* The Actions relation maps _model action_ labels to _animation commands_.
+* The Controls relation maps _action labels_ to _animation conditions_.
 
 
 
