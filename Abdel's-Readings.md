@@ -13,9 +13,6 @@
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
 
-# Colin Atkinson, Ralph Gerbig, Noah Metzger. On the Execution of Deep Models. MODELS 2015
-
-
 ## King, Peter and Schmitz, Patrick and Thompson, Simon, Behavioral Reactivity and Real Time Programming in XML Functional Programming meets SMIL Animation, DocEng 2004
 
 
@@ -330,6 +327,8 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 # Dorian Leroy, Erwan Boussey, Manuel Wimmerz, Benoit Combemalex, Wieland Schwinger. Create and Play your Pac-Man Game with the GEMOC Studio. MODELS 2017.
 * The authors present a demo paper by playing a Pac-Man game in the language workbench of the GEMOC Studio.
 * User Interface developed on JavaFX for the Pac-Man DSL to receive stimuli sent to models.
+
+# Colin Atkinson, Ralph Gerbig, Noah Metzger. On the Execution of Deep Models. MODELS 2015
 
 
 
