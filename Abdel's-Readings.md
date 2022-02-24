@@ -372,6 +372,15 @@ DISCARDED: No animation in this paper
 * The authors describe the test engine that enables to animate SysML models and apply Model-Based Testing (MBT)  strategies to provide early validation of functional and non-functional properties.
 * For animation purpose, state machines are defined. 
 
+# Graphical Animation of Behavior Models
+* The paper presents the firm semantic foundation on which animations are constructed (i.e. compositional
+animation development)
+* An animation is broken down into a set of activities. 
+* Each animation activity corresponds to a single clock variable in the timed automata model
+* Each animation activity consists of a command to start the activity and one or more conditions that it signals as the animation progresses. 
+*Animation activities are associated with model action labels using two relations: - Actions and Controls. 
+* The Actions relation maps model action labels to animation commands
+* The Controls relation maps action labels to animation conditions
 
 
 
