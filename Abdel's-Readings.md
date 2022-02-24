@@ -383,11 +383,16 @@ animation development)
 * _The Controls relation_ maps _action labels_ to _animation conditions_.
 
 # Julien Deantoni, Modeling the Behavioral Semantics of Heterogeneous Languages and their Coordination. ACVI 2016
+DISCARDED
 # Leuschel, Michael and Bendisposto, Jens and Dobrikov, and al. From Animation to Data Validation The ProB Constraint Solver 10 Years On. Formal Methods Applied to Complex System2014
 # Michael Leuschel, Michael Butler. ProB an automated analysis toolset for the B method. STTT. 2008.
 # Sema Çam, Orcun Dayibas Orcun, Dayibas Bilge, Kaan GörürBilge and al. Supporting-simulation-experiments-with-megamodeling. 2018
 # SIMON VAN MIERLO, HANS VANGHELUWE. Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure. TOMACS 2020
 # Tim Miller, Paul Strooper. Model-Based Specification Animation Using Testgraphs. TECHNICAL REPORT. 2002
+* This paper presents a framework for systematically animating specification actions using test graphs  to chek properties and the behaviour of specification.
+* Test graphs is a  directed graphs that partially model the specification being animated (i.e. the possible states and transitions of a specification).
+* Sequenes for the animation are derived by traversing the testgraph.
+* A tool support is presented to help users construct  testgraphs and automate their traversal.
 # Yentl Van Tendeloo, Hans Vangheluwe. THE MODELVERSE A TOOL FOR MULTI-PARADIGM MODELLING AND SIMULATION, winter simulation conference 2017
 
 
