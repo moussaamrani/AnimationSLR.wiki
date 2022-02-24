@@ -388,6 +388,7 @@ DISCARDED
 # Michael Leuschel, Michael Butler. ProB an automated analysis toolset for the B method. STTT. 2008.
 # Sema Çam, Orcun Dayibas Orcun, Dayibas Bilge, Kaan GörürBilge and al. Supporting-simulation-experiments-with-megamodeling. 2018
 # SIMON VAN MIERLO, HANS VANGHELUWE. Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure. TOMACS 2020
+DISCARDED
 # Tim Miller, Paul Strooper. Model-Based Specification Animation Using Testgraphs. TECHNICAL REPORT. 2002
 * This paper presents a framework for systematically animating specification actions using test graphs  to chek properties and the behaviour of specification.
 * Test graphs is a  directed graphs that partially model the specification being animated (i.e. the possible states and transitions of a specification).
