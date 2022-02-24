@@ -358,6 +358,11 @@ DISCARDED
 * The RMT proposed approach (Renew Meta-Modeling and Transformation) applies transformational semantics using Petri net formalisms as target languages in order to produce quick results for the development of modeling techniques.
 * States, state changes / transitions, events, processes and related terms (firing, activation, conflict resolution, synchronization etc.) can be covered with RMT in the development of DSLs..
 
+# Hung Tran Van, Axel van Lamsweerde, Philippe Massonet, Christophe Ponsard. Goal-Oriented Requirements Animation. RE’04
+* The paper present an how to animate a goal-oriented requirements models (i.e. checking software specifications). 
+* During animation of a requirements model, the user can use the Animation Watchdog to monitor/debug incorrect goal.
+* The tool: **(1)** automatically generates parallel state machines from goal operationalizations, **(2)** instantiates those machines to specific instances created by users at animation time, **(3)** executes them from concurrent events input by multiple users, **(3)** monitors property violations at animation time, and **(4)** visualizes concurrent simulations in terms of animated scenes in the domain.
+
 
 
 
