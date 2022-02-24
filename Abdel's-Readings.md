@@ -13,6 +13,8 @@
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
 
+# Colin Atkinson, Ralph Gerbig, Noah Metzger. On the Execution of Deep Models. MODELS 2015
+
 
 ## King, Peter and Schmitz, Patrick and Thompson, Simon, Behavioral Reactivity and Real Time Programming in XML Functional Programming meets SMIL Animation, DocEng 2004
 
