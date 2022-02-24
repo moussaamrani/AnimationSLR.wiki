@@ -344,6 +344,9 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 * S2A requires semantical correctness and completeness of the resulting model in the animation view.
 * Design and implementation of a prototypical tool by The extensions of GENGED. 
 
+# Erwan Bousse, Tanja Mayerhofer, Benoit Combemale and al. Advanced and efficient execution trace management for executable domain-specific modeling languages. SoS'19
+
+
 
 
 
