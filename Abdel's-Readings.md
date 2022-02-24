@@ -388,6 +388,8 @@ DISCARDED
 ## Interesting remarks
 * The animation PROB and model checking capabilities have helped many users understand and debug B specifications (e.g. no deadlock can appear) .
 # Michael Leuschel, Michael Butler. ProB an automated analysis toolset for the B method. STTT. 2008.
+* ProB’s animation facilities allow users to gain confidence in their specifications. 
+* The first graphical user interface of the ProB animator was developed using the Tcl/Tk library of SICStus Prolog.
 # Sema Çam, Orcun Dayibas Orcun, Dayibas Bilge, Kaan GörürBilge and al. Supporting-simulation-experiments-with-megamodeling. 2018
 DISCARDED
 # SIMON VAN MIERLO, HANS VANGHELUWE. Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure. TOMACS 2020
