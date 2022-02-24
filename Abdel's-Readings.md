@@ -385,6 +385,8 @@ animation development)
 # Julien Deantoni, Modeling the Behavioral Semantics of Heterogeneous Languages and their Coordination. ACVI 2016
 DISCARDED
 # Leuschel, Michael and Bendisposto, Jens and Dobrikov, and al. From Animation to Data Validation The ProB Constraint Solver 10 Years On. Formal Methods Applied to Complex System2014
+## Interesting remarks
+* The animation PROB and model checking capabilities have helped many users understand and debug B specifications (e.g. no deadlock can appear) .
 # Michael Leuschel, Michael Butler. ProB an automated analysis toolset for the B method. STTT. 2008.
 # Sema Çam, Orcun Dayibas Orcun, Dayibas Bilge, Kaan GörürBilge and al. Supporting-simulation-experiments-with-megamodeling. 2018
 DISCARDED
