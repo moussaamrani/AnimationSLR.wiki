@@ -4,6 +4,8 @@
 
 2. An interesting RQ is _identifying which animation are captured by frameworks/tools_.
 
+3. Identifying **clusters of work** (e.g. GeMoC) may be interesting to classify all related contributions into a single category/tool/approach.
+
 # READINGS
 
 ## Acretoaie, Vlad and Storrle, Harald and Struber, Daniel. VMTL. A Language For End-User Model Transformation (SoSyM 2016)
