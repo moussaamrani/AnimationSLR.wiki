@@ -28,7 +28,7 @@ properties in XML document.
 
 ## Robert France, Bernhard Rumpe. Model-driven Development of Complex Software: A Research Roadmap. Future of Software Engineering 2007 at ICSE
 ### Interesting remarks
-* In this paper, authors were interested in Model testing with providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled.
+* This paper provides a research roadmap like "Animation 4 model Testing" for providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled.
 * Also aims to provide modelers with feedback durant model testing on the adequacy of their models. 
 ### Animation for Model testing
 * The ability to animate models can help one better understand modeled behavior. 
