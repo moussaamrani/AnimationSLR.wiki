@@ -10,6 +10,8 @@
 ---------------------------------------------------------------------------------------------------------------------------------------------
 ## Duc-Hanh Dang1, Martin Gogolla. An OCL-Based Framework for Model Transformations. VNU Journal of Science, 2015
 ###  The authors talk about the animation of Transformation: 
+* Authors define RTL (Restricted Graph Transformation Language) language in order to specify triple rules incorporating OCL.
+* The full OCL support ensures rules correctness  (pre- and postconditions of operations, and properties of models are expressed in OCL)
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
 
