@@ -25,6 +25,17 @@ Not clear what is actually animated: from what I understand, the "emulation" par
 
 **DISCARDED:** No animation in this paper, although visualisation is present
 
+
+## Beziers la Fosse, Thibault and Tisi, Massimo et al. Towards Platform-Specific Energy Estimation xDSML (2019)
+
+**DISCARDED:* IRRELEVANT
+The paper contributes a DSL for Energy estimation, on top of GeMoC.
+
+
+
+
+
+
 ## Bottoni, Paolo and Koch, Manuel and Parisi-Presicce, F. and Taentzer, G. Consistency Checking And Visualisation of OCL Constraints (UML 2000)
 
 **DISCARDED**
@@ -103,6 +114,14 @@ The paper proposes to lift up execution steps by using monitoring at the code le
 
 This paper has a follow-up on a MoDELS Conference paper ([SimGen](https://github.com/moussaamrani/AnimationSLR/wiki/Moussa's-Readings#pasternak-michal-and-kahani-nafiseh-and-bagherzadeh-mojtaba-and-dingel-juergen-and-cordy-james-r-simgen-a-tool-for-generating-simulations-and-visualizations-of-embedded-systems-on-the-unity-game-engine-models-2018))
 
+## Deantoni, Julien. Modeling The Behavioral Semantics of Heterogeneous Languages and Their Coordination (ACVI 2016)
+
+**RELEVANT**
+
+The paper does not focus directly on the animation engine's details, but rather on the coordination and how it is performed technically. Since it relies on GeMoC, it is still relevant because the underlying simulation engine shows on the corrdination is **graphically** performed.
+
+
+
 ## Deniz, Ozan and Adak, Mehmet and Oguztuzun, Halit. Animation of Behavioral Specifications through Code Generation for a Payment System (BCI 2009)
 
 **DISCARDED**
@@ -150,6 +169,32 @@ The approach relies on three principles:
 
 3. The paper contributes two elements: (i) a proof that the S2A transformation is behaviour-preserving; and (ii) the automatic generation of a A2S transformation that is behaviour-preserving.
 
+### Gargantini, Angelo and Riccobene, Elvinia. ViBBA. A Toolbox for Automatic Model Driven Animation (SimVis 2005)
+
+Interesting, although very "old school" :-)
+
+MM+Trafo written in ASMs (Abstract State Machines), which are analysed to automatically extract execution scenarios (through counterexemaple analysis in SPIN) that are then "replayed" in ViBBA, an animator. 
+
+The animator is more close to fully-fledged continuous "simulators" (like the ones in ANSYS Explorer / Designer), although radically simpler (based on Java Beans, with coordination scheme based on a Java Event Handler). 
+
+Since there is no connection between the MM/Trafo specification (in ASM) and the user-defined animator, the links have to be explicitly given by indicating what (which variable, events, etc.) makes an animation component react. 
+
+This is borderline to what our SLR attempts to capture!
+
+
+
+## Guana, Victor and Gaboriau, Kelsey and Stroulia, Eleni. ChainTracker Towards a Comprehensive Tool for Building Code-Generation Environments (ICSME 2014)
+
+**DISCARDED:** Tool Chain Design Viz
+Similar to [TraceViz](https://github.com/moussaamrani/AnimationSLR/wiki/Moussa's-Readings#van-amstel-mf-and-serebrenik-a-and-van-den-brand-mg-j-visualizing-traceability-in-model-transformation-compositions-2011) 
+
+## Guerra, E. and De Lara, Juan and Wimmer, Manuel et al. Automated Verification of Model Transformations Based on Visual Contracts (ASE 2013)
+
+**DISCARDED:** Irrelevant
+The paper presents PaMoMo, a tool for specifying contracts over transformations, and its associated contract checker PaCo.
+No animation in this contribution.
+
+
 
 ## Guin, Philip and Syriani, Eugene. Model-based Animation of Micro-Trafﬁc Simulation (TMS-DEVS 2013)
 
@@ -158,6 +203,13 @@ The approach relies on three principles:
 This paper presents an _animation renderer_ for DEVS models, where the rendering is operated by AToMPM's graphical layer.
 
 Typically, a DSML is executed from start to end using a DEVS engine that logs each relevant transition. The log entries are then parsed and processed by AToMPM's animator engine to recreate the animation corresponding to the DEVS execution.
+
+## Herzig, Philipp and Jugel, Kay and Momm, Christof and Ameling, Michael and Schill, Alexander. GaML. A Modeling Language For Gamification (UCC 2013)
+
+**DISCARDED:** The authors define a DSL for gamification. Although the DSL's domain may be amenable to animation very naturally, the only thing described in the paper is the DSL's _textual_ syntax and an example (aka. a conforming model). No animation in sight!
+
+
+
 
 ## Levendovszky, Tihamer and Meszaros, Tamas. Tooling the Dynamic Behavior Models of Graphical DSLs (HCII 2009)
 
@@ -217,6 +269,17 @@ As the title suggests, this paper explores _visualisation_ for interactive syste
 SimGen metarepresents Unity so-called "prefabs" into an external DSL available to the animation designer, captured as _MetaObject_ s, then provides a set of _Action_s that define the behaviour, allowing to send and receive data from the simulator. 
 
 The DSL is interesting on itw own, as it relies on principles similar to AniGraphL. However, everything is hidden behind the curtain and heavily rely on Unity capabilities.
+
+## Pieters, Ruben P. and Schrijvers, Tom. PaSe. An Extensible and Inspectable DSL for Micro-Animations (STFP 2020)
+
+**TO BE DISCUSSED**
+I would **discard** the paper, because although the authors define a DSL for capturing the animation design, it is not applied to a transformation, but rather at the application level (menus, canvas, etc.) which are by far not metamodelled, but programmed (in Haskell).
+
+However, for our work on AniGraphL, the contribution is interesting:
+1. The animation DSL they propose has interesting properties: it is **compositional**, **extensible**, **inspectable**. These properties should be compared to our own approach;
+2. It links our work on _animation of MDE transformations_ to the world of _animation of apps/programming languages_, with a starting point for RW.
+
+
 
 ## Pietriga, Emmanuel and Vion-Dury, Jean-Yves and Quint, Vincent. VXT: A Visual Approach to XML Transformations (DocEng 2001)
 
@@ -278,9 +341,9 @@ As the title suggests, TraceVis allows to **visualise** how model elements invol
 **DISCARDED:** Visualisation of dashboards for education
 
 
+## Wimmer, Manuel and Kusel, Angelika and Linz, Jku. Right or Wrong? Verification of Model Transformations using Colored Petri Nets (DSM’09)
 
-
-
+Interesting: TROPIC is a tool that uses Colored PN as MT language, benefiting directly from its visual syntax and natural representation for simulation and debugging. Not clear if debugging is actually implemented in the tool
 
 
 
@@ -305,3 +368,5 @@ Models based on Graph Transformation (VL/HCC 2005)
 5. Craighead, J. and Murphy, R. and Burke, J. and Goldiez, B. 5. [A Survey of Commercial and Open Source Unmanned Vehicle Simulators](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.1143&rep=rep1&type=pdf) (ICRA 2007)
 
 6. T. Mészáros, G. Mezei, H. Charaf. Engineering the Dynamic Behavior of Metamodeled Languages. Simulation, Special Issue on Multi-Paradigm Modeling, 2009
+
+7.  J. Magee, N. Pryce, D. Giannakopoulou, and J. Kramer. Graphical animation of behavior models [[Link]](https://www.researchgate.net/publication/3864358_Graphical_animation_of_behavior_models)
