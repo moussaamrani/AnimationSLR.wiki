@@ -229,6 +229,14 @@ Interesting [video](http://vasco.imag.fr/tools/meeduse/#videos) showcasing Meedu
 **CHECK RELATED PUBLICATIONS**
 
 
+## Leroy, Dorian and Bousse, Erwan and Megna, Anael and Combemale, Benoit and Wimmer, Manuel. Trace Comprehension Operators for Executable DSLs (ECMFA 2018)
+
+**DISCARDED:** No Animation _per se_
+The paper defines operators on traces for understanding the execution of an xDSL. However, since it happens in GeMoC, it benefits from the animation facilities.
+
+## Leroy, Dorian and Bousse, Erwan and Wimmer, Manuel and Mayerhofer, Tanja and Combemale, Benoit and Schwinger, Wieland. Behavioral Interfaces for Executable DSLs (SoSyM 2020)
+
+Technical paper specifying how defining an interface of events, in an event-based OS for an xDSML, can improve the user interactions required during execution. The approach is implemented in GeMoC
 
 
 
