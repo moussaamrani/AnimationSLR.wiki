@@ -314,7 +314,7 @@ DISCARDED
 * Meeduse tool provides and interactive animation, which is useful for domain experts
 * MeeNET a proved Petrinet designer and animator powered by Meeduse and built on top of PNML (Petri-Net Markup Language).
 ## Snowballing
-The Gemoc studio was applied together with the Kermeta language to define the Petri-net DSL and debug its execution using an
+**The Gemoc studio** was applied together with _the Kermeta language_ to define _the Petri-net DSL_ and debug its execution using an
 animation technique. 
 1. Deantoni J (2016) Modeling the behavioral semantics of heterogeneous languages and their coordination. In 2016 ArchitectureCentric Virtual Integration (ACVI), pages 12–18
 2. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
