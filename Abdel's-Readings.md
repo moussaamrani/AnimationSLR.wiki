@@ -333,7 +333,7 @@ In Proc. EuroMicro, Vol. 2, pages 2237–2243. IEEE, Los Alamitos, 1999.
 # Bassim Chabibi, Mahmoud Nassar. SimulML A DSML for Simulating SysML Models, Journal of Computing Science and Engineering, 2019
 THIS PAPER SHOULD BE DISCUSSED
 
-# Chaining Model Transformations for System Model Verification Application to Verify Capella Model with Simulink. MODELSWARD. 2020
+# Duhil Christophe and Babau Jean-Philippe and Lepicier Eric and Voirin Jean-Luc and Navas Juan. Chaining Model Transformations for System Model Verification Application to Verify Capella Model with Simulink. MODELSWARD. 2020
 Description of approach that analyze dataflow diagrams of a modeling tool "Capella" and transform its to a Simulink model. No animation at all.
 
 # Dorian Leroy, Erwan Boussey, Manuel Wimmerz, Benoit Combemalex, Wieland Schwinger. Create and Play your Pac-Man Game with the GEMOC Studio. MODELS 2017.
