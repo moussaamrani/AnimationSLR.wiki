@@ -268,7 +268,8 @@ results,  animate a model transformation with a visual form:  movements, color c
 
 ------------------------------------------------------------------------------------
 ## Fabien Coulon, Thomas Degueule, Tijs van der Storm, Benoit Combemale . Shape-Diverse DSLs: Languages without Borders (Vision Paper). ACM SIGPLAN. 2018
-
+* The FSM interpreter written in Rascal update its own representation of an FSM model after each execution step and synchronize it with the representation of the same model in EMF for animation purposes.
+*  Graphical animator for debugging Finite-State Machine (FSM) models.
 ------------------------------------------------------------------------------------
 ## Bassim CHABIBI, Adil ANWAR, Mahmoud NASSAR. Model Integration Approach from SysML to MATLAB/Simulink. JDIM. 2018.
 ------------------------------------------------------------------------------------
