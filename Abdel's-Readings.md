@@ -360,7 +360,7 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 ## Interesting remarks
 * The authors propose a MM of model executions traces required by dynamic V&V. 
 * The author have mentioned that observing the in-place modifications of a model can be acheived by graphical animation.
-# Frédéric Devillers1 and Stéphane Donikian. A Scenario Language to orchestrate Virtual World Evolution. 2003.
+# Frédéric Devillers1 and Stéphane Donikian. A Scenario Language to orchestrate Virtual World Evolution. ACM SIGGRAPH. 2003.
 DISCARDED
 
 # Heinrich C. Mayr, Sudha Ram, Wolfgang Reisig, and Markus Stumptner. Next Generation Domain Specific Conceptual Modeling Principles and Methods. Dagstuhl Reports. 2019
