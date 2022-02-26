@@ -320,7 +320,7 @@ animation technique.
 2. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
 
 ------------------------------------------------------------------------------------
-## Martin Gogolla, J¨orn Bohling, Mark Richters. Validating UML and OCL Models in USE by Automatic Snapshot Generation. Software and Systems Modeling. SoSyM, 2005.
+## Gogolla Martin and Bohling  Jorn and Richters  Mark. Validating UML and OCL Models in USE by Automatic Snapshot Generation. Software and Systems Modeling. SoSyM, 2005.
 * The authors propose an approach for animating and testing UML class diagrams in order detects errors in the early development stages of UML model development. 
 * The authors define the notion of a snapshot for testing UML designs. A snapshot is an object diagram that represents system
 states at any time with objects, attribute values and links. Snapshots can be declaratively defined using a language called ASSL.
