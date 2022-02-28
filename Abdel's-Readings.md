@@ -381,6 +381,7 @@ DISCARDED: No animation in this paper
 # Jean-Marie Gauthier, Fabrice Bouquet, Ahmed Hammad, and Fabien Peureux. A SysML Formal Framework to Combine Discrete and Continuous Simulation for Testing. ICFEM 2015
 ## Interesting remarks
 * This paper introduces a formal SysML-based framework to combine both discrete and continuous simulation to validate physical systems at the early stage of development.
+* The paper combines the discrete behaviours (i.e. animation) of SysML models with the continuous aspects (i.e. simulation) described by Modelica formula.
 * The animation in this paper  is defined as a discrete evaluation of the model.
 * Simulation in this paper means real-time simulation of the model in a continuous-time process.
 * The authors describe the test engine that enables to animate SysML models and apply Model-Based Testing (MBT)  strategies to provide early validation of functional and non-functional properties.
