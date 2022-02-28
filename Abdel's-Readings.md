@@ -388,7 +388,7 @@ DISCARDED: No animation in this paper
 * For animation purpose, state machines are defined. 
 
 # Jeff Magee, Nat Pryce, Dimitra Giannakopoulou and Jeff Kramer. Graphical Animation of Behavior Models
-* I think that animation is deﬁned at the code level ?
+* **I think that animation is deﬁned at the code level** ? (Technically, Animations are described by an XML document that is used to generate a set of JavaBeans)
 * The  motivation of this work is  to explore the value of graphic animation in validating behavioral models against requirements and in communicating the results of model analysis. 
 * The paper presents the firm semantic foundation on which animations are constructed (i.e. compositional
 animation development)
