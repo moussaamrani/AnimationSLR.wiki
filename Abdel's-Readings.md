@@ -86,7 +86,7 @@ Werner Retschitzegger, Johannes Schönböck, and Wieland Schwinger. 201
 **4:**  Trace output files generated from each model checker.
 **5:** From the trace files, Theseus extracts four types of dynamic behavior to animate: (1) A state is visited; (2) A transition is taken; (3) A message is sent; and (4) A message is received. 
 
---->> The visualization engine has been implemented in the ArgoUML CASE tool as a plugin.
+* --->> The visualization engine has been implemented in the ArgoUML CASE tool as a plugin.
 ------
 * The authors propose "**Theseus** prototype" that accepts as input a UML model and the trace file for a counterexample generated from a
 model checker for an error detected in the UML model, and produces a state diagram animation and sequence diagram depicting the counterexample.
