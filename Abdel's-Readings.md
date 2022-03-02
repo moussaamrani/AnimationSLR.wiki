@@ -4,7 +4,8 @@
 ### Interesting remarks
 * **Motivation of the DSL approach**: The authors mentioned that graphics programmers have to spend much of their effort on programming of interactive 3D and multimedia animations
 * The approach is based on a general notion of behaviors: The animation being viewed is an image-valued behavior  varying in time.
-* The authors presents a DSL for modeled multimedia animation (3D, 2D, and sound) The proposed DSL captures the essence of an animation with transformation mechanisms specific to 3D geometry or 2D images (translation, scaling, rotation, and composition, and inversion);
+* The authors presents a DSL for modeled multimedia animation (3D, 2D, and sound).
+* The proposed DSL captures the essence of an animation with transformation mechanisms specific to 3D geometry or 2D images (translation, scaling, rotation, and composition, and inversion);
 * Paper published in  IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
