@@ -17,7 +17,7 @@
 * This makes it easier for the modeler to check if the rule application is correct.
 
 ## King, Peter and Schmitz, Patrick and Thompson, Simon, Behavioral Reactivity and Real Time Programming in XML Functional Programming meets SMIL Animation, DocEng 2004
-* The authors propose a SMIL 2.0 Animation module provides a small domain specific language (DSL) for describing the animation of
+* The authors propose a SMIL 2.0 animation module provides a small domain specific language (DSL) for describing the animation of
 properties in XML document.
 * The language contains certain primitive constructs (e.g. changing a property over time, moving an object) and provides a model for composing multiple animations 
 
