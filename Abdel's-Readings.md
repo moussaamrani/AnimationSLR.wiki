@@ -43,7 +43,7 @@ properties in XML document.
 ## Andreas Pleuss and Heinrich Hussmann. Model-driven development of interactive multimedia applications with MML. 2011
 ### Interesting remarks
 * The authors presente  Multimedia Modeling Language (MML), a modeling language for interactive multimedia applications, and an associated MDD approach.
-* Authors mean by Animation "any kind of change over the time, like changing its position on the screen or changing its shape"
+* Authors mean by Animation "_any kind of change over the time, like changing its position on the screen or changing its shape_"
 * Media Component which an be Audio, Video, 2D Animation2, 3D Animation, Graphics, Image, or Text.
 
 ## RIEMER VAN ROZEN. Languages of Games and Play: A Systematic Mapping Study. ACM Comput 2020.
