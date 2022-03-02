@@ -102,8 +102,12 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 
 ## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, and al, Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors. Computer Sience 2006.
 ### Interesting remarks
+* Visual models in the area of domain-specific languages (DSLs) like GenGEd, AToM or DiaGen/DiaMeta use graphs for representing models internally, together with graph transformations (GTs) for changing them.
+* However, visual models are not restricted to static structure, also they can also contain execution semantics (e.g; Petri nets. support animated simulations).
+* This paper presents an extension of Animation Modeling called AML/GT.
+* AML/GT models can be translated into graph transformation rules automatically and also provides some implementation details.
 * The authors extend the DiaMeta toolkit facilitate the implementation of editors for complex animated models and languages with preferably minimal effort.
-* They introduce the modeling language AML (Animation Modeling Language) for specification of dynamic behavior including animations.
+* They introduce the modeling language AML (Animation Modeling Language) for specification of dynamic behavior including animations (Behavior and animations of media components are described by state machine diagrams).
 * The specification of event-based model changes through graph transformation rules, and they can be used for starting, stopping or modifying animations.
 ### Snowballing: GenGEd -> Represents les animations par des transformations de graphes
 * Ermel, C.: Simulation and Animation of Visual Languages Based on Typed Algebraic Graph Transformation. Ph.D. thesis, Technical University Berlin (2006)
