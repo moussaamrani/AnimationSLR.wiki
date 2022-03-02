@@ -47,7 +47,7 @@ properties in XML document.
 * Media Component which an be Audio, Video, 2D Animation2, 3D Animation, Graphics, Image, or Text.
 
 ## RIEMER VAN ROZEN. Languages of Games and Play: A Systematic Mapping Study. ACM Comput 2020.
-* As the title suggests, this paper is a long survey (pages 102, ACM'21) that discusses the techniques and the approaches to automated Game Design (AGD).
+* As the title suggests, this paper is a long survey (number pages 102, ACM'21) that discusses the techniques and the approaches to automated Game Design (AGD).
 ## Snowballing
 * RAIL Reactive AI Language (RAIL) is a metamodel-based DSL for modeling behaviors in adventure games
 * S. Gaudl. "Building Robust Real-Time Game AI: Simplifying & Automating Integral Process Steps in Multi-Platform Design". PhD thesis. University of Bath, May 2016.
