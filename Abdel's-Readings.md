@@ -107,7 +107,12 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 * This paper presents an extension of Animation Modeling called AML/GT.
 * AML/GT models can be translated into graph transformation rules automatically and also provides some implementation details.
 * The authors extend the DiaMeta toolkit facilitate the implementation of editors for complex animated models and languages with preferably minimal effort.
-* They introduce the modeling language AML (Animation Modeling Language) for specification of dynamic behavior including animations (Behavior and animations of media components are described by state machine diagrams).
+* They introduce the modeling language AML (Animation Modeling Language) for specification of dynamic behavior including animations.
+* The language extension AML/GT offers additional elements which are necessary to create specifications of dynamic systems in a
+hypergraph-based environment automatically and using state machines diagrams for specify the behavior and the animations of individual
+components (called media or visual components).
+* For the description of graphical animations, AML supports special states called **animation states ** that contain so-called **animation instructions**. Each animation instruction computes the value of an attribute of the state machine’s media component while time passes by. E.g., animation instruction defines that the angle of a _Switch _lever changes from −30◦ to 30◦ within three seconds as soon as the _Switch_ enters state _LeftRight_
+
 * The specification of event-based model changes through graph transformation rules, and they can be used for starting, stopping or modifying animations.
 ### Snowballing: GenGEd -> Represents les animations par des transformations de graphes
 * Ermel, C.: Simulation and Animation of Visual Languages Based on Typed Algebraic Graph Transformation. Ph.D. thesis, Technical University Berlin (2006)
