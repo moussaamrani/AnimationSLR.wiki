@@ -80,6 +80,7 @@ Werner Retschitzegger, Johannes Schönböck, and Wieland Schwinger. 201
 
 ## Heather Goldsby, Betty Cheng,Sascha Konrad, and Stephane Kamdoum. A Visualization Framework for the Modeling and Formal Analysis of High Assurance Systems. MoDELS 2006
 ### Interesting remarks
+* 
 * The authors propose "**Theseus** prototype" that accepts as input a UML model and the trace file for a counterexample generated from a
 model checker for an error detected in the UML model, and produces a state diagram animation and sequence diagram depicting the counterexample.
 **Theseus** Visualization Framework Theseus extracts four types of dynamic behavior to animate: (1) A state
