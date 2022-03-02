@@ -100,7 +100,7 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 * The user has the option of either stepping (single or multi-step) through the animation or running through the complete counterexample, where color changes are used to depict state and transition traversals.
 * ACM MoDELS'06
 
-## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, and al, Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors. Computer Sience 2006.
+## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, and al, Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors. AGTIVE. 2011.
 ### Interesting remarks
 * Visual models in the area of domain-specific languages (DSLs) like GenGEd, AToM or DiaGen/DiaMeta use graphs for representing models internally, together with graph transformations (GTs) for changing them.
 * Visual models are not restricted to static structure, also they can also contain execution semantics (e.g; Petri nets. support animated simulations).
