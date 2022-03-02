@@ -104,10 +104,9 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 ### Interesting remarks
 * Visual models in the area of domain-specific languages (DSLs) like GenGEd, AToM or DiaGen/DiaMeta use graphs for representing models internally, together with graph transformations (GTs) for changing them.
 * Visual models are not restricted to static structure, also they can also contain execution semantics (e.g; Petri nets. support animated simulations).
-* This paper presents an extension of Animation Modeling called AML/GT.
+* This paper presents an extension of Animation Modeling Language  called AML/GT for specification of dynamic behavior including animations.
 * AML/GT models can be translated into graph transformation rules automatically and also provides some implementation details.
 * The authors extend the DiaMeta toolkit facilitate the implementation of editors for complex animated models and languages with preferably minimal effort.
-* They introduce the modeling language AML (Animation Modeling Language) for specification of dynamic behavior including animations.
 * The language extension AML/GT offers additional elements which are necessary to create specifications of dynamic systems in a
 hypergraph-based environment automatically and using state machines diagrams for specify the behavior and the animations of individual
 components (called media or visual components).
