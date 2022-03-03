@@ -122,7 +122,7 @@ components (called media or visual components).
 ### Interesting remarks
 * The authors propose a generic framework for graphically animating the visualization of DEVS simulations to enable testing of the simulation model at the domain specific level. 
 * The _simulation animation_ framework relies on two technologies: AToMPM for graphical modeling and PythonDEVS for simulation.
-* After the simulation has terminated. In this step the trace log is filtered and transformed into an animation model. Animator takes as input an animation DSM (a domain-specific model) and transforms it into a series of HTTP requests to the AToMPM server. AToMPM Server handles any request received to manipulate a model and propagates the change to the views of all registered clients.
+* After the simulation has terminated. In this step the trace log is filtered and transformed into an animation model. Animator takes as input an * * * animation DSM (a domain-specific model) and transforms it into a series of HTTP requests to the AToMPM server. AToMPM Server handles any request received to manipulate a model and propagates the change to the views of all registered clients.
 * The paper reports initial work for animating micro-traffic simulation with this framework.
 
 -------------------
