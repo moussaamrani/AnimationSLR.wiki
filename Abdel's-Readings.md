@@ -422,8 +422,10 @@ animation development)
 * _The Controls relation_ maps _action labels_ to _animation conditions_.
 
 # Julien Deantoni, Modeling the Behavioral Semantics of Heterogeneous Languages and their Coordination. ACVI 2016
-* Use the GEMOC studio.
+* Use the GEMOC studio (Sirius animator).
+* This paper show how to  support their concurrent and coordinated execution  between heterogeneous behavioral models.
 * To see a marked graph model under simulation, authors augmented the language definition with a graphical syntax defined in Sirius and a graphical animation defined with the Sirius animator.
+* The designer still has access to the animation and debugging possibilities for all the models. 
 # Leuschel, Michael and Bendisposto, Jens and Dobrikov, and al. From Animation to Data Validation The ProB Constraint Solver 10 Years On. Formal Methods Applied to Complex System2014
 ## Interesting remarks
 * The animation PROB and model checking capabilities have helped many users understand and debug B specifications (e.g. no deadlock can appear) .
