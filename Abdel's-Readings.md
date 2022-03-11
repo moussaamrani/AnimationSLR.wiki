@@ -450,7 +450,7 @@ DISCARDED
 * The authors use the GEMOC methodology and studio to define the behavioral semantics and coordination of mode automata and data flow.
 * TA prototype named xCapella, an extension of Capella that supports the execution and animation of behavioral models based on Sirius Animator framework.
 
-
+# Torsten Strobl1 and Mark Minas. Specifying and Generating Editing Environments for Interactive Animated Visual Models. EASST. 2010.
 
 
 
