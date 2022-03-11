@@ -446,7 +446,9 @@ DISCARDED
 # Yentl Van Tendeloo, Hans Vangheluwe. THE MODELVERSE A TOOL FOR MULTI-PARADIGM MODELLING AND SIMULATION, winter simulation conference 2017
 DISCARDED
 
-
+# Benoit Combemale, C´edric Brun, Jo¨el Champeau, Xavier Cr´egut, Julien. A Tool-Supported Approach for Concurrent Execution. ERTS 2016
+* The authors use the GEMOC methodology and studio to define the behavioral semantics and coordination of mode automata and data flow.
+* TA prototype named xCapella, an extension of Capella that supports the execution and animation of behavioral models based on Sirius Animator framework.
 
 
 
