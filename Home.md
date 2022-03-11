@@ -8,11 +8,14 @@
 
 Confidence: 
   NOT  => Cross-Reading
+
   VERY => Decision is final
 
 Relevance:
   NOT      => Excluded from study
+
   RELEVANT => Interesting, to be discussed according to classification
+
   VERY     => MUST be included
 
 
@@ -24,8 +27,11 @@ RED  Interesting methodo
 **CLUSTERS**
 
 YELLOW  GeMoC (typically with Sirius)
+
 ORANGE  TTG/ATG (Graph-Based Transformations)
+
 PINK    Translation to a formalism providing native visualisation (typically, PEtri Nets)
+
 PURPLE  Pro-B
 
 
