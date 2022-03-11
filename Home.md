@@ -6,12 +6,14 @@
 
 **CRITERIA**
 
-Confidence: 
+_Confidence_
+ 
   NOT  => Cross-Reading
 
   VERY => Decision is final
 
-Relevance:
+_Relevance_
+
   NOT      => Excluded from study
 
   RELEVANT => Interesting, to be discussed according to classification
@@ -22,6 +24,7 @@ Relevance:
 **COLOR CODE**
 
 GREY MDE for Animation
+
 RED  Interesting methodo
 
 **CLUSTERS**
