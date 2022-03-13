@@ -8,6 +8,12 @@
 * : ("Model driven engineering" OR "Model driven software" OR "Model based software" OR "DSL"  OR "Metamodel" ) AND ("visualization" OR "animation" OR "gamification") AND ("model" OR "transformation")
 
 ## Sources Selection and Results:
+* Google Scholar
+* Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
+* the International Conference on Model Transformation (ICMT)
+* the European Conference on Modelling Foundations and Applications (ECMFA)
+* the International Conference on Model Driven Engineering Languages and Systems (MODELS) 
+* the Journal on Software and Systems Modeling (SOSYM)
 ## Read a number of relevant articles:
 ## Create a systematic review protocol (Criteria):
 ### Inclusion Criteria: (paper must...)
