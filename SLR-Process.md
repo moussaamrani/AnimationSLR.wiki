@@ -5,6 +5,8 @@
 * **RQ1:** What are the different approaches to animation a model transformation?
 * **RQ2:**
 ## Search strings: 
+* : ("Model driven engineering" OR "Model driven software" OR "Model based software" OR "DSL"  OR "Metamodel" ) AND ("visualization" OR "animation" OR "gamification") AND ("model" OR "transformation")
+
 ## Sources Selection and Results:
 ## Read a number of relevant articles:
 ## Create a systematic review protocol (Criteria):
