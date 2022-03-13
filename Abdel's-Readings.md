@@ -451,6 +451,9 @@ DISCARDED
 * TA prototype named xCapella, an extension of Capella that supports the execution and animation of behavioral models based on Sirius Animator framework.
 
 # Torsten Strobl1 and Mark Minas. Specifying and Generating Editing Environments for Interactive Animated Visual Models. EASST. 2010.
+* This paper describes another approach in which graphs represent the currently changing model and GTs are used to start, stop and modify animations.
+* Graph Transformation (GT) (i.e. model behavior)  used to represents  interactive animated visual models If the system behavior includes
+multiple, independent animations in different parts of the model at the same time.
 
 
 
