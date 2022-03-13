@@ -9,7 +9,7 @@
 
 ## Sources Selection and Results:
 ### **Electronic database source (Digital Libraries)**
-* Google Scholar
+* Google Scholar: **38 000** results
 * SpringerLink
 * IEEE XPlore DL
 * ACM DL
