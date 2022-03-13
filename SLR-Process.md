@@ -10,7 +10,7 @@
 ## Sources Selection and Results:
 ### **Electronic database source (Digital Libraries)**
 * Google Scholar: **38 000** results
-* SpringerLink
+* SpringerLink: **5 541 Results**
 * IEEE XPlore DL
 * ACM DL
 * Semantic Scholar
