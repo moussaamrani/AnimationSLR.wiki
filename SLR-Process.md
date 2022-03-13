@@ -2,7 +2,7 @@
 ## Identify interesting research field and topic (In general):
 ## Objectives:
 ## Write an Initial Review Question:
-* **RQ1:**
+* **RQ1:** What are the different approaches to animation a model transformation?
 * **RQ2:**
 ## Search strings: 
 ## Sources Selection and Results:
