@@ -13,7 +13,7 @@
 * SpringerLink: **5 541** Results
 * IEEE XPlore DL: Conferences (**205**), Journals (**14**), Magazines (**1**)
 * ACM DL/ **1 701** Results
-* Semantic Scholar
+* Semantic Scholar: **972** results
 * Scopus
 * Mendeley
 * Elsevier ScienceDirect
