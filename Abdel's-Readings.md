@@ -457,12 +457,12 @@ multiple, independent animations in different parts of the model at the same tim
 * The behavior is described as a discrete event system with specified events for interactive and animated visual languages.
 * The visual representation of a model is determined by the current state of the state-transition-system and the current time.
 * The static structure of a visual model by typed attributed graphs and, state transitions correspond to graph
-modifications (GTs specify these modifications).
+modifications (GTs specify these modifications). The different edge types representing a state.
 * To select appropriate GTs, scheduling internal events must be calculated.
 * A partial morphism must have been determined when the event has been "scheduled" after the last graph modification.)
 * The left-hand side of the GT rule specifying the effect of the event.
 * The specification of an internal event type consists **of a graph transformation rule**
-**with application conditions** and a related **time calculation rule. **
+**with application conditions** and a related **time calculation rule. **. The static position (x,y), the position for each animation is calculated using the time difference and a linear (or accelerated) movement.
 * An external event type can be specified with a rule only.
 
 
