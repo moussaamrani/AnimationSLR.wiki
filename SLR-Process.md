@@ -10,9 +10,9 @@
 ## Sources Selection and Results:
 ### **Electronic database source (Digital Libraries)**
 * Google Scholar: **38 000** results
-* SpringerLink: **5 541 Results**
+* SpringerLink: **5 541** Results
 * IEEE XPlore DL
-* ACM DL
+* ACM DL/ **1 701** Results
 * Semantic Scholar
 * Scopus
 * Mendeley
