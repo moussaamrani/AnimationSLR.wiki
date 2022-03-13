@@ -464,6 +464,7 @@ modifications (GTs specify these modifications). The different edge types repres
 * The specification of an internal event type consists **of a graph transformation rule**
 **with application conditions** and a related **time calculation rule. **. The static position (x,y), the position for each animation is calculated using the time difference and a linear (or accelerated) movement.
 * An external event type can be specified with a rule only.
+# Leuschel, Michael and Bendisposto, Jens and Dobrikov, Ivo and Krings, Sebastian and Plagge, Daniel. From animation to data validation the ProB constraint solver 10 years on. Wiley .2014
 
 
 
