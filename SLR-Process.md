@@ -1,5 +1,7 @@
 # SLR Process
 ## Identify interesting research field and topic (In general):
+Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
+
 ## Objectives:
 Facilitated to identify the ways to build an animation engine for model transformation to identify/analysis of key future MED research opportunities of animation to handel testing, debugging, monitoring and simulation.
 ## Write an Initial Review Question:
