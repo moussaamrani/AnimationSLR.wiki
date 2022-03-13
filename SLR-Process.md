@@ -27,5 +27,12 @@
 ## Create a systematic review protocol (Criteria):
 ### Inclusion Criteria: (paper must...)
 ### Exclusion Criteria: (paper must NOT..) 
+* Delete the duplicates
+* Result of Relevant Papers
+* Preparing a matrix to summarize
 
-
+## Classification scheme (Divide the Relevant Papers to Suitable Themes)
+## Write the Systematic Literature Review Reports:
+* A- Statistical Descriptive of the Results. 
+* B- Main Themes of the literature Review Report
+* C- Reviewed Articles' Limitation and Agenda of Future Research
