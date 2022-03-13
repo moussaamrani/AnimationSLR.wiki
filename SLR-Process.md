@@ -15,7 +15,6 @@
 * ACM DL/ **1 701** Results
 * Semantic Scholar: **972** results
 * Scopus: **3 957** document results
-* Mendeley: 
 * Elsevier ScienceDirect: **3,955** results
 * Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
 ### **Conferences**
