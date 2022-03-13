@@ -9,6 +9,13 @@
 
 ## Sources Selection and Results:
 * Google Scholar
+* SpringerLink
+* IEEE XPlore DL
+* ACM DL
+* Semantic Scholar
+* Scopus
+* Mendeley
+* Elsevier ScienceDirect
 * Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
 * the International Conference on Model Transformation (ICMT)
 * the European Conference on Modelling Foundations and Applications (ECMFA)
