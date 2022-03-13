@@ -8,6 +8,8 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * **RQ1:** What are the different approaches to animate the behavioral semantics ?
 * **RQ2:** What is the different type of animation consumption in model transformation?
 
+* **Animation (our definition) :** _Animation is any kind of change over the time on dynamic properties of graphical elements (like color, font, position, etc.) that captures properties defining the behavioral semantics for purposes such as debugging, tracing and simulation of the models through starting, stopping or modifying of this animation_.
+
 ## Search strings: 
 * ("Model driven engineering" OR "Model driven software" OR "Model based software" OR "DSL"  OR "Metamodel" ) AND ("visualization" OR "animation" OR "gamification") AND ("model" OR "transformation")
 
