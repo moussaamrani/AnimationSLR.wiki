@@ -40,7 +40,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * **Approche to animate the behavioral semantic:**
 1. Animation based on GEMOC Sirius Animator
 2. Animation based on ProB
-3. Animation based on for Animated Visual Models (Petri net)
+3. Animation based on Animated Visual Language (Petri net)
 4. Animation based on Graph Transformations 
 
 ## Write the Systematic Literature Review Reports:
