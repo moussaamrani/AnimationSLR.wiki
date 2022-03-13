@@ -2,6 +2,8 @@
 ## Identify interesting research field and topic (In general):
 ## Objectives:
 ## Write an Initial Review Question:
+* **RQ1:**
+* **RQ2:**
 ## Search strings: 
 ## Sources Selection and Results:
 ## Read a number of relevant articles:
