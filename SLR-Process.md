@@ -11,7 +11,7 @@
 ### **Electronic database source (Digital Libraries)**
 * Google Scholar: **38 000** results
 * SpringerLink: **5 541** Results
-* IEEE XPlore DL
+* IEEE XPlore DL: Conferences (**205**), Journals (**14**), Magazines (**1**)
 * ACM DL/ **1 701** Results
 * Semantic Scholar
 * Scopus
