@@ -14,7 +14,7 @@
 * IEEE XPlore DL: Conferences (**205**), Journals (**14**), Magazines (**1**)
 * ACM DL/ **1 701** Results
 * Semantic Scholar: **972** results
-* Scopus
+* Scopus: **3 957** document results
 * Mendeley
 * Elsevier ScienceDirect
 * Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
