@@ -1,4 +1,5 @@
 # SLR Process (Create a systematic review protocol)
+# 1. Planning the review:
 ## Identify interesting research field and topic (In general):
 Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
 
@@ -15,14 +16,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 
 ## Sources Selection and Results:
 ### **Electronic database source (Digital Libraries)**
-* Google Scholar: **38 000** results
-* SpringerLink: **5 541** Results
-* IEEE XPlore DL: Conferences (**205**), Journals (**14**), Magazines (**1**)
-* ACM DL/ **1 701** Results
-* Semantic Scholar: **972** results
-* Scopus: **3 957** document results
-* Elsevier ScienceDirect: **3,955** results
-* Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
+* Google Scholar, SpringerLink, IEEE XPlore DL, ACM DL, Semantic Scholar, Scopus, Elsevier ScienceDirect, Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
 ### **Conferences**
 * the International Conference on Model Transformation (ICMT)
 * the European Conference on Modelling Foundations and Applications (ECMFA)
@@ -41,7 +35,22 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * Result of Relevant Papers: 
 * Result of Discarded Papers: 
 * Preparing a matrix to summarize
-
+# 2. Conducting the review:
+## Sources Selection and Results:
+### **Electronic database source (Digital Libraries)**
+* Google Scholar: **38 000** results
+* SpringerLink: **5 541** Results
+* IEEE XPlore DL: Conferences (**205**), Journals (**14**), Magazines (**1**)
+* ACM DL/ **1 701** Results
+* Semantic Scholar: **972** results
+* Scopus: **3 957** document results
+* Elsevier ScienceDirect: **3,955** results
+* Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
+### **Conferences**
+* the International Conference on Model Transformation (ICMT)
+* the European Conference on Modelling Foundations and Applications (ECMFA)
+* the International Conference on Model Driven Engineering Languages and Systems (MODELS) 
+* the Journal on Software and Systems Modeling (SOSYM)
 ## Classification scheme: 
 * **Approche to animate the behavioral semantic:** -> classify all retained papers along different
 categories:
