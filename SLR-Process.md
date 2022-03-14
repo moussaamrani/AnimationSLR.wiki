@@ -58,6 +58,8 @@ categories:
 * After filtering:
 * Papers was considered for the screening phase:
 ### Screening
+* Paper was screened by two reviewers
+* After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
 ### Eligibility
 ## ANALYSIS:  Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
