@@ -60,7 +60,9 @@ categories:
 ### Screening
 * Paper was screened by two reviewers
 * After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
-* screened papers: ? , excluded: ?, included: ?, received conflicting ratings: ? 
+* screened papers: ? , excluded: ?, included: ?, received conflicting ratings: ?
+* cases of conflict: 
+* cases when: confusion between animation and visualization, animation is not well explained in the paper, MDE for animation. 
 ### Eligibility
 ## ANALYSIS:  Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
