@@ -34,8 +34,11 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * If its title or abstract explicitly mentions a model transformation in its peculiar context.
 ### Exclusion Criteria: (paper must NOT..) 
 * If the animation is defined at the code level.
+* If papers not in the software engineering domain 
+**Results:**
 * Delete the duplicates
-* Result of Relevant Papers
+* Result of Relevant Papers: 
+* Result of Discarded Papers: 
 * Preparing a matrix to summarize
 
 ## Classification scheme (Divide the Relevant Papers to Suitable Themes)
