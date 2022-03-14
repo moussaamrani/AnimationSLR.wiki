@@ -77,3 +77,5 @@ categories:
 * A- Statistical Descriptive of the Results. 
 * B- Main Themes of the literature Review Report
 * C- Reviewed Articles' Limitation and Agenda of Future Research
+# 3. Reporting the review
+* Report Findings
