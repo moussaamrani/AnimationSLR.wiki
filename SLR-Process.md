@@ -6,7 +6,7 @@ Our research concerns the different approaches used in the literature to define 
 Facilitated to identify the ways to build an animation engine for model transformation and to identify/analysis of key future MED research opportunities of animation to handel testing, debugging, monitoring and simulation.
 ## Write an Initial Review Question:
 * **RQ1:** What are the different approaches to animate the behavioral semantics ?
-* **RQ2:** What is the different type of animation consumption in model transformation?
+* **RQ2:** What are the different types of animation consumption in model transformation?
 
 * **Animation (our definition) :** _Animation is any kind of change over the time on dynamic properties of graphical elements (like color, font, position, etc.) that captures properties defining the behavioral semantics for purposes such as debugging, tracing and simulation of the models through starting, stopping or modifying of this animation_.
 
