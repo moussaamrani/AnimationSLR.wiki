@@ -466,6 +466,7 @@ modifications (GTs specify these modifications). The different edge types repres
 * An external event type can be specified with a rule only.
 # Leuschel, Michael and Bendisposto, Jens and Dobrikov, Ivo and Krings, Sebastian and Plagge, Daniel. From animation to data validation the ProB constraint solver 10 years on. Wiley .2014
 # Ermel, Claudia and Ehrig, Hartmut. Behavior-preserving simulation-to-animation model and rule transformations. Electronic Notes in Theoretical Computer Science. 2008
+* The authors used a model transformation to define the mapping from simulation steps to animation steps of radio clock
 
 
 
