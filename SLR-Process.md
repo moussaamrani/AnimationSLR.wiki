@@ -1,4 +1,4 @@
-# SLR Process
+# SLR Process (Create a systematic review protocol)
 ## Identify interesting research field and topic (In general):
 Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
 
@@ -29,7 +29,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * the International Conference on Model Driven Engineering Languages and Systems (MODELS) 
 * the Journal on Software and Systems Modeling (SOSYM)
 ## Read a number of relevant articles:
-## Create a systematic review protocol (Criteria):
+## Inclusion/Exclusion Criteria:
 ### Inclusion Criteria: (paper must...)
 * If its title or abstract explicitly mentions a model transformation in its peculiar context.
 ### Exclusion Criteria: (paper must NOT..) 
