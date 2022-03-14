@@ -54,7 +54,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 ## Classification scheme: 
 1.  Designing animation engine
 2. Just use animation engine as black box (invoke, API,..)
-3. Animation consumption on model transformation (e.g. understanding, debugging, verification, teaching purpose)
+3. Animation consumption on model transformation (e.g. understanding, debugging, verification, teaching purpose) -> _we can use a Mindmap_
 
 * **Approche to animate the behavioral semantic:** -> classify all retained papers along different
 categories:
