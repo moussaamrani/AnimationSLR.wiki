@@ -1,5 +1,5 @@
-# SLR Process (Create a systematic review protocol) [ Xiao and Watson - 2019]
-# 1. Planning the review:
+# SLR Process [ Xiao and Watson - 2019]
+# 1. Planning the review: (Create a systematic review protocol)
 ## Identify interesting research field and topic (In general):
 Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
 
