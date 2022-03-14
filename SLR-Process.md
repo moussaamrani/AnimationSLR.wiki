@@ -52,6 +52,10 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * Result of Discarded Papers: 
 * Preparing a matrix to summarize
 ## Classification scheme: 
+1.  Designing animation engine
+2. Just use animation engine as black box (invoke, API,..)
+3. Animation consumption on model transformation (e.g. understanding, debugging, verification, teaching purpose)
+
 * **Approche to animate the behavioral semantic:** -> classify all retained papers along different
 categories:
 1. Animation based on GEMOC Sirius Animator
