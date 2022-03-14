@@ -22,7 +22,6 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * the European Conference on Modelling Foundations and Applications (ECMFA)
 * the International Conference on Model Driven Engineering Languages and Systems (MODELS) 
 * the Journal on Software and Systems Modeling (SOSYM)
-## Read a number of relevant articles:
 ## Inclusion/Exclusion Criteria:
 ### Inclusion Criteria: (paper must...)
 * If its title or abstract explicitly mentions a model transformation in its peculiar context.
@@ -30,11 +29,6 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * If the animation is defined at the code level.
 * If papers not in the software engineering domain (the terms "Model driven engineering", "Model driven software", "Model based software", "DSL"  or "Metamodel" appear in the papers) 
 * If papers are not published between 2007 and 2022 (the covered period).
-* **Results:**
-* Delete the duplicates
-* Result of Relevant Papers: 
-* Result of Discarded Papers: 
-* Preparing a matrix to summarize
 # 2. Conducting the review:
 ## Sources Selection and Results:
 ### **Electronic database source (Digital Libraries)**
@@ -51,6 +45,12 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * the European Conference on Modelling Foundations and Applications (ECMFA)
 * the International Conference on Model Driven Engineering Languages and Systems (MODELS) 
 * the Journal on Software and Systems Modeling (SOSYM)
+## Read a number of relevant articles:
+* **Results:**
+* Delete the duplicates
+* Result of Relevant Papers: 
+* Result of Discarded Papers: 
+* Preparing a matrix to summarize
 ## Classification scheme: 
 * **Approche to animate the behavioral semantic:** -> classify all retained papers along different
 categories:
