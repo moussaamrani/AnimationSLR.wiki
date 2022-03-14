@@ -65,6 +65,7 @@ categories:
 
 --> Table : Classification scheme < _Category_ ; _Description_>
 
+* **Visual languages/Tools for animations:**
 --> Simulation and Animation of Visual Languages (domain-specific visual languages): -> Meta-tools DIAGEN/DIAMETA (a follow-up of DiaGen), GenGED, AToM3, DEViL, Tiger, MetaEdit. 
 
 ## SELECTION
