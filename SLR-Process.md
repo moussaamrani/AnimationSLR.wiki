@@ -35,7 +35,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 ### Exclusion Criteria: (paper must NOT..) 
 * If the animation is defined at the code level.
 * If papers not in the software engineering domain 
-**Results:**
+* **Results:**
 * Delete the duplicates
 * Result of Relevant Papers: 
 * Result of Discarded Papers: 
