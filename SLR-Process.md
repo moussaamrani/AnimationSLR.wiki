@@ -31,7 +31,9 @@ Facilitated to identify the ways to build an animation engine for model transfor
 ## Read a number of relevant articles:
 ## Create a systematic review protocol (Criteria):
 ### Inclusion Criteria: (paper must...)
+* If its title or abstract explicitly mentions a model transformation in its peculiar context.
 ### Exclusion Criteria: (paper must NOT..) 
+* If the animation is defined at the code level.
 * Delete the duplicates
 * Result of Relevant Papers
 * Preparing a matrix to summarize
