@@ -1,4 +1,4 @@
-# SLR Process (Create a systematic review protocol)
+# SLR Process (Create a systematic review protocol) [ Xiao and Watson - 2019]
 # 1. Planning the review:
 ## Identify interesting research field and topic (In general):
 Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
