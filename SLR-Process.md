@@ -42,8 +42,9 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * Result of Discarded Papers: 
 * Preparing a matrix to summarize
 
-## Classification scheme
-* **Approche to animate the behavioral semantic:**
+## Classification scheme: 
+* **Approche to animate the behavioral semantic:** -> classify all retained papers along different
+categories:
 1. Animation based on GEMOC Sirius Animator
 2. Animation based on Pro-B
 3. Animation based on Visual Language (Petri net)
