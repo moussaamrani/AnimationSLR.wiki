@@ -42,7 +42,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * Result of Discarded Papers: 
 * Preparing a matrix to summarize
 
-## Classification scheme (Divide the Relevant Papers to Suitable Themes)
+## Classification scheme
 * **Approche to animate the behavioral semantic:**
 1. Animation based on GEMOC Sirius Animator
 2. Animation based on Pro-B
