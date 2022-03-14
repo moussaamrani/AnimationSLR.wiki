@@ -39,7 +39,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 ## Classification scheme (Divide the Relevant Papers to Suitable Themes)
 * **Approche to animate the behavioral semantic:**
 1. Animation based on GEMOC Sirius Animator
-2. Animation based on ProB
+2. Animation based on Pro-B
 3. Animation based on Visual Language (Petri net)
 4. Animation based on Graph Transformations 
 
