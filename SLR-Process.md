@@ -60,6 +60,7 @@ categories:
 ### Screening
 * Paper was screened by two reviewers
 * After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
+* screened papers: ? , excluded: ?, included: ?, received conflicting ratings: ? 
 ### Eligibility
 ## ANALYSIS:  Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
