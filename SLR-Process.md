@@ -58,10 +58,10 @@ Facilitated to identify the ways to build an animation engine for model transfor
 
 * **Approche to animate the behavioral semantic:** -> classify all retained papers along different
 categories:
-A. Animation based on GEMOC Sirius Animator
-B. Animation based on Pro-B
-C. Animation based on Visual Language (Petri net)
-D. Animation based on Graph Transformations 
+* A. Animation based on GEMOC Sirius Animator
+* B. Animation based on Pro-B
+* C. Animation based on Visual Language (Petri net)
+* D. Animation based on Graph Transformations 
 
 --> Table : Classification scheme < _Category_ ; _Description_>
 
