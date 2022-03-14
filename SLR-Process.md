@@ -50,6 +50,8 @@ categories:
 3. Animation based on Visual Language (Petri net)
 4. Animation based on Graph Transformations 
 
+--> Table : Classification scheme < _Category_ ; _Description_>
+
 ## Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
 * B- Main Themes of the literature Review Report
