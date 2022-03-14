@@ -21,6 +21,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * the International Conference on Model Transformation (ICMT)
 * the European Conference on Modelling Foundations and Applications (ECMFA)
 * the International Conference on Model Driven Engineering Languages and Systems (MODELS) 
+* International Conference on Software Language Engineering (SLE) 
 * the Journal on Software and Systems Modeling (SOSYM)
 ## Inclusion/Exclusion Criteria:
 ### Inclusion Criteria: (paper must...)
@@ -44,6 +45,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * the International Conference on Model Transformation (ICMT)
 * the European Conference on Modelling Foundations and Applications (ECMFA)
 * the International Conference on Model Driven Engineering Languages and Systems (MODELS) 
+* the International Conference on Software Language Engineering (SLE) 
 * the Journal on Software and Systems Modeling (SOSYM)
 ## Read a number of relevant articles:
 * **Results:**
