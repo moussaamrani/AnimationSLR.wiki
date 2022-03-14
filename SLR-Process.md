@@ -67,6 +67,7 @@ categories:
 
 * **Visual languages/Tools for animations:**
 --> Simulation and Animation of Visual Languages (domain-specific visual languages): -> Meta-tools DIAGEN/DIAMETA (a follow-up of DiaGen), GenGED, AToM3, DEViL, Tiger, MetaEdit. 
+* Defined behavioral semantic in a graphical manner without any programming skills/animated visual language.
 
 ## SELECTION
 ### Paper Identification
