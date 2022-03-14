@@ -54,6 +54,9 @@ categories:
 
 ## SELECTION
 ### Paper Identification
+* Candidate papers that satisfy the search query:
+* After filtering:
+* Papers was considered for the screening phase:
 ### Screening
 ### Eligibility
 ## ANALYSIS:  Write the Systematic Literature Review Reports:
