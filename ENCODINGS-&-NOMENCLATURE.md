@@ -27,7 +27,8 @@ YELLOW  GeMoC (typically with Sirius)
 
 ORANGE  TTG/ATG (Graph-Based Transformations)
 
-PINK    Translation to a formalism providing native visualisation (typically, PEtri Nets)
+PINK    Translation to a formalism providing native visualisation 
+        (typically, Petri Nets, Abstract State Machines)
 
 PURPLE  Pro-B
 
