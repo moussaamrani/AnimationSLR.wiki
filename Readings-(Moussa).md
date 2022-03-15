@@ -171,7 +171,7 @@ The approach relies on three principles:
 
 3. The paper contributes two elements: (i) a proof that the S2A transformation is behaviour-preserving; and (ii) the automatic generation of a A2S transformation that is behaviour-preserving.
 
-### Gargantini, Angelo and Riccobene, Elvinia. ViBBA. A Toolbox for Automatic Model Driven Animation (SimVis 2005)
+## Gargantini, Angelo and Riccobene, Elvinia. ViBBA. A Toolbox for Automatic Model Driven Animation (SimVis 2005)
 
 Interesting, although very "old school" :-)
 
