@@ -88,5 +88,6 @@ categories:
 * A- Statistical Descriptive of the Results. 
 * B- Main Themes of the literature Review Report
 * C- Reviewed Articles' Limitation and Agenda of Future Research
+* > Agenda of Future Research (e.g. Reducing user’s cognitive load, Animation of MT for collaborative work..)
 # 3. Reporting the review
 * Report Findings
