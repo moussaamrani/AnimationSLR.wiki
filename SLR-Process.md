@@ -30,6 +30,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * If the animation is defined at the code level.
 * If papers not in the software engineering domain (the terms "Model driven engineering", "Model driven software", "Model based software", "DSL"  or "Metamodel" appear in the papers) 
 * If papers are not published between 2007 and 2022 (the covered period).
+## Snowballing
 # 2. Conducting the review:
 ## Sources Selection and Results:
 ### **Electronic database source (Digital Libraries)**
