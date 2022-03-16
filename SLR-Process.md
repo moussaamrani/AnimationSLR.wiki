@@ -14,7 +14,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 ## Search strings: 
 * ("Model driven engineering" OR "Model driven software" OR "Model based software" OR "DSL"  OR "Metamodel" ) AND ("visualization" OR "animation" OR "gamification") AND ("model" OR "transformation")
 
-## Sources Selection and Results:
+## Search and selection process:
 ### **Electronic database source (Digital Libraries)**
 * Google Scholar, SpringerLink, IEEE XPlore DL, ACM DL, Semantic Scholar, Scopus, Elsevier ScienceDirect, Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
 ### **Conferences**
