@@ -50,7 +50,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * the European Conference on Modelling Foundations and Applications (ECMFA): q7
 * the International Conference on Model Driven Engineering Languages and Systems (MODELS) : 181
 * Modelsward: 32 Result(s)
-* the International Conference on Software Language Engineering (SLE) 
+* the International Conference on Software Language Engineering (SLE) : 85
 * Software Technologies: Applications and Foundations (STAF)
 
 ### **Journals**
