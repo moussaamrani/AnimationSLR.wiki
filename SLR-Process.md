@@ -47,7 +47,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 ### **Conferences**
 * the International Conference on Model Transformation (ICMT)
 * International Conference on Graph Transformation (ICGT)
-* the European Conference on Modelling Foundations and Applications (ECMFA)
+* the European Conference on Modelling Foundations and Applications (ECMFA): q7
 * the International Conference on Model Driven Engineering Languages and Systems (MODELS) : 181
 * Modelsward: 32 Result(s)
 * the International Conference on Software Language Engineering (SLE) 
