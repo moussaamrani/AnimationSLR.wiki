@@ -30,7 +30,7 @@
 * Transactions on Software Engineering (TSE): 
 * Transactions on Software Engineering and Methodology (ToSEM): 
 * the Journal on Software and Systems Modeling (SOSYM): 
-# 2.1 Screening Procedure
+# 2.1. Screening Procedure
 ## Inclusion/Exclusion Criteria:
 ### Inclusion Criteria: (paper must...)
 * If its title or abstract explicitly mentions a model transformation in its peculiar context.
@@ -40,7 +40,7 @@
 * The paper does not concern the topic of the transformation
 * If papers are not published between 2007 and 2022 (the covered period), not written in English.
 
-# 2.2 Classification scheme: 
+# 2.2. Classification scheme: 
 1.  Designing animation engine
 2. Just use animation engine as black box (invoke, API,..)
 3. Animation consumption on model transformation (e.g. understanding, debugging, verification, teaching purpose) -> _we can use a Mindmap_
