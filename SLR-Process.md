@@ -70,10 +70,11 @@ Facilitated to identify the ways to build an animation engine for model transfor
 
 ## Read a number of relevant articles:
 * **Results:**
+* The obtained results are shared via online collaboration tool (github, Google sheet)
 * Delete the duplicates
 * Result of Relevant Papers: 
 * Result of Discarded Papers: 
-* Preparing a matrix to summarize
+* Preparing a matrix to summarize (**First Reading** (Confidence Score, Relevance Score, Reader), **Cross Reading** (Reviewrs, Decision, Remarks), **Information Paper** (Authors, Title, Venue, Publication Years, Commented, what kind of intent is the animation used for?, Remarks))
 ## Classification scheme: 
 1.  Designing animation engine
 2. Just use animation engine as black box (invoke, API,..)
