@@ -19,10 +19,18 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * Google Scholar, SpringerLink, IEEE XPlore DL, ACM DL, Semantic Scholar, Scopus, Elsevier ScienceDirect, Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
 ### **Conferences**
 * the International Conference on Model Transformation (ICMT)
+* International Conference on Graph Transformation (ICGT)
 * the European Conference on Modelling Foundations and Applications (ECMFA)
-* the International Conference on Model Driven Engineering Languages and Systems (MODELS) 
-* International Conference on Software Language Engineering (SLE) 
-* the Journal on Software and Systems Modeling (SOSYM)
+* the International Conference on Model Driven Engineering Languages and Systems (MODELS)
+* Modelsward: 32 Results
+* the International Conference on Software Language Engineering (SLE) 
+* Software Technologies: Applications and Foundations (STAF)
+* International Conference on Theory and Practice of Model Transformations (ICMT)
+
+### **Journals**
+* Transactions on Software Engineering (TSE): 
+* Transactions on Software Engineering and Methodology (ToSEM): 
+* the Journal on Software and Systems Modeling (SOSYM): 
 ## Inclusion/Exclusion Criteria:
 ### Inclusion Criteria: (paper must...)
 * If its title or abstract explicitly mentions a model transformation in its peculiar context.
