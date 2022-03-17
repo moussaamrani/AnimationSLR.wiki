@@ -115,6 +115,7 @@ that:
 * -> For instance, many researchers in the scientific papers use the concepts of animation that really means a visualization of model transformation. 
 * -> Also, the animation concept is misused, several concepts and related notions that revolve around the notion of animation  (simulation, visualization, etc.).
 * ->>> This step excluded **xxx** additional papers from the study
+* ->>> The final number of papers considered for the study is **xxx**  papers.
 ## ANALYSIS:  Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
 * B- Main Themes of the literature Review Report
