@@ -145,10 +145,6 @@ that:
 * ->> Distribution of works depending on publication type [Articles, Conference Paper, Book chapter ] -> Graph
 * ->> Distribution of intent category [testing, debugging, monitoring, simulation, understanding, teaching.. ] -> Graph
 ## 4.2 Approachs of Animation Behavioral Semantic (RQ1)
-
-* B- Main Themes of the literature Review Report
-* C- Reviewed Articles' Limitation and Agenda of Future Research
-* > Agenda of Future Research (e.g. Reducing user’s cognitive load, Animation of MT for collaborative work..)
 # 5. THREATS TO VALIDITY
 # 6. RELATED WORK
 # 7. Conclusion 
