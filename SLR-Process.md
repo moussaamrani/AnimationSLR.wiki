@@ -108,6 +108,12 @@ categories:
 * If the conflict is still unresolved ->??
 * cases when: confusion between animation ? and visualization, animation is not well explained ? in the paper, MDE for animation ?
 ### Eligibility
+* After screening, the full text of the **xxx** papers:
+* animation sometimes well explained in the scientific papers and sometimes drowned in the paper discussions.
+* there are some overlaps between the concepts of visualization and animation in the context of model transformation (i.e. describe its structure).
+* For instance, many researchers in the scientific papers use the concepts of animation that really means a visualization of model transformation. 
+* Also, the animation concept is misused, several concepts and related notions that revolve around the notion of animation  (simulation, visualization, etc.).
+* -> This step excluded **xxx** additional papers from the study
 ## ANALYSIS:  Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
 * B- Main Themes of the literature Review Report
