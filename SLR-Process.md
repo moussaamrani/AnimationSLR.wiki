@@ -1,4 +1,4 @@
-# SLR Process [ Xiao and Watson - 2019]
+# SLR Process [ Petersen et al - 2008]
 # 1. Introduction
 # 2. PROCEDURE
 ## Research Objectives
