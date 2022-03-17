@@ -101,7 +101,7 @@ categories in order to answer our research questions:
 * the Journal on Software and Systems Modeling (SOSYM): **131** Results
 ### Snowballing process
 * Related works in the bibliography of the selected papers: 27 papers (AO)
-
+* Related works in the bibliography of the selected papers: 7 papers (MA)
 
 ## 3.2. Screening
 ### Support the reviewers in their screening task (Collaboration Tools): 
