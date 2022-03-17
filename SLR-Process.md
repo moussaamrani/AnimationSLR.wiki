@@ -74,7 +74,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * Delete the duplicates
 * Result of Relevant Papers: 
 * Result of Discarded Papers: 
-* Preparing a matrix to summarize (**First Reading** (Confidence Score, Relevance Score, Reader), **Cross Reading** (Reviewrs, Decision, Remarks), **Information Paper** (Authors, Title, Venue, Publication Years, Commented, what kind of intent is the animation used for?, Remarks))
+* Preparing a matrix to summarize (**First Reading** (_Confidence Score_, _Relevance Score_, Reader), **Cross Reading** (_Reviewrs_, _Decision_, _Remarks_), **Information Paper** (_Authors_, _Title_, _Venue_, _Publication Years_, _Commented_, _what kind of intent is the animation used for_?, _Remarks_))
 ## Classification scheme: 
 1.  Designing animation engine
 2. Just use animation engine as black box (invoke, API,..)
