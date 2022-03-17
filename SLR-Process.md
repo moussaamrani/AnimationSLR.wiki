@@ -90,10 +90,10 @@ categories in order to answer our research questions:
 * Transactions on Software Engineering (TSE): **197** Results
 * Transactions on Software Engineering and Methodology (ToSEM): **26** Results
 * the Journal on Software and Systems Modeling (SOSYM): **131** Results
-## Snowballing
+## Snowballing process
 * Related works in the bibliography of the selected papers: 27 papers (AO)
 
-## Organizational aspect:
+## Organizational aspect (Collaboration Tools):
 * The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
 * Delete the duplicates
 * Result of Relevant Papers: 
