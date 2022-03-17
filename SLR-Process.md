@@ -31,7 +31,14 @@
 * the Journal on Software and Systems Modeling (SOSYM): 
 # 2.1. Screening Procedure
 * Stage 1: automatic filtering
-* Stage 2: title and abstract screening 
+* Stage 2: title and abstract screening
+* Paper was screened by two reviewers independently. 
+* After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
+* Cross reading
+* screened papers: ? , excluded: ?, included: ?, received conflicting ratings: ?
+* cases of conflict: ->  a physical discussion is required. 
+* If the conflict is still unresolved ->??
+* cases when: confusion between animation ? and visualization, animation is not well explained ? in the paper, MDE for animation ? 
 ## Inclusion/Exclusion Criteria:
 ### Inclusion Criteria: (paper must...)
 * If its title or abstract explicitly mentions a model transformation in its peculiar context.
@@ -103,13 +110,7 @@ categories in order to answer our research questions:
 
 
 ## 3.2. Screening
-* Paper was screened by two reviewers independently. 
-* After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
-* Cross reading
-* screened papers: ? , excluded: ?, included: ?, received conflicting ratings: ?
-* cases of conflict: ->  a physical discussion is required. 
-* If the conflict is still unresolved ->??
-* cases when: confusion between animation ? and visualization, animation is not well explained ? in the paper, MDE for animation ?
+
 ## 3.3 Eligibility
 * After screening, the full text of the **xxx** papers, the in-depth examination showed
 that:
