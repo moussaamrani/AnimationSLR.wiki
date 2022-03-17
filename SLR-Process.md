@@ -120,6 +120,7 @@ that:
 ## ANALYSIS:  Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
 * ->> Categorises the relevant papers according to the publication type [_Total_, _Journals_, _Conferences and Workshop_] -> **Graph**
+* ->> Distribution of works depending on publication type [Articles, Conference Paper, Book chapter ]
 * B- Main Themes of the literature Review Report
 * C- Reviewed Articles' Limitation and Agenda of Future Research
 * > Agenda of Future Research (e.g. Reducing user’s cognitive load, Animation of MT for collaborative work..)
