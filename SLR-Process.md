@@ -148,7 +148,7 @@ that:
 ## 4.2 Approachs of Animation Behavioral Semantic (RQ1)
 ### 4.2.1 GEMOC Methodology 
 ### 4.2.2 Animation-based Translation 
-### 4.2.3 Animation-based graph transformation 
+### 4.2.3 Animation-based Graph Transformation 
 # 5. THREATS TO VALIDITY
 # 6. RELATED WORK
 # 7. Conclusion 
