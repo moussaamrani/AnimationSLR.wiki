@@ -30,6 +30,8 @@
 * Transactions on Software Engineering and Methodology (ToSEM): 
 * the Journal on Software and Systems Modeling (SOSYM): 
 # 2.1. Screening Procedure
+* Stage 1: automatic filtering
+* Stage 2: title and abstract screening 
 ## Inclusion/Exclusion Criteria:
 ### Inclusion Criteria: (paper must...)
 * If its title or abstract explicitly mentions a model transformation in its peculiar context.
