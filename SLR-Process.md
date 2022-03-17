@@ -61,7 +61,7 @@ categories in order to answer our research questions:
 * Summary of Model animator tools ( e.g. GEMOC, ProB, BMotionWeb, PredicateB, PredicateB++, ...)
 
 # 3. SELECTION
-## 3.1 Paper Identification
+## 3.1. Paper Identification
 * Candidate papers that satisfy the search query:
 * After filtering:
 * Papers was considered for the screening phase:
@@ -102,7 +102,7 @@ categories in order to answer our research questions:
 * Preparing a matrix to summarize (**First Reading** (_Confidence Score_, _Relevance Score_, Reader), **Cross Reading** (_Reviewrs_, _Decision_, _Remarks_), **Information Paper** (_Authors_, _Title_, _Venue_, _Publication Years_, _Commented_, _what kind of intent is the animation used for_?, _Remarks_))
 
 
-## 3.2 Screening
+## 3.2. Screening
 * Paper was screened by two reviewers independently. 
 * After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
 * Cross reading
