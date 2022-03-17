@@ -70,7 +70,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 
 ## Read a number of relevant articles:
 * **Results:**
-* The obtained results are shared via online collaboration tool (github, Google sheet)
+* The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
 * Delete the duplicates
 * Result of Relevant Papers: 
 * Result of Discarded Papers: 
