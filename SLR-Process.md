@@ -52,7 +52,7 @@
 # 2.2. Classification scheme: 
 1.  Designing animation engine
 2. Just use animation engine as black box (invoke, API,..)
-3. Animation consumption on model transformation (e.g. understanding, debugging, verification, teaching purpose) -> _we can use a Mindmap_
+3. Animation consumption on model transformation (e.g. understanding, debugging, verification, teaching purpose)
 
 * **Approche to animate the behavioral semantic:** -> classify all retained papers along different
 categories in order to answer our research questions:
@@ -146,11 +146,13 @@ that:
 * ->> Distribution of works depending on publication type [Articles, Conference Paper, Book chapter ] -> Graph
 * ->> Distribution of intent category [testing, debugging, monitoring, simulation, understanding, teaching.. ] -> Graph
 * ->>
-## 4.2 Approachs of Animation Behavioral Semantic (RQ2)
-### 4.2.1 GEMOC Methodology 
-### 4.2.2 Animation-based Translation 
-### 4.2.3 Animation-based Graph Transformation 
-## 4.3 Animation Intent (RQ3)
+## 4.2 Animation Intent (RQ3)
+* *  -> _we can use a Mindmap_
+## 4.3 Approachs of Animation Behavioral Semantic (RQ2)
+### 4.3.1 GEMOC Methodology 
+### 4.3.2 Animation-based Translation 
+### 4.3.3 Animation-based Graph Transformation 
+
 # 5. THREATS TO VALIDITY
 # 6. RELATED WORK
 # 7. Conclusion 
