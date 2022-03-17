@@ -39,42 +39,7 @@
 * If papers not in the software engineering domain (the terms "Model driven engineering", "Model driven software", "Model based software", "DSL"  or "Metamodel" appear in the papers) 
 * The paper does not concern the topic of the transformation
 * If papers are not published between 2007 and 2022 (the covered period), not written in English.
-## Snowballing
-* Related works in the bibliography of the selected papers: 27 papers (AO)
-# 2. Conducting the review:
-## Sources Selection and Results:
-### **Electronic database source (Digital Libraries)**
-* Google Scholar: **38 000** results
-* SpringerLink: **5 541** Results
-* IEEE XPlore DL: Conferences (**205**), Journals (**14**), Magazines (**1**)
-* ACM DL/ **1 701** Results
-* Semantic Scholar: **972** results
-* Scopus: **3 957** document results
-* Elsevier ScienceDirect: **3,955** results
-* Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
 
-### **Conferences**
-* the International Conference on Model Transformation (ICMT) **27** Results
-* International Conference on Graph Transformation (ICGT):**22** Results
-* the European Conference on Modelling Foundations and Applications (ECMFA): **7** Results
-* the International Conference on Model Driven Engineering Languages and Systems (MODELS) : **181** Results
-* Modelsward: **32** Results
-* the International Conference on Software Language Engineering (SLE) : **85** Results
-* Software Technologies: Applications and Foundations (STAF): **14** Results
-* International Conference on Theory and Practice of Model Transformations (ICMT) **27** Results
-
-### **Journals**
-* Transactions on Software Engineering (TSE): **197** Results
-* Transactions on Software Engineering and Methodology (ToSEM): **26** Results
-* the Journal on Software and Systems Modeling (SOSYM): **131** Results
-
-## Read a number of relevant articles:
-* **Results:**
-* The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
-* Delete the duplicates
-* Result of Relevant Papers: 
-* Result of Discarded Papers: 
-* Preparing a matrix to summarize (**First Reading** (_Confidence Score_, _Relevance Score_, Reader), **Cross Reading** (_Reviewrs_, _Decision_, _Remarks_), **Information Paper** (_Authors_, _Title_, _Venue_, _Publication Years_, _Commented_, _what kind of intent is the animation used for_?, _Remarks_))
 # 2.2 Classification scheme: 
 1.  Designing animation engine
 2. Just use animation engine as black box (invoke, API,..)
@@ -100,6 +65,43 @@ categories in order to answer our research questions:
 * Candidate papers that satisfy the search query:
 * After filtering:
 * Papers was considered for the screening phase:
+## Sources Selection and Results:
+### **Electronic database source (Digital Libraries)**
+* Google Scholar: **38 000** results
+* SpringerLink: **5 541** Results
+* IEEE XPlore DL: Conferences (**205**), Journals (**14**), Magazines (**1**)
+* ACM DL/ **1 701** Results
+* Semantic Scholar: **972** results
+* Scopus: **3 957** document results
+* Elsevier ScienceDirect: **3,955** results
+* Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
+
+### **Conferences**
+* the International Conference on Model Transformation (ICMT) **27** Results
+* International Conference on Graph Transformation (ICGT):**22** Results
+* the European Conference on Modelling Foundations and Applications (ECMFA): **7** Results
+* the International Conference on Model Driven Engineering Languages and Systems (MODELS) : **181** Results
+* Modelsward: **32** Results
+* the International Conference on Software Language Engineering (SLE) : **85** Results
+* Software Technologies: Applications and Foundations (STAF): **14** Results
+* International Conference on Theory and Practice of Model Transformations (ICMT) **27** Results
+
+### **Journals**
+* Transactions on Software Engineering (TSE): **197** Results
+* Transactions on Software Engineering and Methodology (ToSEM): **26** Results
+* the Journal on Software and Systems Modeling (SOSYM): **131** Results
+## Snowballing
+* Related works in the bibliography of the selected papers: 27 papers (AO)
+
+## Read a number of relevant articles:
+* **Results:**
+* The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
+* Delete the duplicates
+* Result of Relevant Papers: 
+* Result of Discarded Papers: 
+* Preparing a matrix to summarize (**First Reading** (_Confidence Score_, _Relevance Score_, Reader), **Cross Reading** (_Reviewrs_, _Decision_, _Remarks_), **Information Paper** (_Authors_, _Title_, _Venue_, _Publication Years_, _Commented_, _what kind of intent is the animation used for_?, _Remarks_))
+
+
 ## 3.2 Screening
 * Paper was screened by two reviewers independently. 
 * After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
