@@ -115,7 +115,7 @@ categories in order to answer our research questions:
 * After reading (Confidence Score, Relevance Score)
 ### When all reviewers complete their screening:
 * Cross-Reading, Decision
-### In almost all cases of conflict
+### In almost all cases of conflict:
 * cases of conflict: ->  a physical discussion is required. 
 * If the conflict is still unresolved ->??
 * cases when: confusion between animation ? and visualization, animation is not well explained ? in the paper, MDE for animation ? 
