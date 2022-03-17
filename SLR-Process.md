@@ -54,14 +54,14 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
 
 ### **Conferences**
-* the International Conference on Model Transformation (ICMT) 27
-* International Conference on Graph Transformation (ICGT):22
-* the European Conference on Modelling Foundations and Applications (ECMFA): 7
-* the International Conference on Model Driven Engineering Languages and Systems (MODELS) : 181
-* Modelsward: 32 Results
-* the International Conference on Software Language Engineering (SLE) : 85
-* Software Technologies: Applications and Foundations (STAF): 14
-* International Conference on Theory and Practice of Model Transformations (ICMT) 27
+* the International Conference on Model Transformation (ICMT) **27** Results
+* International Conference on Graph Transformation (ICGT):**22** Results
+* the European Conference on Modelling Foundations and Applications (ECMFA): **7** Results
+* the International Conference on Model Driven Engineering Languages and Systems (MODELS) : **181** Results
+* Modelsward: **32** Results
+* the International Conference on Software Language Engineering (SLE) : **85** Results
+* Software Technologies: Applications and Foundations (STAF): **14** Results
+* International Conference on Theory and Practice of Model Transformations (ICMT) **27** Results
 
 ### **Journals**
 * Transactions on Software Engineering (TSE): 197
