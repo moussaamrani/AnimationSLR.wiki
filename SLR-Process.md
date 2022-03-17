@@ -140,16 +140,16 @@ that:
 
 * ->>>  Fig shows the workflow of papers search and selection
 # 4. ANALYSIS: 
-## 4.1 Evolution of animation Behavioral Semantic (Statistical Descriptive of the Results)
+## 4.1 Evolution of animation Behavioral Semantic (Statistical Descriptive of the Results) (RQ1)
 * ->> Categorises the relevant papers according to the publication type [_Total_, _Journals_, _Conferences and Workshop_] -> Graph
 * ->> Distribution of works depending on publication type [Articles, Conference Paper, Book chapter ] -> Graph
 * ->> Distribution of intent category [testing, debugging, monitoring, simulation, understanding, teaching.. ] -> Graph
 * ->>
-## 4.2 Approachs of Animation Behavioral Semantic (RQ1)
+## 4.2 Approachs of Animation Behavioral Semantic (RQ2)
 ### 4.2.1 GEMOC Methodology 
 ### 4.2.2 Animation-based Translation 
 ### 4.2.3 Animation-based Graph Transformation 
-## 4.3 Animation Intent
+## 4.3 Animation Intent (RQ3)
 # 5. THREATS TO VALIDITY
 # 6. RELATED WORK
 # 7. Conclusion 
