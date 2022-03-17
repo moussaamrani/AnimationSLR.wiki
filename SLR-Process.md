@@ -104,9 +104,8 @@ categories in order to answer our research questions:
 ### Organizational aspect (Collaboration Tools): 
 * To increase collaborative work between reviewers and  to work in a coordinated manner , we have used online collaboration/editing tools to automate the process of the review.
 * The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
-* Delete the duplicates
-* Result of Relevant Papers: 
-* Result of Discarded Papers: 
+* Deleting the duplicates
+* Showing the results of Relevant and Discarded Papers: 
 * Preparing a matrix to summarize (**First Reading** (_Confidence Score_, _Relevance Score_, Reader), **Cross Reading** (_Reviewrs_, _Decision_, _Remarks_), **Information Paper** (_Authors_, _Title_, _Venue_, _Publication Years_, _Commented_, _what kind of intent is the animation used for_?, _Remarks_))
 
 
