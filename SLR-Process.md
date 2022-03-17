@@ -110,14 +110,23 @@ categories in order to answer our research questions:
 * Showing the results of Relevant and Discarded Papers: 
 * Preparing a matrix to summarize (**First Reading** (_Confidence Score_, _Relevance Score_, Reader), **Cross Reading** (_Reviewrs_, _Decision_, _Remarks_), **Information Paper** (_Authors_, _Title_, _Venue_, _Publication Years_, _Commented_, _what kind of intent is the animation used for_?, _Remarks_))
 * Merging the results
-
+### After reading:
 * Paper was screened by two reviewers independently. 
-* After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
-* Cross reading
-* screened papers: ? , excluded: ?, included: ?, received conflicting ratings: ?
+* After reading (Confidence Score, Relevance Score)
+### When all reviewers complete their screening:
+* Cross-Reading, Decision
+### In almost all cases of conflict
 * cases of conflict: ->  a physical discussion is required. 
 * If the conflict is still unresolved ->??
 * cases when: confusion between animation ? and visualization, animation is not well explained ? in the paper, MDE for animation ? 
+### excluded: ?, included: ?, received conflicting ratings: ?
+### For the included papers:
+* A special group of papers that propose MDE for animation
+### For the excluded papers:
+* No animation (xx%)
+* Just visualization (xx%)
+* Animation at the code level (xx%)
+
 ## 3.3 Eligibility
 * After screening, the full text of the **xxx** papers, the in-depth examination showed
 that:
