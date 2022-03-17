@@ -65,7 +65,7 @@ categories in order to answer our research questions:
 * Candidate papers that satisfy the search query:
 * After filtering:
 * Papers was considered for the screening phase:
-## Sources Selection and Results:
+### Sources Selection and Results:
 ### **Electronic database source (Digital Libraries)**
 * Google Scholar: **38 000** results
 * SpringerLink: **5 541** Results
@@ -90,10 +90,10 @@ categories in order to answer our research questions:
 * Transactions on Software Engineering (TSE): **197** Results
 * Transactions on Software Engineering and Methodology (ToSEM): **26** Results
 * the Journal on Software and Systems Modeling (SOSYM): **131** Results
-## Snowballing process
+### Snowballing process
 * Related works in the bibliography of the selected papers: 27 papers (AO)
 
-## Organizational aspect (Collaboration Tools):
+### Organizational aspect (Collaboration Tools):
 * The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
 * Delete the duplicates
 * Result of Relevant Papers: 
