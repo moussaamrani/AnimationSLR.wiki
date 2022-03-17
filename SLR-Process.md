@@ -81,7 +81,7 @@ Facilitated to identify the ways to build an animation engine for model transfor
 3. Animation consumption on model transformation (e.g. understanding, debugging, verification, teaching purpose) -> _we can use a Mindmap_
 
 * **Approche to animate the behavioral semantic:** -> classify all retained papers along different
-categories:
+categories in order to answer our research questions:
 * A. Animation based on GEMOC Sirius Animator
 * B. Animation based on translation
   ->  Animation based on Pro-B
