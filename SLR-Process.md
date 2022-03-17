@@ -119,7 +119,7 @@ categories in order to answer our research questions:
 * cases of conflict: ->  a physical discussion is required. 
 * If the conflict is still unresolved ->??
 * cases when: confusion between animation ? and visualization, animation is not well explained ? in the paper, MDE for animation ? 
-### excluded: ?, included: ?, received conflicting ratings: ?
+### Results of screening: excluded: ?, included: ?, received conflicting ratings: ?
 ### For the included papers:
 * A special group of papers that propose MDE for animation
 ### For the excluded papers:
