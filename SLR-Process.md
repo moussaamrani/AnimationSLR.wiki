@@ -1,11 +1,9 @@
 # SLR Process [ Xiao and Watson - 2019]
 # 1. Planning the review: (Create a systematic review protocol)
-## Identify interesting research field and topic (In general):
-Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
-
-## Objectives:
-Facilitated to identify the ways to build an animation engine for model transformation and to identify/analysis of key future MED research opportunities of animation to handel testing, debugging, monitoring and simulation.
-## Write an Initial Review Question:
+## Research Objectives
+* Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
+* Our objective is to facilitate to identify the ways to build an animation engine for model transformation and to identify/analysis of key future MED research opportunities of animation to handel testing, debugging, monitoring and simulation.
+*  We formulate our research objectives with the following two research questions:
 * **RQ1:** What are the different approaches to animate the behavioral semantics ?
 * **RQ2:** What are the different types of animation consumption in model transformation?
 
