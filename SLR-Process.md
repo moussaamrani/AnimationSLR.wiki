@@ -1,5 +1,5 @@
 # SLR Process [ Xiao and Watson - 2019]
-# 1. Planning the review: (Create a systematic review protocol)
+# 1. PROCEDURE
 ## Research Objectives
 * Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
 * Our objective is to facilitate to identify the ways to build an animation engine for model transformation and to identify/analysis of key future MED research opportunities of animation to handel testing, debugging, monitoring and simulation.
