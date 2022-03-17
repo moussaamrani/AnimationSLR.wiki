@@ -149,6 +149,7 @@ that:
 ### 4.2.1 GEMOC Methodology 
 ### 4.2.2 Animation-based Translation 
 ### 4.2.3 Animation-based Graph Transformation 
+## 4.3 Animation Intent
 # 5. THREATS TO VALIDITY
 # 6. RELATED WORK
 # 7. Conclusion 
