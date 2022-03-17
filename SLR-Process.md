@@ -126,7 +126,7 @@ categories in order to answer our research questions:
 ### For the excluded papers:
 * No animation (xx%)
 * Just visualization (xx%)
-* Animation at the code level (xx%)
+* Papers provide animation at the code level (xx%)
 
 ## 3.3 Eligibility
 * After screening, the full text of the **xxx** papers, the in-depth examination showed
