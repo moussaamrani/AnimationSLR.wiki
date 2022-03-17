@@ -101,7 +101,9 @@ categories in order to answer our research questions:
 ### Snowballing process
 * Related works in the bibliography of the selected papers: 27 papers (AO)
 
-### Organizational aspect (Collaboration Tools): 
+
+## 3.2. Screening
+### Support the reviewers in their screening task (Collaboration Tools): 
 * To increase collaborative work between reviewers and  to work in a coordinated manner , we have used online collaboration/editing tools to automate the process of the review.
 * The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
 * Deleting the duplicates
@@ -109,8 +111,6 @@ categories in order to answer our research questions:
 * Preparing a matrix to summarize (**First Reading** (_Confidence Score_, _Relevance Score_, Reader), **Cross Reading** (_Reviewrs_, _Decision_, _Remarks_), **Information Paper** (_Authors_, _Title_, _Venue_, _Publication Years_, _Commented_, _what kind of intent is the animation used for_?, _Remarks_))
 * Merging the results
 
-
-## 3.2. Screening
 * Paper was screened by two reviewers independently. 
 * After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
 * Cross reading
