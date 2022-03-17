@@ -146,6 +146,7 @@ that:
 * ->> Distribution of intent category [testing, debugging, monitoring, simulation, understanding, teaching.. ] -> Graph
 * ->>
 ## 4.2 Approachs of Animation Behavioral Semantic (RQ1)
+### 4.2.1 GEMOC Methodology 
 # 5. THREATS TO VALIDITY
 # 6. RELATED WORK
 # 7. Conclusion 
