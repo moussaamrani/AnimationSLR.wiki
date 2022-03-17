@@ -146,12 +146,12 @@ that:
 * ->> Distribution of works depending on publication type [Articles, Conference Paper, Book chapter ] -> Graph
 * ->> Distribution of intent category [testing, debugging, monitoring, simulation, understanding, teaching.. ] -> Graph
 * ->>
-## 4.2 Animation Intent (RQ3)
+## 4.2 Animation Intent (RQ2)
 ### 4.2.1 Animation for debugging
 ### 4.2.2 Dynamic visualization technique for simulation 
 ### 4.2.3 Understanding (learning and teaching purpose)  
 * *  -> _we can use a Mindmap_
-## 4.3 Approachs of Animation Behavioral Semantic (RQ2)
+## 4.3 Approachs of Animation Behavioral Semantic (RQ3)
 ### 4.3.1 GEMOC Methodology 
 ### 4.3.2 Animation-based Translation 
 ### 4.3.3 Animation-based Graph Transformation 
