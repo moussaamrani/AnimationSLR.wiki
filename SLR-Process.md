@@ -10,10 +10,9 @@
 
 * **Animation (our definition) :** _Animation is any kind of change over the time on dynamic properties of graphical elements (like color, font, position, etc.) that captures properties defining the behavioral semantics for purposes such as debugging, tracing and simulation of the models through starting, stopping or modifying of this animation_.
 
-## Search strings: 
-* ("Model driven engineering" OR "Model driven software" OR "Model based software" OR "DSL"  OR "Metamodel" ) AND ("visualization" OR "animation" OR "gamification") AND ("model" OR "transformation")
-
 ## Selection of Sources:
+### ** Search strings: 
+* ("Model driven engineering" OR "Model driven software" OR "Model based software" OR "DSL"  OR "Metamodel" ) AND ("visualization" OR "animation" OR "gamification") AND ("model" OR "transformation")
 ### **Electronic database source (Digital Libraries)**
 * Google Scholar, SpringerLink, IEEE XPlore DL, ACM DL, Semantic Scholar, Scopus, Elsevier ScienceDirect, Scopus: coverages than specific publishers (such as IEEE Xplore and Springer Link)
 ### **Conferences**
