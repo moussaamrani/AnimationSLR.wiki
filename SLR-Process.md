@@ -1,5 +1,6 @@
 # SLR Process [ Xiao and Watson - 2019]
-# 1. PROCEDURE
+# 1. Introduction
+# 2. PROCEDURE
 ## Research Objectives
 * Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
 * Our objective is to facilitate to identify the ways to build an animation engine for model transformation and to identify/analysis of key future MED research opportunities of animation to handel testing, debugging, monitoring and simulation.
@@ -29,6 +30,7 @@
 * Transactions on Software Engineering (TSE): 
 * Transactions on Software Engineering and Methodology (ToSEM): 
 * the Journal on Software and Systems Modeling (SOSYM): 
+# 2.1 Screening Procedure
 ## Inclusion/Exclusion Criteria:
 ### Inclusion Criteria: (paper must...)
 * If its title or abstract explicitly mentions a model transformation in its peculiar context.
@@ -73,7 +75,7 @@
 * Result of Relevant Papers: 
 * Result of Discarded Papers: 
 * Preparing a matrix to summarize (**First Reading** (_Confidence Score_, _Relevance Score_, Reader), **Cross Reading** (_Reviewrs_, _Decision_, _Remarks_), **Information Paper** (_Authors_, _Title_, _Venue_, _Publication Years_, _Commented_, _what kind of intent is the animation used for_?, _Remarks_))
-## Classification scheme: 
+# 2.2 Classification scheme: 
 1.  Designing animation engine
 2. Just use animation engine as black box (invoke, API,..)
 3. Animation consumption on model transformation (e.g. understanding, debugging, verification, teaching purpose) -> _we can use a Mindmap_
@@ -93,12 +95,12 @@ categories in order to answer our research questions:
 * Defined behavioral semantic in a graphical manner without any programming skills/animated visual language.
 * Summary of Model animator tools ( e.g. GEMOC, ProB, BMotionWeb, PredicateB, PredicateB++, ...)
 
-## SELECTION
-### Paper Identification
+# 3. SELECTION
+## 3.1 Paper Identification
 * Candidate papers that satisfy the search query:
 * After filtering:
 * Papers was considered for the screening phase:
-### Screening
+## 3.2 Screening
 * Paper was screened by two reviewers independently. 
 * After reading (Confidence Score, Relevance Score, Cross-Reading, Decision)
 * Cross reading
@@ -106,7 +108,7 @@ categories in order to answer our research questions:
 * cases of conflict: ->  a physical discussion is required. 
 * If the conflict is still unresolved ->??
 * cases when: confusion between animation ? and visualization, animation is not well explained ? in the paper, MDE for animation ?
-### Eligibility
+## 3.3 Eligibility
 * After screening, the full text of the **xxx** papers, the in-depth examination showed
 that:
 * -> animation sometimes well explained in the scientific papers and sometimes drowned in the paper discussions.
@@ -115,7 +117,8 @@ that:
 * -> Also, the animation concept is misused, several concepts and related notions that revolve around the notion of animation  (simulation, visualization, etc.).
 * ->>> This step excluded **xxx** additional papers from the study
 * ->>> The final number of papers considered for the study is **xxx**  papers.
-## ANALYSIS:  Write the Systematic Literature Review Reports:
+
+# 4. ANALYSIS:  Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
 * ->> Categorises the relevant papers according to the publication type [_Total_, _Journals_, _Conferences and Workshop_] -> Graph
 * ->> Distribution of works depending on publication type [Articles, Conference Paper, Book chapter ] -> Graph
@@ -123,5 +126,6 @@ that:
 * B- Main Themes of the literature Review Report
 * C- Reviewed Articles' Limitation and Agenda of Future Research
 * > Agenda of Future Research (e.g. Reducing user’s cognitive load, Animation of MT for collaborative work..)
-# 3. Reporting the review
-* Report Findings
+# 5. THREATS TO VALIDITY
+# 6. RELATED WORK
+# 7. Conclusion 
