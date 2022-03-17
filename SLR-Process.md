@@ -62,7 +62,7 @@ categories in order to answer our research questions:
   -> Animation based on Visual Language (Petri net)
 * C. Animation based on Graph Transformations 
 
---> Table : Classification scheme < _Category_ ; _Description_>
+--> Figure to shows the Classification scheme inside the Famous diagram of Model transformation  
 
 * **Visual languages/Tools for animations:**
 --> Simulation and Animation of Visual Languages (domain-specific visual languages): -> Meta-tools DIAGEN/DIAMETA (a follow-up of DiaGen), GenGED, AToM3, DEViL, Tiger, MetaEdit. 
