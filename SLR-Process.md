@@ -121,6 +121,7 @@ categories in order to answer our research questions:
 * cases when: confusion between animation ? and visualization, animation is not well explained ? in the paper, MDE for animation ? 
 ### Results of screening: excluded: ?, included: ?, received conflicting ratings: ?
 ### For the included papers:
+* Include relevent papers in their categories
 * A special group of papers that propose MDE for animation
 ### For the excluded papers:
 * No animation (xx%)
