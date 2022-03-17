@@ -37,7 +37,8 @@ Facilitated to identify the ways to build an animation engine for model transfor
 ### Exclusion Criteria: (paper must NOT..) 
 * If the animation is defined at the code level.
 * If papers not in the software engineering domain (the terms "Model driven engineering", "Model driven software", "Model based software", "DSL"  or "Metamodel" appear in the papers) 
-* If papers are not published between 2007 and 2022 (the covered period).
+* The paper does not concern the topic of the transformation
+* If papers are not published between 2007 and 2022 (the covered period), not written in English.
 ## Snowballing
 * Related works in the bibliography of the selected papers: 27 papers (AO)
 # 2. Conducting the review:
