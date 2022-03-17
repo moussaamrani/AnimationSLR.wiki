@@ -138,6 +138,7 @@ that:
 * ->>> This step excluded **xxx** additional papers from the study
 * ->>> The final number of papers considered for the study is **xxx**  papers.
 
+* >>  Fig shows the workflow of papers search and selection
 # 4. ANALYSIS:  Write the Systematic Literature Review Reports:
 * A- Statistical Descriptive of the Results. 
 * ->> Categorises the relevant papers according to the publication type [_Total_, _Journals_, _Conferences and Workshop_] -> Graph
