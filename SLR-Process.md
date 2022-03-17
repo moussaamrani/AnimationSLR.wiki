@@ -93,7 +93,7 @@ categories in order to answer our research questions:
 ### Snowballing process
 * Related works in the bibliography of the selected papers: 27 papers (AO)
 
-### Organizational aspect (Collaboration Tools): -> To increase collaborative work between reviewers
+### Organizational aspect (Collaboration Tools): -> To increase collaborative work between reviewers and  to work in a coordinated manner on different phases of the review.
 * The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
 * Delete the duplicates
 * Result of Relevant Papers: 
