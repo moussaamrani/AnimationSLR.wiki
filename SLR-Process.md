@@ -64,9 +64,9 @@ Facilitated to identify the ways to build an animation engine for model transfor
 * International Conference on Theory and Practice of Model Transformations (ICMT) **27** Results
 
 ### **Journals**
-* Transactions on Software Engineering (TSE): 197
-* Transactions on Software Engineering and Methodology (ToSEM): 26
-* the Journal on Software and Systems Modeling (SOSYM): 131
+* Transactions on Software Engineering (TSE): **197** Results
+* Transactions on Software Engineering and Methodology (ToSEM): **26** Results
+* the Journal on Software and Systems Modeling (SOSYM): **131** Results
 
 ## Read a number of relevant articles:
 * **Results:**
