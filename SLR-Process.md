@@ -93,8 +93,7 @@ categories in order to answer our research questions:
 ## Snowballing
 * Related works in the bibliography of the selected papers: 27 papers (AO)
 
-## Read a number of relevant articles:
-* **Results:**
+## Organizational aspect:
 * The obtained results are shared via online collaboration/editing tools (e.g. github, Google sheet)
 * Delete the duplicates
 * Result of Relevant Papers: 
