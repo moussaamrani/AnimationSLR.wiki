@@ -149,8 +149,8 @@ that:
 ## 4.2 Animation Intent (RQ2)
 ### 4.2.1 Debugging-Based Animation 
 ### 4.2.2 Simulation-Based Animation 
-### 4.2.2 Proof-based BToolkit animator 
-### 4.2.3 Animation for learning and teaching purpose 
+### 4.2.3 Proof-based BToolkit animator 
+### 4.2.4 Animation for learning and teaching purpose 
 * *  -> _we can use a Mindmap_
 ## 4.3 Approachs of Animation Behavioral Semantic (RQ3)
 ### 4.3.1 GEMOC Methodology 
