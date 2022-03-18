@@ -147,9 +147,10 @@ that:
 * ->> Distribution of intent category [testing, debugging, monitoring, simulation, understanding, teaching.. ] -> Graph
 * ->>
 ## 4.2 Animation Intent (RQ2)
-### 4.2.1 Animation for debugging
-### 4.2.2 Dynamic visualization technique for simulation 
-### 4.2.3 Understanding (learning and teaching purpose)  
+### 4.2.1 Debugging-Based Animation 
+### 4.2.2 Simulation-Based Animation 
+### 4.2.2 Proof-based BToolkit animator 
+### 4.2.3 Animation for learning and teaching purpose 
 * *  -> _we can use a Mindmap_
 ## 4.3 Approachs of Animation Behavioral Semantic (RQ3)
 ### 4.3.1 GEMOC Methodology 
