@@ -154,7 +154,7 @@ that:
 ## 4.3 Approachs of Animation Behavioral Semantic (RQ3)
 ### 4.3.1 GEMOC Methodology 
 ### 4.3.2 Animation-based Translation 
-* Proof-based BToolkit animator (ProB animator of Event-B)
+* BToolkit animator (ProB animator of Event-B)
 * Visual Language  (e.g. Petri net)
 ### 4.3.3 Animation-based Graph Transformation 
 
