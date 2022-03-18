@@ -153,7 +153,8 @@ that:
 ### 4.2.4 Animation for learning and teaching purpose 
 * *  -> _we can use a Mindmap_
 ## 4.3 Approachs of Animation Behavioral Semantic (RQ3)
-### 4.3.1 GEMOC Methodology (a trace model specifying an execution scenario)
+### 4.3.1 GEMOC Methodology
+* a trace model specifying an execution scenario
 ### 4.3.2 Animation-based Translation 
 * BToolkit animator (ProB, BMotionWeb, PredicateB++)
 * Visual Language  (e.g. Petri net)
