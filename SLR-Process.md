@@ -5,7 +5,7 @@
 * Our research concerns the different approaches used in the literature to define behavioral semantics in an animation way. 
 * Our objective is to facilitate to identify the ways to build an animation engine for model transformation and to identify/analysis of key future MED research opportunities of animation to handel testing, debugging, monitoring and simulation.
 *  We formulate our research objectives with the following two research questions:
-* -> **RQ1:** What are the publication trend of reserch in behavioral semantic animation ?
+* -> **RQ1:** What are the publication trend of research in behavioral semantic animation ?
 * -> **RQ2:** What are the different approaches to animate the behavioral semantics ?
 * -> **RQ3:** What are the different types of animation consumption in model transformation?
 
