@@ -142,7 +142,7 @@ continuous way and by triggering discrete, user-defined, events.
 * Model animation allows to design interactively the behavioral verification scenario that fits the current state of the models.
 
 -----------------
-## Ergin, Huseyin and Syriani, Eugene and Gray, Jeff. Design Pattern Oriented Development of Model Transformations ( Computer Languages, Systems & Structures 2016)
+## Ergin, Huseyin and Syriani, Eugene and Gray, Jeff. Design Pattern Oriented Development of Model Transformations (COMPUT LANG SYST STR 2016)
 DISCARDED: No animation in this paper
 
 
