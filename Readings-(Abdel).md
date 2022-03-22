@@ -467,6 +467,9 @@ modifications (GTs specify these modifications). The different edge types repres
 ## Mussbacher, G. and Amyot, D. and Breu, R. and Bruel, J. and Cheng, B. and al. The relevance of model-driven engineering thirty years from now (MODELS 2014)
 ## Claudia, Ermel and Hartmut, Ehrig. Behavior-Preserving Simulation-to-Animation Model and Rule Transformations (ENTCS 2008)
 * The authors used a model transformation to define the mapping from simulation steps to animation steps of radio clock
+# Ergin, Huseyin and Syriani, Eugene and Gray, Jeff. Design Pattern Oriented Development of Model Transformations ( Computer Languages, Systems & Structures 2016)
+**DISCARDED:** No animation in this paper
+
 
 
 
