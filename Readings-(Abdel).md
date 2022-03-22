@@ -40,7 +40,7 @@ properties in XML document.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Pleuss, Andreas and Hussmann, Heinrich. Model-driven development of interactive multimedia applications with MML ( Model-Driven Development of Advanced User Interfaces 2011)
+## Pleuss, Andreas and Hussmann, Heinrich. Model-driven development of interactive multimedia applications with MML (MDDAUI 2011)
 ### Interesting remarks
 * The authors presente  Multimedia Modeling Language (MML), a modeling language for interactive multimedia applications, and an associated MDD approach.
 * Authors mean by Animation "_any kind of change over the time, like changing its position on the screen or changing its shape_"
