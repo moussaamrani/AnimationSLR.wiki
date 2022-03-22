@@ -217,6 +217,7 @@ Software Engineering, 2000
 
 ------------------------------------------------------------------------------------
 ## Mussbacher, G. and Amyot, D. and Breu, R. and Bruel, J. and Cheng, B. and al. The relevance of model-driven engineering thirty years from now (MODELS 2014)
+**DISCARDED:**
 
 ## Snowballing
 ### Model understanding can be achieved through animation and visualization
