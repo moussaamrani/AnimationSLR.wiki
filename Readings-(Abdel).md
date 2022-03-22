@@ -465,7 +465,7 @@ modifications (GTs specify these modifications). The different edge types repres
 **with application conditions** and a related **time calculation rule. **. The static position (x,y), the position for each animation is calculated using the time difference and a linear (or accelerated) movement.
 * An external event type can be specified with a rule only.
 ## Mussbacher, G. and Amyot, D. and Breu, R. and Bruel, J. and Cheng, B. and al. The relevance of model-driven engineering thirty years from now (MODELS 2014)
-# Claudia, Ermel and Hartmut, Ehrig. Behavior-Preserving Simulation-to-Animation Model and Rule Transformations (ENTCS 2008)
+## Claudia, Ermel and Hartmut, Ehrig. Behavior-Preserving Simulation-to-Animation Model and Rule Transformations (ENTCS 2008)
 * The authors used a model transformation to define the mapping from simulation steps to animation steps of radio clock
 
 
