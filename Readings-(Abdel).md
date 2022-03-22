@@ -136,13 +136,13 @@ continuous way and by triggering discrete, user-defined, events.
 
 -------------------
 
-## Xavier Crégut, Benoît Combemale, Marc Pantel, Raphaël Faudoux , and Jonatas Pavei. Generative Technologies for Model Animation in the TopCased Platform. ECMFA 2010.
+## Cregut, Xavier and Combemale, B. and Pantel, Marc and Faudoux, R. and Pavei, Jonatas. Generative Technologies for Model Animation in the TopCased Platform (ECMFA 2010).
 ### Main Ideas:
 * The authors propose a Model animators in the TOPCASED project only allowed to change graphical properties (like color, font, etc.) of graphical elements (e.g;  animate UML state charts, current states were shown in red and fireable transition were displayed in green.
 * Model animation allows to design interactively the behavioral verification scenario that fits the current state of the models.
 
 -----------------
-## Huseyin Ergin, Eugene Syriani, JeffGraya. Design pattern oriented development of model transformations. 2016
+## Ergin, Huseyin and Syriani, Eugene and Gray, Jeff. Design Pattern Oriented Development of Model Transformations ( Computer Languages, Systems & Structures 2016)
 DISCARDED: No animation in this paper
 
 
@@ -152,18 +152,18 @@ DISCARDED: No animation in this paper
 
 
 -------------------
-## Idir Aït-Sadoune, Yamine Aït-Ameur. Stepwise Design of BPEL Web Services Compositions: An Event B Refinement Based Approach. SERA 2010.
+## Idir Ait-Sadoune and Yamine Ait-Ameur. Employ Event-B and Rodin for proving properties and animation of BPEL processes (SERA 2010)
 DISCARDED: No animation in this paper
 
 
 
 -------------------
-## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, Andr´e Wittenburg. Using Model  ransformation for Generating Visualizations from Repository Contents An Application to Software Cartography. Computer Sience 2006
+## Ernst, Alexander M. and Lankes, Josef and Schweda, Christian M. et al. Using Model Transformation for Generating Visualizations from Repository Contents (CS 2006)
 DISCARDED: No animation in this paper
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-## Benoit Combemale, Xavier Crégut, Jean-Pierre Giacometti,  Pierre Michel, and al. Introducing Simulation and Model Animation in the MDE Topcased Toolkit. ERTS,2008.
+## Combemale, Benoit and Cregut, Xavier and Giacometti, Jean-Pierre and Michel, Pierre et al. Introducing Simulation and Model Animation in the MDE Topcased Toolkit (ERTS 2008)
 
 * The Topcased toolkit aims at providing a framework integrating existing tools for easily defining new DSML  for
 safety critical embedded systems. 
@@ -177,46 +177,46 @@ safety critical embedded systems.
 * Simulation engine: The simulation engine is in charge of updating the dynamic properties of the animated model according to one event occurrence.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-## Tracy Lewis, Mary Beth Rosson, John Carroll, Cheryl Seals. A Community Learns Design: Towards a Pattern Language for Novice Visual Programmers.  HCC. 2002.
+## Lewis, Tracy and Rosson, Mary Beth and Carroll, John and Seals, Cheryl. A Community Learns Design Towards a Pattern Language for Novice Visual Programmers  (HCC 2002)
 
 DISCARDED: ?? 
 
 
 -------------------------------------
-## Stefan Hennig, Jan Van den Bergh, Kris Luyten, and Annerose Braune.  User Driven Evolution of User Interface Models— the FLEPR Approach. IFIP Conference on Human-Computer Interaction. 2011.
+## Hennig, Stefan and Van den Bergh, Jan and Luyten, Kris and Braune, Annerose. User Driven Evolution of User Interface Models (HCI 2011).
 ### Interesting remarks
 * Movisa’s metamodel for define UI components of interactive systems in industrial automation that require complex graphical representations (e.g. visualization of a plant process).
 * An Animation category captures properties defining the dynamic behavior of UI components in order to reflect the current state of the process. Thus, properties of the Animation influence properties of the Representation during runtime such as Position, Size, or Border Color.
 
 
 ------------------------------------------------------------------------------------
-## Paper: Model-Driven Engineering for End-Users in the Loop in Smart Ambient Systems
+## Trouilhet, S. and A., Jean-Paul and Bruel, J. and Koussaifi, M.. Model-Driven Engineering for End-Users in the Loop in Smart Ambient Systems (UCS 2021)
 ### Interesting remarks
 
 ------------------------------------------------------------------------------------
-## Kevin Matlage and Andy Gill. Every Animation Should Have a Beginning, a Middle, and an End A Case Study of using a Functor-based Animation Language. TFP 2010
+## Matlage, Kevin and Gill, Andy. Every Animation Should Have A Beginning, A Middle, and An End. A Case Study of Using a Functor-Based Animation Language (TFP 2010)
 ### Interesting remarks
 * The authors introduce an animation DSL and show how it captures the concept animation of beginning, a Middle, and an End. 
 * This DSL provide  primitives, and a helper combinators  for creating dynamic animation quickly.
 
 ------------------------------------------------------------------------------------
-## Paper: Reactive Animation: Realistic Modeling of Complex Dynamic Systems
+## Efroni, Sol and Harel, David and Cohen, Irun R. Reactive Animation Realistic Modeling of Complex Dynamic Systems. ( journal Computer 2005)
 DISCARDED: ??
 
 ------------------------------------------------------------------------------------
-## Paper: Using visualisation to elicit domain information as part of the Model Driven Architecture approach
+## Kanyaru, J and Coles, M. and Jeary, S. and Phalp, K. Using visualisation to elicit domain information as part of the Model Driven Architecture approach (MDABIZ 2008)
 ## Snowballing
 1. Letelier and Ramos, I. Validation of Conceptual Models by Animation in an Scenario-based Approach. in ACM Conference on ObjectOriented Programming, Systems, Languages, and Applications: Workshop on scenario-based round-trip engineering., 2000. Minneapolis, Minnesota, USA.
 2. J. Magee, N. Pryce, D.Giannakopoulou and Kramer, J. Graphical Animation of Behavior Models. in Proceedings of the 22nd International Conference on
 Software Engineering, 2000
 
 ------------------------------------------------------------------------------------
-## Matthias Lenk, Arnd Vitzthum. Model-Driven Iterative Development of 3D Web-Applications Using SSIML, X3D and JavaScript, Web3D '12.
+## Lenk, Matthias and Vitzthum, Arnd. Model-Driven Iterative Development of 3D Web Applications Using SSIML, X3D and JavaScript (Web3D 2012).
 * MDD approache for 3D-development applications have been proposed for animation purposes (e.g. 3D scene to animate the robot). 
 
 
 ------------------------------------------------------------------------------------
-## Gunter Mussbacher, Daniel Amyot, Ruth Breu, and al. The Relevance of Model-Driven Engineering Thirty Years from Now. MODELS. 2014
+## Mussbacher, G. and Amyot, D. and Breu, R. and Bruel, J. and Cheng, B. and al. The relevance of model-driven engineering thirty years from now (MODELS 2014)
 
 ## Snowballing
 ### Model understanding can be achieved through animation and visualization
@@ -231,7 +231,7 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 4. Sol, E., Harel, D., Cohen, I.R.: Reactive animation: Realistic modeling of complex dynamic systems. Computer 38(1), 38–47 (2005)
 
 ------------------------------------------------------------------------------------
-## Tamás Mészáros, Péter Fehér, László Lengyel. Visual Debugging Support for Graph Rewriting based Model Transformations. EuroCon. 2013.
+## Meszaros, Tamas and Feher, Peter and Lengyel, Laszlo. Visual Debugging Support for Graph Rewriting-Based Model Transformations (EuroCon 2013).
 * The authors have introduced the visual traceability and the debugging of transformations (i.e. the runtime behavior) that support the continuous animation of the modifications performed on the models.
 * The solution facilitates the step-by-step execution of model transformations, the visualization of the overall state of the transformation and also supports individual matches. 
 * Furthermore, it provides the possibility to influence the behavior of the transformation at runtime.
