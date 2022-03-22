@@ -382,10 +382,10 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 ## Interesting remarks
 * The authors propose a MM of model executions traces required by dynamic V&V. 
 * The author have mentioned that observing the in-place modifications of a model can be acheived by graphical animation.
-# Devillers, Frederic and Donikian, Stephane. A Scenario Language to orchestrate Virtual World Evolution (SIGGRAPH 2003)
+## Devillers, Frederic and Donikian, Stephane. A Scenario Language to orchestrate Virtual World Evolution (SIGGRAPH 2003)
 DISCARDED
 
-# Mayr, H. and Ram, S. and Reisig, W. and Stumptner, M. Next Generation Domain Specific Conceptual Modeling Principles and Methods (Dagstuhl Reports 2019)
+## Mayr, H. and Ram, S. and Reisig, W. and Stumptner, M. Next Generation Domain Specific Conceptual Modeling Principles and Methods (Dagstuhl Reports 2019)
 ## Using High-level Petri Nets in Domain Specific Language Design/ Integrated Simulation of Domain-Specific Modeling Languages with Petri Net-Based Transformational Semantics
 ### GENERAL REMARKS (I read only the abstract, i cannot download the paper!!) 
 * Gap: The problem with transformational approaches is that the inspection of the system during execution is not possible in the original representation. 
