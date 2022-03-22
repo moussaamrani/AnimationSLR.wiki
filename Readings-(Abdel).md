@@ -393,14 +393,14 @@ DISCARDED
 * The RMT proposed approach (Renew Meta-Modeling and Transformation) applies transformational semantics using Petri net formalisms as target languages in order to produce quick results for the development of modeling techniques.
 * States, state changes / transitions, events, processes and related terms (firing, activation, conflict resolution, synchronization etc.) can be covered with RMT in the development of DSLs..
 
-# Van, H. and van Lamsweerde, A. and Massonet, P. and Ponsard, C. Goal-Oriented Requirements Animation (RE 2004)
+## Van, H. and van Lamsweerde, A. and Massonet, P. and Ponsard, C. Goal-Oriented Requirements Animation (RE 2004)
 * The paper present an how to animate a goal-oriented requirements models (i.e. checking software specifications). 
 * The authors call _simulation the execution of a model_ and _animation the visualization of a simulation_ in some graphical form. 
 * During animation of a requirements model, the user can use _the Animation Watchdog_ to monitor/debug incorrect goal.
 * The tool: **(1)** automatically GSMs (generates parallel state machines) from goal operationalizations, **(2)** instantiates those machines to specific instances created by users at animation time, **(3)** executes them from concurrent events input by multiple users, **(3)** monitors property violations at animation time, and **(4)** visualizes concurrent simulations in terms of animated scenes.
-# Rath, Istvan and Vago, David and Varro, Daniel. Design-time Simulation of Domain-Specific Models by Incremental Pattern Matching (VLHCC 2008)
+## Rath, Istvan and Vago, David and Varro, Daniel. Design-time Simulation of Domain-Specific Models by Incremental Pattern Matching (VLHCC 2008)
 DISCARDED: No animation in this paper
-# Gauthier, JM and Bouquet, F. and Hammad, A. and Peureux, F. A SysML Formal Framework to Combine Discrete and Continuous Simulation for Testing (ICFEM 2015)
+## Gauthier, JM and Bouquet, F. and Hammad, A. and Peureux, F. A SysML Formal Framework to Combine Discrete and Continuous Simulation for Testing (ICFEM 2015)
 ## Interesting remarks
 * This paper introduces a formal SysML-based framework to combine both discrete and continuous simulation to validate physical systems at the early stage of development.
 * The paper combines the discrete behaviours (i.e. animation) of SysML models with the continuous aspects (i.e. simulation) described by Modelica formula.
@@ -409,7 +409,7 @@ DISCARDED: No animation in this paper
 * The authors describe the test engine that enables to animate SysML models and apply Model-Based Testing (MBT)  strategies to provide early validation of functional and non-functional properties.
 * For animation purpose, state machines are defined. 
 
-# Magee, Jeff and Pryce, Nat and Giannakopoulon, Dimitra and Kramer, Jeff. Graphical Animation of Behavior Models (ICSE 2000)
+## Magee, Jeff and Pryce, Nat and Giannakopoulon, Dimitra and Kramer, Jeff. Graphical Animation of Behavior Models (ICSE 2000)
 * **I think that animation is deﬁned at the code level** ? (Technically, Animations are described by an XML document that is used to generate a set of JavaBeans)
 * The  motivation of this work is  to explore the value of graphic animation in validating behavioral models against requirements and in communicating the results of model analysis. 
 * The paper presents the firm semantic foundation on which animations are constructed (i.e. compositional
@@ -433,11 +433,11 @@ animation development)
 ## Interesting remarks
 * ProB’s animation facilities allow users to gain confidence in their specifications. 
 * The first graphical user interface of the ProB animator was developed using the Tcl/Tk library of SICStus Prolog.
-# Cam, S. and Dayibas, O. and Gorur, B. and Ouguztuzun, M. and al, A. Supporting-simulation-experiments-with-megamodeling (SCITEPRESS 2018)
+## Cam, S. and Dayibas, O. and Gorur, B. and Ouguztuzun, M. and al, A. Supporting-simulation-experiments-with-megamodeling (SCITEPRESS 2018)
 DISCARDED
 ## Mierlo, Simon Van and Vangheluwe, Hans and al.  Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure (TOMACS 2020)
 DISCARDED
-# Miller, Tim and Strooper, Paul. Model-Based Specification Animation Using Testgraphs. (ICFEM 2002)
+## Miller, Tim and Strooper, Paul. Model-Based Specification Animation Using Testgraphs. (ICFEM 2002)
 ## Interesting remarks
 * This paper presents a framework for systematically animating specification actions using test graphs  to chek properties and the behaviour of specification.
 * Test graphs is a  directed graphs that partially model the specification being animated (i.e. the possible states and transitions of a specification).
@@ -450,7 +450,7 @@ DISCARDED
 * The authors use the GEMOC methodology and studio to define the behavioral semantics and coordination of mode automata and data flow.
 * TA prototype named xCapella, an extension of Capella that supports the execution and animation of behavioral models based on Sirius Animator framework.
 
-# Strobl, Torsten and Minas, Mark. Specifying and Generating Editing Environments for Interactive Animated Visual Models (EASST 2010)
+## Strobl, Torsten and Minas, Mark. Specifying and Generating Editing Environments for Interactive Animated Visual Models (EASST 2010)
 * This paper describes another approach in which graphs represent the currently changing model and GTs are used to start, stop and modify animations.
 * Graph Transformation (GT) (i.e. model behavior)  used to represents  interactive animated visual models If the system behavior includes
 multiple, independent animations in different parts of the model at the same time.
@@ -464,7 +464,7 @@ modifications (GTs specify these modifications). The different edge types repres
 * The specification of an internal event type consists **of a graph transformation rule**
 **with application conditions** and a related **time calculation rule. **. The static position (x,y), the position for each animation is calculated using the time difference and a linear (or accelerated) movement.
 * An external event type can be specified with a rule only.
-# Mussbacher, G. and Amyot, D. and Breu, R. and Bruel, J. and Cheng, B. and al. The relevance of model-driven engineering thirty years from now (MODELS 2014)
+## Mussbacher, G. and Amyot, D. and Breu, R. and Bruel, J. and Cheng, B. and al. The relevance of model-driven engineering thirty years from now (MODELS 2014)
 # Claudia, Ermel and Hartmut, Ehrig. Behavior-Preserving Simulation-to-Animation Model and Rule Transformations (ENTCS 2008)
 * The authors used a model transformation to define the mapping from simulation steps to animation steps of radio clock
 
