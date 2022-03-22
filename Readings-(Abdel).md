@@ -352,33 +352,33 @@ In Proc. EuroMicro, Vol. 2, pages 2237–2243. IEEE, Los Alamitos, 1999.
 1. C. Ermel. Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation. PhD thesis, Technische Universität Berlin, Fak. IV, Books on Demand, Norderstedt, 2006.
 2. Dinh-Trong, T.T., Ghosh, S., France, R.B., Hamilton, M., Wilkins, B.: UMLAnT: An eclipse plugin for animating and testing UML Designs. In: Storey, M.D., Burke, M.G., Cheng, L., van der Hoek, A. (eds.) ETX. pp. 120–124. ACM (2005)
 
-# Chabibi, Bassim and Nassar, Mahmoud and Anwar, Adil. SimulML A DSML for Simulating SysML Models. (JCSE 2019)
+## Chabibi, Bassim and Nassar, Mahmoud and Anwar, Adil. SimulML A DSML for Simulating SysML Models. (JCSE 2019)
 THIS PAPER SHOULD BE DISCUSSED
 
-# Duhil, C. and Babau, JP and Lepicier, E. et al. Chaining Model Transformations For System Model Verification (Modelsward 2020)
+## Duhil, C. and Babau, JP and Lepicier, E. et al. Chaining Model Transformations For System Model Verification (Modelsward 2020)
 Description of approach that analyze dataflow diagrams of a modeling tool "Capella" and transform its to a Simulink model. No animation at all.
 
-# Dorian, Leroy and Erwan, Boussey, and Manuel, Wimmerz and Benoit, Combemalex and Wieland, Schwinger. Create and Play your Pac-Man Game with the GEMOC Studio (MODELS 2017).
+## Dorian, Leroy and Erwan, Boussey, and Manuel, Wimmerz and Benoit, Combemalex and Wieland, Schwinger. Create and Play your Pac-Man Game with the GEMOC Studio (MODELS 2017).
 * The authors present a demo paper by playing a Pac-Man game in the language workbench of the GEMOC Studio.
 * User Interface developed on JavaFX for the Pac-Man DSL to receive stimuli sent to models.
 
-# Colin, Atkinson and Ralph, Gerbig and Noah, Metzger. On the Execution of Deep Models (MODELS 2015)
+## Colin, Atkinson and Ralph, Gerbig and Noah, Metzger. On the Execution of Deep Models (MODELS 2015)
 ### Interesting Remarks
 * This work _Deep modeling environment Melanee_ for model execution and simulation
 * Deep Model representing the executed game (left-hand side) and the Game Engine executing the deep model (right-hand side). 
 * The model is implemented in the deep modeling environment Melanee and the game engine is implemented in Java.
 * Both parts communicate via sockets
 * The model can then be updated by importing the simulation/execution trace back into the modeling tool.
-# El Arbi Aboussoror, Ileana Ober, Iulian Ober. Seeing Errors Model Driven Simulation. MODELS 2012
+## El Arbi Aboussoror, Ileana Ober, Iulian Ober. Seeing Errors Model Driven Simulation. MODELS 2012
 * I can't download this paper.
-# Ermel, Claudia. Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation (Thesis 2006)
+## Ermel, Claudia. Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation (Thesis 2006)
 * This thesis is to improve the validation process for visual behavioral models by providing a formal framework and tool support for simulation and animation based on graph transformation.
 * A simulation specification is mapped to an animation by so-called simulation-to-animation model-and-rule transformation (S2A transformation).
 * S2A mapping is specified formally.
 * S2A requires semantical correctness and completeness of the resulting model in the animation view.
 * Design and implementation of a prototypical tool by The extensions of GENGED. 
 
-# Bousse, E. and Mayerhofer, T. and al. Advanced and efficient execution trace management for executable domain-specific modeling languages (SoS 2019)
+## Bousse, E. and Mayerhofer, T. and al. Advanced and efficient execution trace management for executable domain-specific modeling languages (SoS 2019)
 ## Interesting remarks
 * The authors propose a MM of model executions traces required by dynamic V&V. 
 * The author have mentioned that observing the in-place modifications of a model can be acheived by graphical animation.
@@ -421,21 +421,21 @@ animation development)
 * _The Actions relation_ maps _model action_ labels to _animation commands_.
 * _The Controls relation_ maps _action labels_ to _animation conditions_.
 
-# Julien Deantoni, Modeling the Behavioral Semantics of Heterogeneous Languages and their Coordination (ACVI 2016)
+## Julien Deantoni, Modeling the Behavioral Semantics of Heterogeneous Languages and their Coordination (ACVI 2016)
 * Use the GEMOC studio (Sirius animator).
 * This paper show how to support the concurrent and coordinated execution between heterogeneous behavioral models.
 * To see a marked graph model under simulation, authors augmented the language definition with a graphical syntax defined in Sirius and a graphical animation defined with the Sirius animator.
 * The designer still has access to the animation and debugging possibilities for all the models. 
-# Leuschel, M. and Bendisposto, J. and Dobrikov, I. and Krings, S. and Plagge, D. From Animation to Data Validation. The ProB Constraint Solver (SCADE 2014)
+## Leuschel, M. and Bendisposto, J. and Dobrikov, I. and Krings, S. and Plagge, D. From Animation to Data Validation. The ProB Constraint Solver (SCADE 2014)
 ## Interesting remarks
 * The animation PROB and model checking capabilities have helped many users understand and debug B specifications (e.g. no deadlock can appear) .
-# Leuschel, Michael and Butler, Michael. ProB an automated analysis toolset for the B method (STTT 2008)
+## Leuschel, Michael and Butler, Michael. ProB an automated analysis toolset for the B method (STTT 2008)
 ## Interesting remarks
 * ProB’s animation facilities allow users to gain confidence in their specifications. 
 * The first graphical user interface of the ProB animator was developed using the Tcl/Tk library of SICStus Prolog.
 # Cam, S. and Dayibas, O. and Gorur, B. and Ouguztuzun, M. and al, A. Supporting-simulation-experiments-with-megamodeling (SCITEPRESS 2018)
 DISCARDED
-# Mierlo, Simon Van and Vangheluwe, Hans and al.  Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure (TOMACS 2020)
+## Mierlo, Simon Van and Vangheluwe, Hans and al.  Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure (TOMACS 2020)
 DISCARDED
 # Miller, Tim and Strooper, Paul. Model-Based Specification Animation Using Testgraphs. (ICFEM 2002)
 ## Interesting remarks
@@ -443,10 +443,10 @@ DISCARDED
 * Test graphs is a  directed graphs that partially model the specification being animated (i.e. the possible states and transitions of a specification).
 * Sequenes for the animation are derived by traversing the testgraph.
 * A tool support is presented to help users construct  testgraphs and automate their traversal.
-# Van Tendeloo, Yentl and Vangheluwe, Hans. The Modelverse a tool for multi-paradigm modelling and simulation (WSC 2017)
+## Van Tendeloo, Yentl and Vangheluwe, Hans. The Modelverse a tool for multi-paradigm modelling and simulation (WSC 2017)
 DISCARDED
 
-# Benoit, Combemale and Cédric, Brun and Joel, Champeau and Xavier, Crégut, Julien. A Tool-Supported Approach for Concurrent Execution (ERTS 2016)
+## Benoit, Combemale and Cédric, Brun and Joel, Champeau and Xavier, Crégut, Julien. A Tool-Supported Approach for Concurrent Execution (ERTS 2016)
 * The authors use the GEMOC methodology and studio to define the behavioral semantics and coordination of mode automata and data flow.
 * TA prototype named xCapella, an extension of Capella that supports the execution and animation of behavioral models based on Sirius Animator framework.
 
