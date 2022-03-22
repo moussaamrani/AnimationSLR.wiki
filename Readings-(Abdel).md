@@ -1,6 +1,6 @@
 # READINGS
 
-## Conal Elliott. An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation . IEEE TRANSACTIONS ON SOFTWARE ENGINEERING 1999
+## Elliott, Conal. An Embedded Modeling Language Approach to Interactive 3D and Multimedia Animation (TSE 1999)
 ### Interesting remarks
 * **Motivation of the DSL approach**: The authors mentioned that graphics programmers have to spend much of their effort on programming of interactive 3D and multimedia animations
 * The approach is based on a general notion of behaviors: The animation being viewed is an image-valued behavior  varying in time.
@@ -9,14 +9,14 @@
 * Paper published in  IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
-## Duc-Hanh Dang1, Martin Gogolla. An OCL-Based Framework for Model Transformations. VNU Journal of Science, 2015
+## Dang, Duc-Hanh and Gogolla, Martin. An OCL-Based Framework for Model Transformations (VNU Journal of Science 2016)
 ###  The authors talk about the animation of Transformation: 
 * Authors define RTL (Restricted Graph Transformation Language) language based on TGGs and OCL.
 * The full OCL support ensures rules correctness  (_preconditions_ and _postconditions_ of operations, and properties of models are expressed in OCL)
 * Mappings within the current rule application can be highlighted by OCL queries.
 * This makes it easier for the modeler to check if the rule application is correct.
 
-## King, Peter and Schmitz, Patrick and Thompson, Simon, Behavioral Reactivity and Real Time Programming in XML Functional Programming meets SMIL Animation, DocEng 2004
+## King, Peter and Schmitz, Patrick and Thompson, Simon. Behavioral Reactivity And Real Time Programming in XML (DocEng 2004)
 * The authors propose a SMIL 2.0 animation module provides a small DSL for describing the animation of
 properties in XML document.
 * The language contains certain primitive constructs (e.g. changing a property over time, moving an object) and provides a model for composing multiple animations 
@@ -27,7 +27,7 @@ properties in XML document.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Robert France, Bernhard Rumpe. Model-driven Development of Complex Software: A Research Roadmap. Future of Software Engineering 2007 at ICSE
+## France, Robert and Rumpe, Bernhard. Model-Driven Development of Complex Software. A Research Roadmap (ICSE, 2007)
 ### Interesting remarks
 * This paper provides a research roadmap like "_Animation 4 model Testing_" for providing modelers with the ability to animate or execute the models they have created in order to explore the behavior they have modeled.
 * Also aims to provide modelers with feedback durant model testing on the adequacy of their models. 
@@ -40,13 +40,13 @@ properties in XML document.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Andreas Pleuss and Heinrich Hussmann. Model-driven development of interactive multimedia applications with MML. 2011
+## Pleuss, Andreas and Hussmann, Heinrich. Model-driven development of interactive multimedia applications with MML ( Model-Driven Development of Advanced User Interfaces 2011)
 ### Interesting remarks
 * The authors presente  Multimedia Modeling Language (MML), a modeling language for interactive multimedia applications, and an associated MDD approach.
 * Authors mean by Animation "_any kind of change over the time, like changing its position on the screen or changing its shape_"
 * Media Component which an be Audio, Video, 2D Animation2, 3D Animation, Graphics, Image, or Text.
 
-## RIEMER VAN ROZEN. Languages of Games and Play: A Systematic Mapping Study. ACM Comput 2020.
+## Van Rozen, Riemer. Languages of Games and Play. A Systematic Mapping Study (CSur 2020).
 * As the title suggests, this paper is a long survey (number pages 102, ACM'21) that discusses the techniques and the approaches to automated Game Design (AGD).
 ## Snowballing
 * RAIL Reactive AI Language (RAIL) is a metamodel-based DSL for modeling behaviors in adventure games
@@ -63,10 +63,10 @@ Unity”. In: Proceedings of the 48th Annual Hawaii International Conference on 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-## Job N. Nyameino, Fazle Rabbi and al. A Model Driven Approach to the Development of Gamified Interactive Clinical Practice Guidelines. ENASE 2019
+## Nyameino, Job N. and Rabbi, Fazle et al. A Model Driven Approach to the Development of Gamified Interactive Clinical Practice Guidelines (ENASE 2019)
 * The authors present a model-driven approach to the design and development of a gamified system for e-learning. 
 
-## Matt Selway, Georg Grossman, Markus Stumptner et al. Integration of Visual Contracts and Model Transformation for Enhanced MDE Development. MODELS '18.
+## Selway, Matt and Grossman, Georg and Stumptner, Markus et al. Integration of Visual Contracts and Model Transformation for Enhanced MDE Development (MODELS 2018).
 ### Interesting remarks
 * Most model transformation tools, however, do not provide capabilities to verify model transformations
 * The formal graphical nature of PaMaMo leads a to more concise and understandable representation of the preconditions, postconditions, and invariants than using only OCL
@@ -78,7 +78,7 @@ Werner Retschitzegger, Johannes Schönböck, and Wieland Schwinger. 201
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
 
-## Heather Goldsby, Betty Cheng,Sascha Konrad, and Stephane Kamdoum. A Visualization Framework for the Modeling and Formal Analysis of High Assurance Systems. MoDELS 2006
+## Goldsby, H. and Cheng, B. and Konrad, S. and Kamdoum, S. A Visualization Framework For The Modeling And For Analysis of High Assurance Systems (MoDELS 2006)
 ### Interesting remarks
 * _Theseus_ Visualization Framework: visually interpreting the error descriptions generated by model checkers to revise the original UML diagrams (e.g., state and sequence diagrams).
 * ** **Step 1:**** Create a UML diagrams (e.g., state and sequence diagrams).
@@ -100,7 +100,7 @@ is visited; (2) A transition is taken; (3) A message is sent; and (4) A message 
 * The user has the option of either stepping (single or multi-step) through the animation or running through the complete counterexample, where color changes are used to depict state and transition traversals.
 * ACM MoDELS'06
 
-## Alexander M. Ernst, Josef Lankes, Christian M. Schweda, and al, Generating Graph Transformation Rules from AML/GT State Machine Diagrams for Building Animated Model Editors. AGTIVE. 2011.
+## Strobl, Torsten and Minas, Mark. Generating graph transformation rules from AMLGT state machine diagrams for building animated model editors (AGTIVE 2011).
 ### Interesting remarks
 * Visual models in the area of domain-specific languages (DSLs) like GenGEd, AToM or DiaGen/DiaMeta use graphs for representing models internally, together with graph transformations (GTs) for changing them.
 * Visual models are not restricted to static structure, also they can also contain execution semantics (e.g; Petri nets. support animated simulations).
@@ -118,7 +118,7 @@ components (called media or visual components).
 
 
 --------------------------------------------------------------------------------------------------------------------------
-## Philip Guin, Eugene Syriani. Model-based Animation of Micro-Traffic Simulation – WIP, DEVS, 2013.
+## Guin, Philip and Syriani, Eugene. Model-based Animation of Micro-Trafﬁc Simulation (TMS-DEVS 2013).
 ### Interesting remarks
 * The authors propose a generic framework for graphically animating the visualization of DEVS simulations to enable testing of the simulation model at the domain specific level. 
 * The _simulation animation_ framework relies on two technologies: AToMPM for graphical modeling and PythonDEVS for simulation.
