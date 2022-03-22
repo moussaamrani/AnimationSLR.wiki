@@ -243,7 +243,7 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 
 
 ------------------------------------------------------------------------------------
-## Harel, David and Nitzan, Shani. Programming Animation Using Behavioral Programming (International Publishing 2015)
+## Harel, David and Nitzan, Shani. Programming Animation Using Behavioral Programming (BM-FA  2015)
 
 * The authors adapt behavioral programming to define discrete and continuous behavior, which are then run simultaneously, interacting with each other, and resulting in a smooth hybrid animation.
 ## Snowballing
