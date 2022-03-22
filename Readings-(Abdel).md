@@ -238,12 +238,12 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 * Case study from the MATLAB Simulink domain.
 
 ------------------------------------------------------------------------------------
-## R. Vargas, Georgina Arellano, Hector D. Beltran, Leopoldo Zepeda-Sánchez, R. Quintero, L. Vega. MDA Game Design for Video Game Development by Genre:
+## Vargas, R. and Arellano, G. and Beltran, H.D. et al. MDA Game Design for Video Game Development by Genre (MoDELS 2013)
 * The authors present a metamodel to design and  generate a 2D game  that allows the specification for a high level abstraction independently of platform. MoDELS 2013.
 
 
 ------------------------------------------------------------------------------------
-## David Harel and Shani Nitzan. Programming Animation Using Behavioral Programming. International Publishing Switzerland. 2015.
+## Harel, David and Nitzan, Shani. Programming Animation Using Behavioral Programming (International Publishing 2015)
 
 * The authors adapt behavioral programming to define discrete and continuous behavior, which are then run simultaneously, interacting with each other, and resulting in a smooth hybrid animation.
 ## Snowballing
@@ -252,18 +252,18 @@ three-dimensional visualization and animation. In: AVI. ACM (2000)
 3. Devillers, F., Donikian, S.: A scenario language to orchestrate virtual world evolution. In: SCA 2003: Proceedings of the 2003 ACM SIGGRAPH/Eurographics Symposium on Computer Animation, Aire-la-Ville, Switzerland, Switzerland, pp. 265–275. Eurographics Association (2003)
 
 ------------------------------------------------------------------------------------
-## Ana Lavalle, Alejandro Maté, Juan Trujillo. Requirements-Driven Visualizations for Big Data Analytics: a Model-Driven approach. ER 2019.
+## Ana Lavalle, Alejandro Maté, Juan Trujillo. Requirements Driven Visualizations for Big Data Analyticsa Model-Driven approach (ER 2019)
 DISCARDED: No animation in this paper
 
 
 
 ------------------------------------------------------------------------------------
-## Thomas Reiter, Manuel Wimmer and al. Towards a runtime model based on colored Petri-nets for the execution of model transformations. Workshop on Models and Aspects, 2007.
+## Reiter, Thomas and Wimmer, Manuel et al. Towards A Runtime Model Based On Colored Petri Nets For The Execution Of Model Transformations (MA 2007)
 * The authors have presented a M2M transformation’s execution state based on colored Petri-nets. 
 * In addition, a TROPIC prototype (TRansformations on Petri-nets In Color) for debugging purposes and visualization of a transformation’s state.
 
 ------------------------------------------------------------------------------------
-## Akram Idani1, Yves Ledru and al. Incremental Development of a Safety Critical System Combining formal Methods and DSMLs − Application to a Railway System. FMICS, 2019.
+## Idani, Akram and Ledru Yves et al. Incremental Development of a Safety Critical System Combining formal Methods and DSMLs (FMICS  2019)
 * The authors make DSL provable and also executable through the animation of their expected behaviour.
 * Operational semantics of these models are described using high-level Petri-nets, especially coloured Petri-nets (CPnets).
 * The framework is engineered using EMF and Sirius.
@@ -283,20 +283,20 @@ results,  animate a model transformation with a visual form:  movements, color c
 
 
 ------------------------------------------------------------------------------------
-## Dorian Leroy, Erwan Bousse, Manuel Wimmer, et al. Behavioral interfaces for executable DSLs. SoSyM 2020.
+## Leroy, D. and Bousse, E. and Wimmer, M. and Mayerhofer, T. and Combemale, B. and Schwinger, W. Behavioral interfaces for executable DSLs (SoSyM 2020).
 
 ------------------------------------------------------------------------------------
-## Joao Saraiva. Design, Implementation and Animation of Spreadsheets in the Lrc System. Computer Science. 2004.
+## Saraiva, Joao. Design, Implementation and Animation of Spreadsheets in the Lrc System (ENTCS 2004)
 
 ------------------------------------------------------------------------------------
-## Fabien Coulon, Thomas Degueule, Tijs van der Storm, Benoit Combemale . Shape-Diverse DSLs: Languages without Borders (Vision Paper). ACM SIGPLAN. 2018
+## Coulon, Fabien and Degueule, Thomas and Van Der Storm, Tijs and Combemale, Benoit. Shape-Diverse DSLs Languages without Borders (Vision Paper) (ACM SIGPLAN 2018)
 * This Vision Paper presents A Shape-Diverse FSM Language.
 * The FSM interpreter written in Rascal update its own representation of an FSM model after each execution step and synchronize it with the representation of the same model in EMF for animation purposes.
 *  Graphical animator for debugging Finite-State Machine (FSM) models.
 ------------------------------------------------------------------------------------
-## Bassim CHABIBI, Adil ANWAR, Mahmoud NASSAR. Model Integration Approach from SysML to MATLAB/Simulink. JDIM. 2018.
+## Chabibi, Bassim and Anwar, Adil and Nassar, Mahmoud and Admir, Labo and Center, RI. Model Integration Approach from SysML to MATLABSimulink (JDIM 2018)
 ------------------------------------------------------------------------------------
-## Radfelder, Oliver and al. Visualization of Formal Specifications for Understanding and Debugging an Industrial DSL. AVI. 2000.
+## Radfelder, Oliver and Gogolla, Martin. On better understanding UML diagrams through interactive three-dimensional visualization and animation (AVI 2000)
 * There exist various approaches for visualizing a formal specification and its execution (animation).
 *  In this work, the authors provide the domain-specific visualization of DSL formal specifications to support understanding and debugging of DSL programs via animation of their specifications.
 * The visualization animates the DSL diagrams by projecting on them the high-level semantics concepts, such as a subsystem buffer and an execution
@@ -308,30 +308,30 @@ Leuschel, M., Samia, M., Bendisposto, J.: Easy graphical animation and formula
 visualisation for teaching B. In: The B Method: From Research to Teaching (2008)
 
 ------------------------------------------------------------------------------------
-## Benoit Combemale, Olivier Barais, Cédric Brun and al. A Solution to the TTC’15 Model Execution Case Using the GEMOC Studio. Transformation Tool Contest. 2015.
+## Combemale, Benoit and Barais, Olivier and Brun, Cedric et al. A Solution to the TTC’15 Model Execution Case Using the GEMOC Studio (TTC 2015).
 * Sirius Animator is used to develop a graphical animator, the GEMOC execution engine is used to execute the conforming models according to the operational semantics (xDSMLs).
 * A model animator parameterized by the graphical representation defined with Sirius Animator to animate executable models.
 * withAnimationAndTrace: execution within the GEMOC modeling workbench, with support of the animation and of the trace management
 
 ------------------------------------------------------------------------------------
-## Akram Idani, German Vega, Michael Leusche. Applying formal reasoning to model transformation: The Meeduse solution. TTC- 2019.
+## Idani, Akram and Vega, German and Leuschel, Michael, Applying formal reasoning to model transformation The Meeduse solution ( TTC 2019)
 * Meeduse, combined with ProB, provides three strategies: random animation, interactive animation and model-checking.
 * Animator: in Meeduse, animation of B specifications is done using the ProB tool.
 * The component Animator asks ProB to animate B operations and gets the reached state by means of B variable valuations. Then, the Animator translates back these valuations to the initial EMF model resulting in automatic synchronization of the model.
 * Apply the Meeduse’s Animator synchronization capabilities to produce the resulting EMF output model from a given input model.
 
 ------------------------------------------------------------------------------------
-## van Amstel, Marcel and van den Brand, Mark and Serebrenik, Alexander. Traceability Visualization in Model Transformations with TraceVis. ICMT. 2012.
+## Amstel, Marcel F van and van den Brand, Mark GJ and Serebrenik, Alexander. Traceability Visualisation in MT with TraceVis (ICMT 2012).
 ------------------------------------------------------------------------------------
-## Joost van Pinxten and Twan Basten. Motrusca: interactive model transformation use case repository, YDS, 2014.
+## van Pinxten, Joost and Basten, Twan. Joost van Pinxten and Twan Basten, Motrusca interactive model transformation use case repository. (YDS 2014)
 DISCARDED
 * As the title suggests, this paper presents an interactive use case repository of model transformation languages and tools available
 ------------------------------------------------------------------------------------
-## Meng Zhu, Alf Inge Wang. Model-Driven Game Development: A Literature Review. CSUR, 2019
+## Zhu, Meng and Wang, Alf Inge. Model-Driven Game Development A Literature Review. (CSUR 2019)
 DISCARDED
 * A Literature Review of  languages are  intended for a game design specification.
 ------------------------------------------------------------------------------------
-## Akram Idani. Formal model-driven executable DSLs : Application to Petri-nets. DETECT. 2020.
+## Idani, Akram. Formal Model-Driven Executable DSLs. Application To Petri Nets (DETECT 2020)
 * Meeduse tool and showed how to bridge the gap between MDE and a proof-based formal approach. 
 * Meeduse tool provides and interactive animation, which is useful for domain experts
 * MeeNET a proved Petrinet designer and animator powered by Meeduse and built on top of PNML (Petri-Net Markup Language).
@@ -342,7 +342,7 @@ animation technique.
 2. Bousse E, Leroy D, Combemale B, Wimmer M, Baudry B (2018) Omniscient debugging for executable dsls. J Syst Softw 137:261–288
 
 ------------------------------------------------------------------------------------
-## Gogolla Martin and Bohling  Jorn and Richters  Mark. Validating UML and OCL Models in USE by Automatic Snapshot Generation. Software and Systems Modeling. SoSyM, 2005.
+## Gogolla, Martin and Bohling, Jorn and Richters, Mark. Validating UML and OCL Models in USE by Automatic Snapshot Generation (SoSyM, 2005).
 * The authors propose an approach for animating and testing UML class diagrams in order detects errors in the early development stages of UML model development. 
 * The authors define the notion of a snapshot for testing UML designs. A snapshot is an object diagram that represents system
 states at any time with objects, attribute values and links. Snapshots can be declaratively defined using a language called ASSL.
@@ -352,17 +352,17 @@ In Proc. EuroMicro, Vol. 2, pages 2237–2243. IEEE, Los Alamitos, 1999.
 1. C. Ermel. Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation. PhD thesis, Technische Universität Berlin, Fak. IV, Books on Demand, Norderstedt, 2006.
 2. Dinh-Trong, T.T., Ghosh, S., France, R.B., Hamilton, M., Wilkins, B.: UMLAnT: An eclipse plugin for animating and testing UML Designs. In: Storey, M.D., Burke, M.G., Cheng, L., van der Hoek, A. (eds.) ETX. pp. 120–124. ACM (2005)
 
-# Bassim Chabibi, Mahmoud Nassar. SimulML A DSML for Simulating SysML Models, Journal of Computing Science and Engineering, 2019
+# Chabibi, Bassim and Nassar, Mahmoud and Anwar, Adil. SimulML A DSML for Simulating SysML Models. (JCSE 2019)
 THIS PAPER SHOULD BE DISCUSSED
 
-# Duhil Christophe and Babau Jean-Philippe and Lepicier Eric and Voirin Jean-Luc and Navas Juan. Chaining Model Transformations for System Model Verification Application to Verify Capella Model with Simulink. MODELSWARD. 2020
+# Duhil, C. and Babau, JP and Lepicier, E. et al. Chaining Model Transformations For System Model Verification (Modelsward 2020)
 Description of approach that analyze dataflow diagrams of a modeling tool "Capella" and transform its to a Simulink model. No animation at all.
 
-# Dorian Leroy, Erwan Boussey, Manuel Wimmerz, Benoit Combemalex, Wieland Schwinger. Create and Play your Pac-Man Game with the GEMOC Studio. MODELS 2017.
+# Dorian, Leroy and Erwan, Boussey, and Manuel, Wimmerz and Benoit, Combemalex and Wieland, Schwinger. Create and Play your Pac-Man Game with the GEMOC Studio (MODELS 2017).
 * The authors present a demo paper by playing a Pac-Man game in the language workbench of the GEMOC Studio.
 * User Interface developed on JavaFX for the Pac-Man DSL to receive stimuli sent to models.
 
-# Colin Atkinson, Ralph Gerbig, Noah Metzger. On the Execution of Deep Models. MODELS 2015
+# Colin, Atkinson and Ralph, Gerbig and Noah, Metzger. On the Execution of Deep Models (MODELS 2015)
 ### Interesting Remarks
 * This work _Deep modeling environment Melanee_ for model execution and simulation
 * Deep Model representing the executed game (left-hand side) and the Game Engine executing the deep model (right-hand side). 
@@ -371,21 +371,21 @@ Description of approach that analyze dataflow diagrams of a modeling tool "Capel
 * The model can then be updated by importing the simulation/execution trace back into the modeling tool.
 # El Arbi Aboussoror, Ileana Ober, Iulian Ober. Seeing Errors Model Driven Simulation. MODELS 2012
 * I can't download this paper.
-# Claudia Ermel, Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation. Thesis for: PhD. 2006.
+# Ermel, Claudia. Simulation and Animation of Visual Languages based on Typed Algebraic Graph Transformation (Thesis 2006)
 * This thesis is to improve the validation process for visual behavioral models by providing a formal framework and tool support for simulation and animation based on graph transformation.
 * A simulation specification is mapped to an animation by so-called simulation-to-animation model-and-rule transformation (S2A transformation).
 * S2A mapping is specified formally.
 * S2A requires semantical correctness and completeness of the resulting model in the animation view.
 * Design and implementation of a prototypical tool by The extensions of GENGED. 
 
-# Erwan Bousse, Tanja Mayerhofer, Benoit Combemale and al. Advanced and efficient execution trace management for executable domain-specific modeling languages. SoS'19
+# Bousse, E. and Mayerhofer, T. and al. Advanced and efficient execution trace management for executable domain-specific modeling languages (SoS 2019)
 ## Interesting remarks
 * The authors propose a MM of model executions traces required by dynamic V&V. 
 * The author have mentioned that observing the in-place modifications of a model can be acheived by graphical animation.
-# Frédéric Devillers1 and Stéphane Donikian. A Scenario Language to orchestrate Virtual World Evolution. ACM SIGGRAPH. 2003.
+# Devillers, Frederic and Donikian, Stephane. A Scenario Language to orchestrate Virtual World Evolution (SIGGRAPH 2003)
 DISCARDED
 
-# Heinrich C. Mayr, Sudha Ram, Wolfgang Reisig, and Markus Stumptner. Next Generation Domain Specific Conceptual Modeling Principles and Methods. Dagstuhl Reports. 2019
+# Mayr, H. and Ram, S. and Reisig, W. and Stumptner, M. Next Generation Domain Specific Conceptual Modeling Principles and Methods (Dagstuhl Reports 2019)
 ## Using High-level Petri Nets in Domain Specific Language Design/ Integrated Simulation of Domain-Specific Modeling Languages with Petri Net-Based Transformational Semantics
 ### GENERAL REMARKS (I read only the abstract, i cannot download the paper!!) 
 * Gap: The problem with transformational approaches is that the inspection of the system during execution is not possible in the original representation. 
@@ -393,14 +393,14 @@ DISCARDED
 * The RMT proposed approach (Renew Meta-Modeling and Transformation) applies transformational semantics using Petri net formalisms as target languages in order to produce quick results for the development of modeling techniques.
 * States, state changes / transitions, events, processes and related terms (firing, activation, conflict resolution, synchronization etc.) can be covered with RMT in the development of DSLs..
 
-# Hung Tran Van, Axel van Lamsweerde, Philippe Massonet, Christophe Ponsard. Goal-Oriented Requirements Animation. RE’04
+# Van, H. and van Lamsweerde, A. and Massonet, P. and Ponsard, C. Goal-Oriented Requirements Animation (RE 2004)
 * The paper present an how to animate a goal-oriented requirements models (i.e. checking software specifications). 
 * The authors call _simulation the execution of a model_ and _animation the visualization of a simulation_ in some graphical form. 
 * During animation of a requirements model, the user can use _the Animation Watchdog_ to monitor/debug incorrect goal.
 * The tool: **(1)** automatically GSMs (generates parallel state machines) from goal operationalizations, **(2)** instantiates those machines to specific instances created by users at animation time, **(3)** executes them from concurrent events input by multiple users, **(3)** monitors property violations at animation time, and **(4)** visualizes concurrent simulations in terms of animated scenes.
-## Istvan Rath, David Vago, Daniel Varro. Design-time Simulation of Domain-Specific Models by Incremental Pattern Matching. VLHCC 2008
+# Rath, Istvan and Vago, David and Varro, Daniel. Design-time Simulation of Domain-Specific Models by Incremental Pattern Matching (VLHCC 2008)
 DISCARDED: No animation in this paper
-# Jean-Marie Gauthier, Fabrice Bouquet, Ahmed Hammad, and Fabien Peureux. A SysML Formal Framework to Combine Discrete and Continuous Simulation for Testing. ICFEM 2015
+# Gauthier, JM and Bouquet, F. and Hammad, A. and Peureux, F. A SysML Formal Framework to Combine Discrete and Continuous Simulation for Testing (ICFEM 2015)
 ## Interesting remarks
 * This paper introduces a formal SysML-based framework to combine both discrete and continuous simulation to validate physical systems at the early stage of development.
 * The paper combines the discrete behaviours (i.e. animation) of SysML models with the continuous aspects (i.e. simulation) described by Modelica formula.
@@ -409,7 +409,7 @@ DISCARDED: No animation in this paper
 * The authors describe the test engine that enables to animate SysML models and apply Model-Based Testing (MBT)  strategies to provide early validation of functional and non-functional properties.
 * For animation purpose, state machines are defined. 
 
-# Jeff Magee, Nat Pryce, Dimitra Giannakopoulou and Jeff Kramer. Graphical Animation of Behavior Models
+# Magee, Jeff and Pryce, Nat and Giannakopoulon, Dimitra and Kramer, Jeff. Graphical Animation of Behavior Models (ICSE 2000)
 * **I think that animation is deﬁned at the code level** ? (Technically, Animations are described by an XML document that is used to generate a set of JavaBeans)
 * The  motivation of this work is  to explore the value of graphic animation in validating behavioral models against requirements and in communicating the results of model analysis. 
 * The paper presents the firm semantic foundation on which animations are constructed (i.e. compositional
@@ -421,36 +421,36 @@ animation development)
 * _The Actions relation_ maps _model action_ labels to _animation commands_.
 * _The Controls relation_ maps _action labels_ to _animation conditions_.
 
-# Julien Deantoni, Modeling the Behavioral Semantics of Heterogeneous Languages and their Coordination. ACVI 2016
+# Julien Deantoni, Modeling the Behavioral Semantics of Heterogeneous Languages and their Coordination (ACVI 2016)
 * Use the GEMOC studio (Sirius animator).
 * This paper show how to support the concurrent and coordinated execution between heterogeneous behavioral models.
 * To see a marked graph model under simulation, authors augmented the language definition with a graphical syntax defined in Sirius and a graphical animation defined with the Sirius animator.
 * The designer still has access to the animation and debugging possibilities for all the models. 
-# Leuschel, Michael and Bendisposto, Jens and Dobrikov, and al. From Animation to Data Validation The ProB Constraint Solver 10 Years On. Formal Methods Applied to Complex System2014
+# Leuschel, M. and Bendisposto, J. and Dobrikov, I. and Krings, S. and Plagge, D. From Animation to Data Validation. The ProB Constraint Solver (SCADE 2014)
 ## Interesting remarks
 * The animation PROB and model checking capabilities have helped many users understand and debug B specifications (e.g. no deadlock can appear) .
-# Michael Leuschel, Michael Butler. ProB an automated analysis toolset for the B method. STTT. 2008.
+# Leuschel, Michael and Butler, Michael. ProB an automated analysis toolset for the B method (STTT 2008)
 ## Interesting remarks
 * ProB’s animation facilities allow users to gain confidence in their specifications. 
 * The first graphical user interface of the ProB animator was developed using the Tcl/Tk library of SICStus Prolog.
-# Sema Çam, Orcun Dayibas Orcun, Dayibas Bilge, Kaan GörürBilge and al. Supporting-simulation-experiments-with-megamodeling. 2018
+# Cam, S. and Dayibas, O. and Gorur, B. and Ouguztuzun, M. and al, A. Supporting-simulation-experiments-with-megamodeling (SCITEPRESS 2018)
 DISCARDED
-# SIMON VAN MIERLO, HANS VANGHELUWE. Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure. TOMACS 2020
+# Mierlo, Simon Van and Vangheluwe, Hans and al.  Extending Explicitly Modelled Simulation Debugging Environments with Dynamic Structure (TOMACS 2020)
 DISCARDED
-# Tim Miller, Paul Strooper. Model-Based Specification Animation Using Testgraphs. TECHNICAL REPORT. 2002
+# Miller, Tim and Strooper, Paul. Model-Based Specification Animation Using Testgraphs. (ICFEM 2002)
 ## Interesting remarks
 * This paper presents a framework for systematically animating specification actions using test graphs  to chek properties and the behaviour of specification.
 * Test graphs is a  directed graphs that partially model the specification being animated (i.e. the possible states and transitions of a specification).
 * Sequenes for the animation are derived by traversing the testgraph.
 * A tool support is presented to help users construct  testgraphs and automate their traversal.
-# Yentl Van Tendeloo, Hans Vangheluwe. THE MODELVERSE A TOOL FOR MULTI-PARADIGM MODELLING AND SIMULATION, winter simulation conference 2017
+# Van Tendeloo, Yentl and Vangheluwe, Hans. The Modelverse a tool for multi-paradigm modelling and simulation (WSC 2017)
 DISCARDED
 
-# Benoit Combemale, C´edric Brun, Jo¨el Champeau, Xavier Cr´egut, Julien. A Tool-Supported Approach for Concurrent Execution. ERTS 2016
+# Benoit, Combemale and Cédric, Brun and Joel, Champeau and Xavier, Crégut, Julien. A Tool-Supported Approach for Concurrent Execution (ERTS 2016)
 * The authors use the GEMOC methodology and studio to define the behavioral semantics and coordination of mode automata and data flow.
 * TA prototype named xCapella, an extension of Capella that supports the execution and animation of behavioral models based on Sirius Animator framework.
 
-# Torsten Strobl1 and Mark Minas. Specifying and Generating Editing Environments for Interactive Animated Visual Models. EASST. 2010.
+# Strobl, Torsten and Minas, Mark. Specifying and Generating Editing Environments for Interactive Animated Visual Models (EASST 2010)
 * This paper describes another approach in which graphs represent the currently changing model and GTs are used to start, stop and modify animations.
 * Graph Transformation (GT) (i.e. model behavior)  used to represents  interactive animated visual models If the system behavior includes
 multiple, independent animations in different parts of the model at the same time.
@@ -464,8 +464,8 @@ modifications (GTs specify these modifications). The different edge types repres
 * The specification of an internal event type consists **of a graph transformation rule**
 **with application conditions** and a related **time calculation rule. **. The static position (x,y), the position for each animation is calculated using the time difference and a linear (or accelerated) movement.
 * An external event type can be specified with a rule only.
-# Leuschel, Michael and Bendisposto, Jens and Dobrikov, Ivo and Krings, Sebastian and Plagge, Daniel. From animation to data validation the ProB constraint solver 10 years on. Wiley .2014
-# Ermel, Claudia and Ehrig, Hartmut. Behavior-preserving simulation-to-animation model and rule transformations. Electronic Notes in Theoretical Computer Science. 2008
+# Mussbacher, G. and Amyot, D. and Breu, R. and Bruel, J. and Cheng, B. and al. The relevance of model-driven engineering thirty years from now (MODELS 2014)
+# Claudia, Ermel and Hartmut, Ehrig. Behavior-Preserving Simulation-to-Animation Model and Rule Transformations (ENTCS 2008)
 * The authors used a model transformation to define the mapping from simulation steps to animation steps of radio clock
 
 
