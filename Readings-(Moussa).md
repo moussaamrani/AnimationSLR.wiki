@@ -132,6 +132,17 @@ The paper does not focus directly on the animation engine's details, but rather 
 
 **DISCARDED:** OFF TOPIC
 
+
+## Dutle, Aaron M. and Munoz, Cesar A.  et al. Software Validation Via Model Animation (TAP 2015)
+
+**DISCARDED**
+
+The term animation is actually Testing: a formal model M is compared to its implementation MI, on inputs/outputs that are automatically generated, and up to a tolerance. In other words, M(i) = MI(i) + \epsilon, where \epsilon represents the acceptable tolerance.
+
+An extension of the PVS Theorem Prover, called PVSio-Web, provides HCI/GUI for simulating PVS models, just like ANSYS Scade, MathLab SimuLink or 20Sim. It is however debatable whether it should be integrated, as it is _simulation of continuous models_, not _discrete ones_.
+
+
+
 ## Ehrig, Karsten and Winkelmann, Jessica. Model Transformation From VisualOCL to OCL Using Graph Transformation (ENTCS 2006)
 
 **THIS PAPER IS DISCARDED**
