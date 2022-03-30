@@ -133,6 +133,15 @@ The paper does not focus directly on the animation engine's details, but rather 
 **DISCARDED:** OFF TOPIC
 
 
+## Dietrich, H. and Breuker, D. and al. Developing Graphical Model Editors For Metamodelling Tools. Requirements, Conceptualisation and Implementation (EMISAJ 2013)
+
+**DISCARDED**
+
+Interesting paper discussing how to design a _graphical_, _distributed_ MDE editor: it specifies some common-knowledge requirements, then defines meta-/metamodels for each modelling layer, and provides examples of implementation, with a discussion on the features identified as requirements.
+
+
+
+
 ## Dutle, Aaron M. and Munoz, Cesar A.  et al. Software Validation Via Model Animation (TAP 2015)
 
 **DISCARDED**
@@ -141,6 +150,12 @@ The term animation is actually Testing: a formal model M is compared to its impl
 
 An extension of the PVS Theorem Prover, called PVSio-Web, provides HCI/GUI for simulating PVS models, just like ANSYS Scade, MathLab SimuLink or 20Sim. It is however debatable whether it should be integrated, as it is _simulation of continuous models_, not _discrete ones_.
 
+
+## Ehrig, Karsten and Ermel, Claudia and Hänsgen, Stefan and Taentzer, Gabriele. Generation of Visual Editors as Eclipse Plug-Ins (ASE 2005)
+
+**DISCARDED**
+
+How to generate a visual _editor_ for graph grammars.
 
 
 ## Ehrig, Karsten and Winkelmann, Jessica. Model Transformation From VisualOCL to OCL Using Graph Transformation (ENTCS 2006)
